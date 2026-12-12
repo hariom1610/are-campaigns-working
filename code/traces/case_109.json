@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_61",
-      "element": "copy and visual hook",
-      "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Schedule a test post' and visual (creative asset).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_61"
+      "ad_variant_id": "ad_58",
+      "element": "ad_copy",
+      "reference": "Schedule a test post / Open on the calendar",
+      "proposed_change": "Expand copy to include feature benefits found in ad_61, specifically referencing 'Scheduling checklist' and 'preview' functionality.",
+      "reason": "The current ad_58 copy is too sparse compared to ad_61, which has generated 44 qualifying outcomes, potentially limiting conversion potential.",
+      "source_id": "ad_58"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_58 (original sparse copy)",
+        "ad_58-B (revised copy featuring checklist and preview functionality)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "cta"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps two_channel_publication_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "Proceed with testing for ad_58 because the current cohort has a settled count of zero qualifying outcomes, while maintaining secondary_metric failure rate below 12.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_873",
       "detail": "ad_58 ran in scope_367 on 2026-03-15 and spent $135.76."
-    },
-    {
-      "source_id": "ad_61",
-      "detail": "Creative copy/CTA and media for ad_61."
     }
   ],
-  "rationale": "Allocate $67 to ad_61 in scope_366 (leaving $68 unallocated) based on confirmed evidence as of 2026-04-07, optimizing cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%. A follow-up creative test for ad_58 is recommended only if the current cohort has a settled count of zero."
+  "rationale": "Ad_58 currently shows zero qualifying outcomes with 271.52 USD spent, making a creative revision necessary for this cohort. Ad_61 remains the clear performer with 44 outcomes at a primary value of 7.33, while both ads maintain a secondary metric failure rate below the 12.0% limit (10.32% and 10.11% respectively)."
 }

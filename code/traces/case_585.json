@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_118",
-      "element": "copy and visual hook",
-      "reference": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an ever",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (Sure, here is a description of the opening scene, key visual details, and on-screen text in the video:\n\nThe video opens with a cheerful sister in workout gear, inviting viewers to tag along as she heads out for a run with her running-enthusiast sister. On-screen text introduces the premise: \"Signed up for a 5K with my runner sister... accidentally joined training camp.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_118"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_soundgear_clips_return_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_585",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1887",
       "detail": "ad_118 ran in Florida on 2026-06-28 and spent $890.5."
-    },
-    {
-      "source_id": "ad_118",
-      "detail": "Creative copy/CTA and media for ad_118."
     }
   ],
   "rationale": "Allocate $75 to ad_118 in scope_1035, $35 to ad_118 in scope_1036 (unallocated: $40) based on confirmed evidence as of 2026-07-15, optimizing cost_per_outcome while keeping eligible_soundgear_clips_return_rate <= 10.0%."

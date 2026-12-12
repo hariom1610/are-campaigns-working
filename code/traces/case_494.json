@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_09",
-      "element": "copy and visual hook",
-      "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (This Target ad for the Apple Watch Series 12 highlights the smartwatch featuring the most accurate heart rate sensing in a wearable. The promotional visual showcases two angles of the watch with a bronze-colored Milanese loop band and a red heart rate interface on the screen, accompanied by Target Circle Card savings details and a \"Shop Now\" call-to-action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_09"
+      "element": "visual_summary",
+      "reference": "bronze-colored Milanese loop band",
+      "proposed_change": "Introduce a variation featuring the pastel color palette observed in ad_11 for the Apple Watch Milanese loop band.",
+      "reason": "ad_11 uses multi-color pastel visuals to drive interest, which can be leveraged to refresh the static presentation of the Apple Watch in ad_09.",
+      "source_id": "ad_11"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Target Apple Watch Series 12 creative (ad_09)",
+        "Target AirPods Max 2 creative (ad_11)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "featured product type",
+        "visual color palette"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Target Circle Card 5% savings offer",
+        "Shop Now CTA"
       ],
-      "decision_rule": "Switch only if the variant improves max_confirmed_outcomes and keeps late_gift_fulfillment_rate <= 6.0% after both arms settle."
+      "decision_rule": "Select the arm that maximizes confirmed qualifying outcomes while maintaining a late_gift_fulfillment_rate <= 6.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_2290",
       "detail": "Referenced delivery delivery_2290 (ad_10) on 2026-12-09, spend $908.16, 90480 impressions, 1740 clicks."
-    },
-    {
-      "source_id": "ad_09",
-      "detail": "Creative copy/CTA and media for ad_09."
     }
   ],
-  "rationale": "Allocate $125 to ad_09 in scope_1318 (unallocated: $0) based on confirmed evidence as of 2026-12-20, optimizing max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."
+  "rationale": "For ad_09, the 320 confirmed Apple units were delivered at a late gift fulfillment rate of 2.7%, while ad_11 yielded 256 units at 4.0%. Since both are below the 6.0% limit, ad_09 is the superior unit driver, and continuing spend on this variant is justified for maximizing confirmed outcomes."
 }

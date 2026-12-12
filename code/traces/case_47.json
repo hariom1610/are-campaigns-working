@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_162",
-      "element": "copy and visual hook",
-      "reference": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Schedule a test post' and visual (creative asset).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_162"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,7 +84,7 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy."
+        "This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Schedule a test post”. Added an opening line to the existing ad copy."
       ],
       "held_fixed": [
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025"
@@ -149,11 +140,7 @@
     {
       "source_id": "ab-test_47",
       "detail": "Completed comparison ab-test_47 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_162",
-      "detail": "Creative copy/CTA and media for ad_162."
     }
   ],
-  "rationale": "Based on confirmed evidence as of 2026-04-10, allocate $135 to ad_162 in scope_177 (unallocated: $0) to optimize cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%. We can repeat ad_162 within scope_177 and claim confirmed gains in first verified two-channel cross-posts—where a workspace counts once its first announcement is confirmed live on both assigned channels—without attributing the improvement solely to the single creative edit."
+  "rationale": "Allocate $135 to ad_162 in scope_177 (unallocated: $0) based on confirmed evidence as of 2026-04-10, optimizing cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%."
 }

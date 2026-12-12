@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_29",
-      "element": "copy and visual hook",
-      "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the o",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (In the opening scene, an AT&T logo spins before the words “Same phones. New plan.” appear.  In the final frame, four hands hold up different phones with colorful cases, and text highlights the $25/mo per line for 4 lines unlimited offer.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_29"
+      "ad_variant_id": "ad_28",
+      "element": "ad_copy",
+      "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan.",
+      "proposed_change": "Update copy to explicitly state the '$25/mo per line' pricing benefit currently omitted.",
+      "reason": "The current ad_28 copy lacks the specific pricing hook present in the higher-performing ad_29, which contributes to the zero qualifying outcomes status.",
+      "source_id": "ad_28"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_28 with revised pricing copy",
+        "ad_29 (control)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Pricing clarity in ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "CTA type",
+        "Target audience",
+        "Offer structure"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps number_transfer_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Maintain the lower cost_per_outcome while ensuring the number_transfer_failure_rate remains below 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_931",
       "detail": "ad_28 ran in scope_405 on 2026-02-16 and spent $235.35."
-    },
-    {
-      "source_id": "ad_29",
-      "detail": "Creative copy/CTA and media for ad_29."
     }
   ],
-  "rationale": "Allocate $72 to ad_29 in scope_404 (unallocated: $73) based on confirmed evidence as of 2026-03-11, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."
+  "rationale": "Ad_28 currently has 0 qualifying outcomes despite $470.70 in spend, while ad_29 has generated 60 outcomes at a primary value of 9.32. Because the settled outcome count for ad_28 is zero, we can proceed with a follow-up test for ad_28 as per the account note. The secondary failure rate for both ads is within the 10.0% limit, confirming the eligibility of both assets for continued optimization."
 }

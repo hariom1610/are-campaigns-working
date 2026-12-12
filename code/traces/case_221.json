@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1397"
       },
-      "allocation_usd": 55
+      "allocation_usd": 40
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_139",
@@ -83,12 +83,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_139",
-      "element": "copy and visual hook",
-      "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The video opens with a cursor clicking a 'New automation' button in the GitHub Copilot app, leading to a form for setting up a weekly release notes summary. The ad showcases the app's automation feature, letting users schedule tasks like summarizing merged PRs and generating release notes automatically, with the call-to-action to 'Download'.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_139"
+      "ad_variant_id": "ad_140",
+      "element": "ad_copy",
+      "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+      "proposed_change": "Add a specific visual cue or prompt that explicitly signals the 'verify' action within the practice organization interface.",
+      "reason": "The current copy lacks a direct verification prompt, which is necessary to test if a cue improves completed practice runs for workflow verification.",
+      "source_id": "ad_140"
     }
   ],
   "comparisons": [
@@ -96,20 +96,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_140 without explicit verification UI cue",
+        "ad_140 with explicit verification UI cue added to the workflow demonstration"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_cue_presence"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "cta",
+        "target_audience",
+        "landing_page"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps workflow_verification_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "The variant with the lower cost_per_outcome is the winner, provided that the workflow_verification_failure_rate remains <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +155,7 @@
     {
       "source_id": "delivery_2396",
       "detail": "ad_140 ran in West Coast on 2026-10-26 and spent $717.0."
-    },
-    {
-      "source_id": "ad_139",
-      "detail": "Creative copy/CTA and media for ad_139."
     }
   ],
-  "rationale": "Allocate $75 to ad_139 in scope_1396, $55 to ad_140 in scope_1397 (unallocated: $0) based on confirmed evidence as of 2026-11-11, optimizing cost_per_outcome while keeping workflow_verification_failure_rate <= 12.0%."
+  "rationale": "With a total budget of $130 and a shared cap of $115 effective 2026-11-10, $0 can be allocated to next week's budget as current spending ($75 + $40 = $115) already exhausts the cap. $15 remains unallocated but cannot be deployed under the current $115 limit. To test the second variant, a controlled A/B test should isolate the verification cue variable while maintaining the workflow-based ad objective."
 }

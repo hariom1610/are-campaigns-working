@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_169",
-      "element": "copy and visual hook",
-      "reference": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See Details' and visual (Set against a clean, softly lit gray studio backdrop, the ad centers on a white Renault Kangoo Van with a black front bumper and grille, angled toward the viewer with no promotional offer details visible. Bold white on-screen text in the upper left reads \"RENAULT KANGOO VAN,\" matched by a \"KANGOO VAN\" front license plate and a large white Renault diamond logo in the lower right corner.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_169"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -96,28 +87,9 @@
         "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contai"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-07-19."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault treatment ran on Instagram feed in Greater London on 2025-07-19."
       ],
       "finding": "arm_01 (ad_75, delivery_628): $734.34 spend, 72 outcomes (CPO $10.2), dealer_no_show_rate 16.67% (80/480, PASS); arm_02 (ad_169, delivery_629): $734.34 spend, 156 outcomes (CPO $4.71), dealer_no_show_rate 17.36% (105/605, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps dealer_no_show_rate <= 18.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,10 +140,6 @@
     {
       "source_id": "ab-test_184",
       "detail": "Completed comparison ab-test_184 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_169",
-      "detail": "Creative copy/CTA and media for ad_169."
     }
   ],
   "rationale": "Allocate $155 to ad_169 in scope_196 (unallocated: $0) based on confirmed evidence as of 2026-04-25, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%."

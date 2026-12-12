@@ -107,11 +107,19 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_58",
-      "element": "copy and visual hook",
-      "reference": "Schedule a test post\nOpen on the calendar",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Schedule a test post' and visual (creative asset).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Schedule a test post / Open on the calendar",
+      "proposed_change": "Update copy to 'Complete dual-channel setup: Schedule your test post to both channels now.'",
+      "reason": "The current copy lacks explicit instruction for dual-channel publication, which is the primary objective.",
       "source_id": "ad_58"
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "element": "cta",
+      "reference": "Schedule a test post",
+      "proposed_change": "Change CTA to 'Publish to both channels'",
+      "reason": "Aligns the call-to-action with the specific goal of first-time workspace dual-channel publication success.",
+      "source_id": "ad_61"
     }
   ],
   "comparisons": [
@@ -119,20 +127,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Arm A: ad_58 (original copy)",
+        "Arm B: ad_58 (updated dual-channel copy)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
+        "Visual asset",
         "CTA",
-        "spend per arm"
+        "Targeting scope_311"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps two_channel_publication_failure_rate <= 12.0% after both arms settle.",
+      "decision_rule": "Switch to Arm B if cost_per_outcome decreases while keeping two_channel_publication_failure_rate <= 12.0%.",
       "estimated_cost_usd": 48,
       "available_for_test_usd": 65,
       "fits_budget": true
@@ -190,11 +196,7 @@
     {
       "source_id": "delivery_787",
       "detail": "ad_61 ran in US Pacific on 2026-03-27 and spent $109.0."
-    },
-    {
-      "source_id": "ad_58",
-      "detail": "Creative copy/CTA and media for ad_58."
     }
   ],
-  "rationale": "Allocate $45 to ad_58 in scope_311, $64 to ad_61 in scope_312 (unallocated: $65) based on confirmed evidence as of 2026-04-07, optimizing cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%. Proposed test costs $48 vs $65 available (fits_budget=True)."
+  "rationale": "With a locked budget of $174.00 and $109.00 committed to rollouts, the remaining $65.00 fully covers the $48.00 test feasibility requirement. This split allows $32.50 per arm, satisfying the $24.00 minimum media constraint per arm. The strategy prioritizes the secondary metric failure rate, specifically correcting ad_61 which currently exceeds the 12.0% limit."
 }

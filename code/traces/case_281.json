@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_136",
-      "element": "copy and visual hook",
-      "reference": "Try Cursor on the starter repository. Check that the assigned change passes the exercise t",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (The video opens with a software developer talking about the benefits of multi-agent development. Later, the Cursor logo is shown, followed by the requested ad copy and CTA.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_136"
+      "ad_variant_id": "ad_135",
+      "element": "cta",
+      "reference": "Open the starter exercise",
+      "proposed_change": "Update CTA to 'Check tests and submit' to align with the specific workflow requirements described in the secondary metric guidelines.",
+      "reason": "The current CTA is misaligned with the requirement that developers must verify test passes before submission, which likely contributed to the zero qualifying outcomes.",
+      "source_id": "ad_135"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Current ad_135 with existing CTA",
+        "Modified ad_135 with test-focused CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "visual_summary"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "The test should proceed only if ad_135 maintains a secondary_metric (failure rate) <= 12.0% while increasing primary_value outcomes above zero."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_1030",
       "detail": "ad_135 ran in scope_470 on 2026-09-13 and spent $220.16."
-    },
-    {
-      "source_id": "ad_136",
-      "detail": "Creative copy/CTA and media for ad_136."
     }
   ],
-  "rationale": "Allocate $62 to ad_136 in scope_469 (unallocated: $63) based on confirmed evidence as of 2026-10-06, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
+  "rationale": "Ad_135 currently has zero qualifying outcomes and a confirmed secondary_metric failure rate of 10.16%, which meets the 12.0% limit. Per account instructions, we can commit a follow-up test for ad_135 because the current cohort has a settled count of zero qualifying outcomes."
 }

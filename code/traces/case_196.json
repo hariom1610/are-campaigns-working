@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_170",
-      "element": "copy and visual hook",
-      "reference": "Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for th",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (Sure! Here's a brief description of the Amazon ad video:\n\nThe ad opens with a woman walking out of her house, smiling as she approaches several Amazon Grocery bags left by her door. It then transitions to scenes showcasing a variety of fresh groceries and kids enjoying meals, highlighting the message to \"Spend less. Smile more\" on groceries with Amazon.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_170"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Amazon treatment in Atlanta. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+        "This is the Amazon control in Atlanta. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”. Arm B contains the chang"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon control ran on Instagram feed in Atlanta on 2026-06-19."
       ],
       "finding": "arm_01 (ad_81, delivery_631): $673.5 spend, 78 outcomes (CPO $8.63), substitution_rate 8.85% (60/678, PASS); arm_02 (ad_170, delivery_632): $673.5 spend, 132 outcomes (CPO $5.1), substitution_rate 9.09% (48/528, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps substitution_rate <= 10.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,10 +140,6 @@
     {
       "source_id": "ab-test_196",
       "detail": "Completed comparison ab-test_196 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_170",
-      "detail": "Creative copy/CTA and media for ad_170."
     }
   ],
   "rationale": "Allocate $160 to ad_170 in scope_198 (unallocated: $0) based on confirmed evidence as of 2026-07-04, optimizing cost_per_outcome while keeping substitution_rate <= 10.0%."

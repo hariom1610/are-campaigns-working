@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_143",
-      "element": "copy and visual hook",
-      "reference": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dr",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The image opens with a woman standing with crossed arms while holding a cordless drill, as a young child plays with colorful wooden blocks on the floor beside a white dresser topped with a lit lamp. White on-screen text at the top reads \"Anchoring furniture keeps homes safer,\" pairing with IKEA's accompanying offer for a free furniture-anchoring kit (\"Get your free kit Safer homes start here\") and a \"Learn More\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_143"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -96,7 +87,7 @@
         "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains th"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA treatment ran on Instagram feed in New York City on 2025-12-"
       ],
       "finding": "arm_01 (ad_01, delivery_523): $668.01 spend, 84 outcomes (CPO $7.95), kit_eligibility_rejection_rate 10.71% (63/588, PASS); arm_02 (ad_143, delivery_524): $668.01 spend, 182 outcomes (CPO $3.67), kit_eligibility_rejection_rate 11.02% (78/708, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_539",
       "detail": "Completed comparison ab-test_539 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_143",
-      "detail": "Creative copy/CTA and media for ad_143."
     }
   ],
   "rationale": "Allocate $120 to ad_143 in scope_127 (unallocated: $0) based on confirmed evidence as of 2026-01-30, optimizing cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."

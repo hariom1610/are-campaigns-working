@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_81",
-      "element": "copy and visual hook",
-      "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery f",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (Sure! Here's a brief description of the Amazon ad video:\n\nThe ad opens with a woman walking out of her house, smiling as she approaches several Amazon Grocery bags left by her door. It then transitions to scenes showcasing a variety of fresh groceries and kids enjoying meals, highlighting the message to \"Spend less. Smile more\" on groceries with Amazon.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+      "proposed_change": "Reorder the copy to prioritize the ZIP check before the basket building instructions.",
+      "reason": "Testing the order of operations for user qualification as requested by the draft creative question.",
       "source_id": "ad_81"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ZIP check appearing before basket example",
+        "Basket example appearing before ZIP check"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Sequence of ZIP availability check vs basket example"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "CTA: Shop Now",
+        "Brand: Amazon",
+        "Targeting scope"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps substitution_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a substitution_rate <= 10.0% while achieving the lowest cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -191,11 +189,7 @@
     {
       "source_id": "delivery_2463",
       "detail": "ad_82 ran in Chicago on 2026-06-20 and spent $898.9."
-    },
-    {
-      "source_id": "ad_81",
-      "detail": "Creative copy/CTA and media for ad_81."
     }
   ],
-  "rationale": "Allocate $60 to ad_81 in scope_1449, $90 to ad_82 in scope_1450 (unallocated: $10) based on confirmed evidence as of 2026-07-01, optimizing cost_per_outcome while keeping substitution_rate <= 10.0%."
+  "rationale": "The current rollout allocates $60 to scope_1449 and $90 to scope_1450, leaving $10 unallocated. Ad_81 and Ad_82 currently meet the 10.0% substitution rate limit, whereas Ad_84 fails with a 14.95% rate, so the pending test should not affect today's $160 spend distribution until validated for efficacy. The proposed creative comparison should be implemented to address the user qualification sequence question while ensuring secondary metrics remain compliant."
 }

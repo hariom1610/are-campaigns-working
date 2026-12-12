@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_09",
-      "element": "copy and visual hook",
-      "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (This Target ad for the Apple Watch Series 12 highlights the smartwatch featuring the most accurate heart rate sensing in a wearable. The promotional visual showcases two angles of the watch with a bronze-colored Milanese loop band and a red heart rate interface on the screen, accompanied by Target Circle Card savings details and a \"Shop Now\" call-to-action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_09"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_939",
       "detail": "ad_09 ran in scope_410 on 2026-11-27 and spent $1088.01."
-    },
-    {
-      "source_id": "ad_09",
-      "detail": "Creative copy/CTA and media for ad_09."
     }
   ],
   "rationale": "Allocate $125 to ad_09 in scope_409 (unallocated: $0) based on confirmed evidence as of 2026-12-20, optimizing max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."

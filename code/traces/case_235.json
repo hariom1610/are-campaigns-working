@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_55",
-      "element": "copy and visual hook",
-      "reference": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Tok",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Request a demo' and visual (Set against a soft, muted green gradient background with the white Ramp logo in the top left, the image displays the bold headline \"AI spend changed. Know why.\" above the subtext \"Trace changes by provider and model.\" Below the text, a white \"Insights: AI token spend\" dashboard mockup highlights Ramp's spend-tracking interface—complete with Overview, Briefing, API keys, and People tabs—showing \"$106K\" in total spend, \"$9.51\" price per million tokens, and floating cards for \"Cursor\" ($1,090) and \"2.46B Output tokens.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_55"
+      "ad_variant_id": "ad_54",
+      "element": "cta",
+      "reference": "Learn More",
+      "proposed_change": "Update CTA to 'Request a demo' to align with the conversion objective.",
+      "reason": "The current CTA 'Learn More' is less direct than ad_55's 'Request a demo', which has already successfully generated 50 qualifying outcomes.",
+      "source_id": "ad_54"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_54 with updated Request a demo CTA",
+        "ad_55 with existing Request a demo CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy headline focus (AI costs ownership vs. AI spend changes)",
+        "CTA"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Visual background style (muted green)",
+        "Targeting scope (scope_442)"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps qualified_demo_no_show_rate <= 20.0% after both arms settle."
+      "decision_rule": "Prioritize ad_54 for testing only if its current qualifying outcome count is zero, ensuring the secondary metric of qualified_demo_no_show_rate <= 20.0% is maintained."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_988",
       "detail": "ad_54 ran in scope_443 on 2025-12-21 and spent $207.6."
-    },
-    {
-      "source_id": "ad_55",
-      "detail": "Creative copy/CTA and media for ad_55."
     }
   ],
-  "rationale": "Based on confirmed evidence as of 2026-01-13, allocate $65 to ad_55 in scope_442 (leaving $65 unallocated) to optimize cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%. Recommend a follow-up creative test for ad_54 only if the current cohort has a settled count of zero, counting one attended Token Spend Management demo per qualifying company."
+  "rationale": "Ad_54 currently has zero qualifying outcomes, making it eligible for a follow-up creative test per the account note. Ad_55 has already achieved 50 qualifying outcomes with a secondary no-show rate of 18.06%, which confirms it meets the <= 20.0% limit. We commit to retesting ad_54 with a revised CTA while maintaining the current $65 locked budget allocation."
 }

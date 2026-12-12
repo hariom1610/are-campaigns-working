@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_46",
-      "element": "copy and visual hook",
-      "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infra",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The opening scene shows a woman with long braided hair examining and interacting with a server rack featuring NVIDIA DGX systems. The visual highlights the enterprise-grade AI infrastructure powered by NVIDIA and Intel technologies, accompanied by the call to action to \"Learn more.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_46"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_396",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1695",
       "detail": "ad_47 ran in West Coast on 2026-08-05 and spent $508.27."
-    },
-    {
-      "source_id": "ad_46",
-      "detail": "Creative copy/CTA and media for ad_46."
     }
   ],
   "rationale": "Allocate $60 to ad_46 in scope_898, $35 to ad_47 in scope_899 (unallocated: $25) based on confirmed evidence as of 2026-08-20, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."

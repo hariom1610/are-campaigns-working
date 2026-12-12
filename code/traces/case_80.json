@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_178",
-      "element": "copy and visual hook",
-      "reference": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The opening scene of the Stripe ad video features a man wearing glasses and a cap, speaking about payment systems and introducing the Stripe payment link workflow. The video showcases the Stripe interface, demonstrating how easy it is to create payment links, embed them in various channels, and manage transactions in real-time, with on-screen text reinforcing key steps and features like \"Create a checkout page,\" \"Buy button,\" and \"Payment Links.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_178"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Stripe treatment in US Eastern. The caption opens with “Open the assigned Payment Link in test mode before starting checkout.” The button reads “Learn More”. Added an opening line to the existing ad copy. The"
+        "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the cha"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Stripe treatment ran on LinkedIn feed in US Eastern on 2025-12-25."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Stripe control ran on LinkedIn feed in US Eastern on 2025-12-25."
       ],
       "finding": "arm_01 (ad_107, delivery_666): $369.9 spend, 42 outcomes (CPO $8.81), live_mode_misrouting_rate 0.99% (3/303, PASS); arm_02 (ad_178, delivery_667): $369.9 spend, 84 outcomes (CPO $4.4), live_mode_misrouting_rate 0.95% (3/315, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,11 +140,7 @@
     {
       "source_id": "ab-test_80",
       "detail": "Completed comparison ab-test_80 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_178",
-      "detail": "Creative copy/CTA and media for ad_178."
     }
   ],
-  "rationale": "Allocate $140 to ad_178 in scope_221 (unallocated: $0) as of 2026-10-24 based on confirmed test-mode checkout improvements. This optimization maintains a live_mode_misrouting_rate <= 2.0% while crediting the merchant's first completed checkout on the assigned Payment Link."
+  "rationale": "Allocate $140 to ad_178 in scope_221 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
 }

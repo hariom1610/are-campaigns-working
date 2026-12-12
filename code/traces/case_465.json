@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_37",
-      "element": "copy and visual hook",
+      "element": "ad_copy",
       "reference": "Save on a new iPhone 18 Pro by trading in your Android phone.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check trade-in value' and visual (The opening scene showcases a sleek, conceptual black iPhone with a redesigned pill-shaped camera module standing next to its front display. The accompanying text reads, 'Save on a new iPhone 18 Pro by trading in your Android phone,' accompanied by the 'Check trade-in value' call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "proposed_change": "Append a explicit pre-qualifying model check step: 'Verify your specific model compatibility before starting your trade-in estimate.'",
+      "reason": "Current ad_37 copy lacks the specific instruction to check model compatibility, which is hypothesized to reduce low-quality starts.",
       "source_id": "ad_37"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Arm 1: Existing copy without explicit model check instruction.",
+        "Arm 2: Modified copy including explicit model check instruction."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "cta",
+        "scope_id"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_estimate_rate <= 8.0% after both arms settle."
+      "decision_rule": "Prioritize the arm that minimizes cost_per_outcome while maintaining an invalid_estimate_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -191,11 +189,7 @@
     {
       "source_id": "delivery_2439",
       "detail": "ad_38 ran in New York on 2026-10-24 and spent $1336.8."
-    },
-    {
-      "source_id": "ad_37",
-      "detail": "Creative copy/CTA and media for ad_37."
     }
   ],
-  "rationale": "Allocate $57 to ad_37 in scope_1431, $88 to ad_38 in scope_1432 (unallocated: $10) based on confirmed evidence as of 2026-11-04, optimizing cost_per_outcome while keeping invalid_estimate_rate <= 8.0%."
+  "rationale": "The current rollout allocates $57 to ad_37 (scope_1431) and $88 to ad_38 (scope_1432), with $10 unallocated from the total $155 budget. Ad_37 currently meets the 8.0% invalid_estimate_rate limit with a 6.25% rate, whereas ad_154 fails the limit at 13.4%. Testing the model-check creative will not affect today's spend as the test is currently awaiting approval."
 }

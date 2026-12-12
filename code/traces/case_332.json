@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1412"
       },
-      "allocation_usd": 50
+      "allocation_usd": 35
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_46",
@@ -83,12 +83,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_46",
-      "element": "copy and visual hook",
-      "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infra",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The opening scene shows a woman with long braided hair examining and interacting with a server rack featuring NVIDIA DGX systems. The visual highlights the enterprise-grade AI infrastructure powered by NVIDIA and Intel technologies, accompanied by the call to action to \"Learn more.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_46"
+      "ad_variant_id": "ad_47",
+      "element": "visual_summary",
+      "reference": "image itself contains no overlaid on-screen text or call-to-action elements",
+      "proposed_change": "Incorporate a visual overlay depicting a professional infrastructure team interacting with the DGX guide to explicitly show the target audience.",
+      "reason": "Aligning visual content with the audience-focused ad copy may improve clarity and conversion rates for the sizing guide.",
+      "source_id": "ad_47"
     }
   ],
   "comparisons": [
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control variant: ad_47 current visual (data center aisle without human elements)",
+        "Test variant: ad_47 modified with explicit audience imagery overlay"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual content focus"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy text",
+        "cta button",
+        "budget allocation"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant with the lower cost_per_outcome, provided the failed_guide_delivery_rate remains below 8.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2417",
       "detail": "ad_47 ran in West Coast on 2026-05-27 and spent $464.12."
-    },
-    {
-      "source_id": "ad_46",
-      "detail": "Creative copy/CTA and media for ad_46."
     }
   ],
-  "rationale": "Allocate $70 to ad_46 in scope_1411, $50 to ad_47 in scope_1412 (unallocated: $0) based on confirmed evidence as of 2026-08-19, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+  "rationale": "With $15 currently unallocated and $120 total available, $15 can be rolled into next week’s budget. The shared cap decreased from $128 on 2026-08-12 to $105 as of 2026-08-18. Both ad_46 and ad_47 currently meet the secondary metric limit of <= 8.0% with values of 3.03% and 5.26% respectively."
 }

@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_114",
-      "element": "copy and visual hook",
-      "reference": "Start with the example brief and build a working version in Lovable. Check the starter wor",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (Sure, here's a brief description of the ad:\n\nThe opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_114"
+      "ad_variant_id": "ad_113",
+      "element": "cta",
+      "reference": "null",
+      "proposed_change": "Add an explicit CTA such as 'Verify and Publish Your First Project' to align with the qualification criteria.",
+      "reason": "The current ad lacks a CTA, which likely contributes to the zero qualifying outcomes despite a spend of $383.05.",
+      "source_id": "ad_113"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_113 (Updated with explicit CTA)",
+        "ad_113 (Control with no CTA)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "visual_summary"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps post_publish_verification_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Proceed with the test only if ad_113 maintains a post_publish_verification_failure_rate <= 10.0% while achieving a lower cost_per_outcome than current performance."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_895",
       "detail": "ad_113 ran in scope_382 on 2026-01-11 and spent $191.55."
-    },
-    {
-      "source_id": "ad_114",
-      "detail": "Creative copy/CTA and media for ad_114."
     }
   ],
-  "rationale": "Allocate $72 to ad_114 in scope_381 (unallocated: $73) based on confirmed evidence as of 2026-02-04, optimizing cost_per_outcome while keeping post_publish_verification_failure_rate <= 10.0%."
+  "rationale": "Ad_113 currently has zero qualifying outcomes despite $383.05 in spend and a confirmed secondary metric of 7.41%. Because the qualifying project count is zero, a follow-up test for ad_113 is permitted under the account notes. Ad_114 should remain the primary focus as it has achieved 50 qualifying outcomes at a cost_per_outcome of 9.1."
 }

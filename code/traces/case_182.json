@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_54",
-      "element": "copy and visual hook",
-      "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps fina",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Set against a softly blurred olive-green background, the ad opens with the white \"ramp\" logo at the top left above the headline \"AI costs. Clearer ownership.\" and subheadline \"See spend by team, project or key where available.\" Beneath the copy, overlapping white UI cards illustrate Ramp's AI spend tracking dashboard, featuring \"$884K spent this week\" with a blue progress bar for \"Claude Opus 4.6\" ($598,400), alongside smaller cards highlighting \"Opus 4.6 / Highest spend\" and \"984M / Total tokens consumed.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+      "proposed_change": "Incorporate a specific cost-ownership scenario, such as 'e.g., preventing $10k in untracked monthly LLM overages by department.'",
+      "reason": "The current copy is abstract; adding a concrete example directly addresses the request to test if tangible ownership examples clarify the offer for finance teams.",
       "source_id": "ad_54"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Current ad_54 messaging on AI spend ownership.",
+        "Test: ad_54 variant with concrete cost-ownership example."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Ad copy framing"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Placement scope (Northeast)",
+        "CTA (Learn More)",
+        "Visual dashboard elements"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps qualified_demo_no_show_rate <= 20.0% after both arms settle.",
+      "decision_rule": "Switch if Test arm shows a lower cost_per_outcome while maintaining a qualified_demo_no_show_rate <= 20.0%.",
       "estimated_cost_usd": 60,
       "available_for_test_usd": 63,
       "fits_budget": true
@@ -190,11 +188,7 @@
     {
       "source_id": "delivery_781",
       "detail": "ad_55 ran in West Coast on 2026-01-02 and spent $102.0."
-    },
-    {
-      "source_id": "ad_54",
-      "detail": "Creative copy/CTA and media for ad_54."
     }
   ],
-  "rationale": "Allocate $60 to ad_54 in scope_307, $73 to ad_55 in scope_308 (unallocated: $63) based on confirmed evidence as of 2026-01-13, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%. Proposed test costs $60 vs $63 available (fits_budget=True)."
+  "rationale": "The total budget of $196.0 combined with $63.0 in unallocated funds fully supports the $60.0 test cost, which exceeds the minimum $48.0 requirement ($24.0 per arm). As of 2026-01-13, ad_54 is meeting the secondary metric limit of 20.0% (actual: 17.31%), while ad_55 in scope_307 is failing (actual: 23.33%). The rollout plan funds scopes 307 and 308 using mature evidence while utilizing the remaining $63.0 to isolate the test slot in the Northeast."
 }

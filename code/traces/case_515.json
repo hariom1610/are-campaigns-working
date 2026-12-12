@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_72",
-      "element": "copy and visual hook",
-      "reference": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats availa",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The image features an advertisement for an Amul parlour opening in Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra - 431401, depicting a bright red storefront filled with Amul products and two employees. The graphic includes the headline \"ALL OF AMUL. ALL IN ONE PLACE.\", a location pin icon, and a classic red polka-dot border at the bottom.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Near a participating Amul parlour in Parbhani?",
+      "proposed_change": "Relocate the parlour name 'Vidya Nagar' from the visual_summary to the primary ad_copy headline.",
+      "reason": "Directly addresses the draft creative hypothesis that surfacing the parlour name first reduces location errors, potentially lowering the secondary metric of 8.0%.",
       "source_id": "ad_72"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Copy surfacing the specific parlour name (e.g., Vidya Nagar) as the first readable text",
+        "Control copy (e.g., Near a participating Amul parlour in Parbhani?)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Ad copy headline positioning of location identifiers"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Visual storefront imagery",
+        "CTA ('Learn more')",
+        "Targeting parameters"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_campaign_code_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lower invalid_campaign_code_rate (subject to the 10.0% cap) while minimizing cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2446",
       "detail": "ad_71 ran in Nashik on 2026-05-05 and spent $531.88."
-    },
-    {
-      "source_id": "ad_72",
-      "detail": "Creative copy/CTA and media for ad_72."
     }
   ],
-  "rationale": "Allocate $85 to ad_72 in scope_1437, $65 to ad_71 in scope_1438 (unallocated: $0) based on confirmed evidence as of 2026-05-19, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."
+  "rationale": "As of 2026-05-18, the shared budget cap is $150, meaning $0 from the current budget can be rolled into next week. Current performance shows ad_72 at a $5.11 cost per outcome with an 8.0% invalid code rate, while ad_71 is at $6.65 with a 9.09% rate, both successfully meeting the 10.0% secondary limit. Testing the parlour name prominence is feasible given both variants currently remain under the 10.0% invalid rate threshold."
 }

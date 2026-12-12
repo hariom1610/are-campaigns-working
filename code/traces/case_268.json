@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_203",
-      "element": "video opening",
-      "reference": "00:09–00:10",
-      "proposed_change": "Lead with the high-engagement segment at 00:09–00:10 (The video opens with a cursor clicking a 'New automation' button in the GitHub Copilot app, leading to a form for setting up a weekly release notes summary. The ad showcases the app's automation feature, letting users schedule tasks like summarizing merged PRs and generating release notes automatically, with the call-to-action to 'Download'.).",
-      "reason": "Segment video-segment_568 recorded 50 CTA clicks across 5899 starts.",
-      "source_id": "video-segment_568"
+      "element": "video_segments",
+      "reference": "00:08–00:11",
+      "proposed_change": "Adjust video segment cadence to reduce early playback drop-off observed between 00:08 and 00:09.",
+      "reason": "Segment 00:08–00:09 saw a significant reduction from 7468 to 5899 playbacks; optimizing the initial hook duration will likely improve conversion efficiency.",
+      "source_id": "video-segment_567"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_203: Automation-focused video with release-notes workflow copy",
+        "ad_202: Automation-focused video with release-notes workflow copy"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "video_segment_presentation"
       ],
       "held_fixed": [
         "audience",
         "placement",
         "offer",
-        "CTA",
-        "spend per arm"
+        "destination",
+        "cta"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps workflow_verification_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "Select the creative with the lower Cost Per Outcome (CPO) provided workflow_verification_failure_rate is <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -178,9 +178,13 @@
       "detail": "Completed comparison ab-test_268 across arm_01,arm_02."
     },
     {
+      "source_id": "video-segment_571",
+      "detail": "Video segment 00:03–00:05 had 44 CTA clicks."
+    },
+    {
       "source_id": "video-segment_568",
       "detail": "Video segment 00:09–00:10 had 50 CTA clicks."
     }
   ],
-  "rationale": "Allocate $130 to ad_203 in scope_1196 (unallocated: $0) based on confirmed evidence as of 2026-11-13, optimizing cost_per_outcome while keeping workflow_verification_failure_rate <= 12.0%."
+  "rationale": "The completed test (ab-test_268) confirms ad_203 achieved a superior CPO of $6.55 compared to ad_202 at $8.92, while maintaining a workflow_verification_failure_rate of 8.16% against a 12.0% limit. As of 2026-11-13, ad_203 is cleared for the $130.0 budget rollout to capture the first verified workflow results per eligible developer."
 }

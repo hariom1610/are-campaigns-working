@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_132",
-      "element": "copy and visual hook",
-      "reference": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Try the campaign exercise' and visual (The opening scene features a woman in an office looking bewildered at a mysterious wisp of smoke rising from a coffee bean arrangement on a counter. The ad uses the bold text \"Cut the bull$pend.\" alongside the LinkedIn logo to address ineffective marketing budgets, directing viewers to \"Try the campaign exercise.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_132"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,11 +120,7 @@
     {
       "source_id": "delivery_1973",
       "detail": "ad_134 ran in scope_1090 on 2025-11-03 and spent $358.24."
-    },
-    {
-      "source_id": "ad_132",
-      "detail": "Creative copy/CTA and media for ad_132."
     }
   ],
-  "rationale": "Allocate $120 to ad_132 in scope_1089 (unallocated: $0) based on confirmed evidence as of 2026-08-27. This optimizes cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%."
+  "rationale": "Allocate $120 to ad_132 in scope_1089 (unallocated: $0) based on confirmed evidence as of 2026-08-27, optimizing cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%."
 }

@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_102",
-      "element": "copy and visual hook",
-      "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (The opening scene presents a stylized advertisement for CHAGEE's Tiramisu milk tea, featuring two polaroid-style photos set against a light background with handwritten notes describing its ingredients. The key visual highlights a cup of Da Hong Pao tea with a silky cap, cocoa dusting, and a tiramisu base, complemented by text at the bottom that reads \"tearamisu Da Hong Pao Milk tea with Cap.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual_summary",
+      "reference": "polaroid-style photos of Da Hong Pao tea with silky cap",
+      "proposed_change": "Increase the scale of the product cup relative to the polaroid background to occupy at least 70% of the frame.",
+      "reason": "Testing whether a larger product crop improves pickup conversion rates while maintaining the secondary_value of 4.17%, which is within the 8.0% limit.",
       "source_id": "ad_102"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Standard crop of Da Hong Pao tiramisu drink",
+        "Large product crop of Da Hong Pao tiramisu drink"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual product crop size"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad copy",
+        "target audience",
+        "ad placement platform"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps paid_pickup_cancellation_rate <= 8.0% after both arms settle.",
+      "decision_rule": "Switch to the larger crop if the cost_per_outcome decreases significantly compared to the standard while keeping the paid_pickup_cancellation_rate <= 8.0%.",
       "estimated_cost_usd": 54,
       "available_for_test_usd": 54,
       "fits_budget": true
@@ -190,11 +188,7 @@
     {
       "source_id": "delivery_805",
       "detail": "ad_101 ran in Orange County on 2026-07-11 and spent $106.0."
-    },
-    {
-      "source_id": "ad_102",
-      "detail": "Creative copy/CTA and media for ad_102."
     }
   ],
-  "rationale": "Allocate $51 to ad_102 in scope_323, $71 to ad_101 in scope_324 (unallocated: $54) based on confirmed evidence as of 2026-07-22, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%. Proposed test costs $54 vs $54 available (fits_budget=True)."
+  "rationale": "The total budget of $176.00 funds $122.00 in rollout allocations for ad_101 and ad_102, leaving exactly $54.00 available for the requested test in Los Angeles. This $54.00 budget supports a valid comparison with two arms of $27.00 each, meeting the minimum media requirement per arm. Ad_102 in scope_323 is selected as the baseline because it meets the secondary limit with a cancellation rate of 4.17%."
 }

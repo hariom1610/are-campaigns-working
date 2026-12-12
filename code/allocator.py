@@ -68,6 +68,11 @@ def allocate_budget(
         if c.scope_max_spend_usd is not None:
             remaining_scope_cap[c.scope_id] = float(math.floor(c.scope_max_spend_usd))
 
+    # Track question-embedded shared ad caps (e.g. ad_135 and ad_136 together <= $110)
+    remaining_shared_caps: list[list[Any]] = [
+        [set(ad_ids), float(math.floor(cap))] for ad_ids, cap in req.shared_ad_caps
+    ]
+
     for c in eligible_passing:
         if remaining_budget <= 0:
             break
@@ -77,6 +82,9 @@ def allocate_budget(
             cap = min(cap, c.effective_cap_usd)
         if c.scope_id in remaining_scope_cap:
             cap = min(cap, remaining_scope_cap[c.scope_id])
+        for ad_set, rem_shared in remaining_shared_caps:
+            if c.ad_id in ad_set:
+                cap = min(cap, rem_shared)
 
         alloc_amt = int(math.floor(cap))
         if alloc_amt <= 0:
@@ -92,5 +100,8 @@ def allocate_budget(
         remaining_budget -= alloc_amt
         if c.scope_id in remaining_scope_cap:
             remaining_scope_cap[c.scope_id] -= alloc_amt
+        for shared_entry in remaining_shared_caps:
+            if c.ad_id in shared_entry[0]:
+                shared_entry[1] -= alloc_amt
 
     return allocations, remaining_budget

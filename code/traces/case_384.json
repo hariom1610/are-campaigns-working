@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_92",
-      "element": "copy and visual hook",
-      "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a clean, side-profile product shot of a white and navy blue Nike Air Monarch IV sneaker against a plain white background. The ad showcases the shoe's chunky design, signature swoosh, and \"AIR\" branding on the heel, accompanied by the copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" and a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_92"
+      "element": "cta",
+      "reference": "Shop Now",
+      "proposed_change": "Update CTA to 'See available sizes' to align with the higher conversion intent observed in peer creative ad_93.",
+      "reason": "ad_93 achieved a better secondary metric performance (7.35%) while using a more specific CTA, suggesting user preference for inventory transparency.",
+      "source_id": "ad_93"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Current 'Shop Now' call-to-action",
+        "Modified 'See available sizes' call-to-action"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "creative copy",
+        "product imagery",
+        "scope_id"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a cost_per_outcome below the current ad_92 baseline of 4.72 while ensuring the eligible_air_monarch_iv_return_rate remains under 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_2225",
       "detail": "Referenced delivery delivery_2225 (ad_95) on 2026-09-16, spend $337.85, 23360 impressions, 705 clicks."
-    },
-    {
-      "source_id": "ad_92",
-      "detail": "Creative copy/CTA and media for ad_92."
     }
   ],
-  "rationale": "Allocate $125 to ad_92 in scope_1271 (unallocated: $0) based on confirmed evidence as of 2026-09-27, optimizing cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%."
+  "rationale": "New Balance metrics are not present in delivery_2225, so Nike performance data must be used for engagement targets. For retained orders, ad_92 currently delivers a cost_per_outcome of 4.72 and a return rate of 6.25%, both of which meet the secondary limit of <= 10.0%. Sustained spend is justified for ad_92 given its superior cost_per_outcome compared to ad_93's 6.43."
 }

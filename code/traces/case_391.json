@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_220",
-      "element": "video opening",
+      "element": "video_segment",
       "reference": "00:06–00:08",
-      "proposed_change": "Lead with the high-engagement segment at 00:06–00:08 (The opening scene features a woman walking out of a house with Amazon Grocery bags delivered to her doorstep, followed by scenes of her using the Amazon app and talking about her husband's health kick. The key visual product is Amazon Grocery, offering low prices on essentials with on-screen text reading \"Low prices, every day\" and concluding with the tagline \"Spend less. Smile more.\").",
-      "reason": "Segment video-segment_619 recorded 83 CTA clicks across 8612 starts.",
-      "source_id": "video-segment_619"
+      "proposed_change": "Test an alternative segment emphasizing product close-ups instead of the existing 83-click segment at 00:06-00:08.",
+      "reason": "This segment drove the highest engagement (83 clicks) in ad_220; testing a variation here isolates the impact of product-specific messaging on first-basket conversion.",
+      "source_id": "ad_220"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Current ad_220 with existing video segments.",
+        "Variant: ad_220 with modified 00:06–00:08 segment highlighting fresh grocery variety."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "00:06–00:08 visual segment content"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps substitution_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the substitution_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:06–00:08 had 83 CTA clicks."
     }
   ],
-  "rationale": "Allocate $160 to ad_220 in scope_1275 (unallocated: $0) based on confirmed evidence as of 2026-07-03, optimizing cost_per_outcome while keeping substitution_rate <= 10.0%."
+  "rationale": "Ad_220 is ready for rollout having achieved a primary value of $6.04 CPO with a compliant 7.41% substitution rate, outperforming ad_221's $8.10 CPO. The completed ab-test_391 confirmed both creatives passed the 10.0% substitution threshold, but ad_220 generated 110 outcomes against 82 for ad_221 with identical $664.08 spend. Consequently, ad_220 is selected for the Atlanta account to maximize first-basket fulfillment."
 }

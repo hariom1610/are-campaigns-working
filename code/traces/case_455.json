@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_216",
-      "element": "copy and visual hook",
-      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delive",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene shows a male model against a plain white background wearing a black Nike polo shirt. Key details include the visible Nike logo on the chest and promotional text offering a first-order discount for new users in the Flipkart app.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+      "proposed_change": "Introduce a localized incentive-based headline variant in English that explicitly calls out the ₹100 discount value used in ad_90.",
+      "reason": "ad_216 is the clear performance leader with a CPO of $5.47 compared to $7.38 for ad_217; adding specific offer value could further optimize conversion.",
       "source_id": "ad_216"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_216 (English copy)",
+        "ad_216_variant (English copy with explicit ₹100 discount mention)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy value proposition"
       ],
       "held_fixed": [
-        "audience",
+        "visual_summary",
+        "cta",
         "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "audience",
+        "destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_order_delivery_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a first_order_delivery_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +176,7 @@
     {
       "source_id": "ab-test_455",
       "detail": "Completed comparison ab-test_455 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_216",
-      "detail": "Creative copy/CTA and media for ad_216."
     }
   ],
-  "rationale": "Allocate $120 to ad_216 in scope_1301 (unallocated: $0) based on confirmed evidence as of 2026-11-19, optimizing cost_per_outcome while keeping first_order_delivery_failure_rate <= 10.0%."
+  "rationale": "Ad_216 outperformed ad_217 with a CPO of $5.47 vs $7.38, while both met the secondary metric threshold of <= 10.0% failure rate (7.46% and 7.81% respectively). Budget is approved for ad_216 as the rollout-ready creative since it effectively converts within the defined objective constraints. The follow-up test isolates the copy's offer clarity to determine if explicit pricing increases conversion efficiency."
 }

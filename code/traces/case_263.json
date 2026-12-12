@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_61",
-      "element": "copy and visual hook",
-      "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Schedule a test post' and visual (creative asset).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_61"
+      "ad_variant_id": "ad_58",
+      "element": "ad_copy",
+      "reference": "Schedule a test post / Open on the calendar",
+      "proposed_change": "Incorporate 'Scheduling checklist' from ad_61 to provide clearer user value proposition.",
+      "reason": "ad_58 has zero qualifying outcomes; aligning copy with the higher-performing ad_61 may improve engagement.",
+      "source_id": "ad_58"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_58 with current calendar-focused copy",
+        "ad_58 with revised checklist-focused copy"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "cta",
+        "visual_summary"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps two_channel_publication_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "Proceed with A/B test only if ad_58 qualifying outcomes remain zero, ensuring primary cost_per_outcome objective is met while keeping secondary_metric <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_1015",
       "detail": "ad_58 ran in scope_460 on 2026-03-16 and spent $132.56."
-    },
-    {
-      "source_id": "ad_61",
-      "detail": "Creative copy/CTA and media for ad_61."
     }
   ],
-  "rationale": "Allocate $67 to ad_61 in scope_459 (unallocated: $68) based on confirmed evidence as of 2026-04-07, optimizing cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%."
+  "rationale": "Ad_58 currently shows null qualifying outcomes with a spend of 265.16 USD, while ad_61 has achieved 44 outcomes. Both ads maintain a secondary_metric well within the 12.0% failure limit at 10.32% and 10.11% respectively. Given the stagnant performance of ad_58, a creative refresh is required to potentially stimulate outcome generation before further budget is committed."
 }

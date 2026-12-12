@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_05",
-      "element": "copy and visual hook",
-      "reference": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (A woman gestures toward an open white chest of drawers that is dangerously tilted forward with objects spilling off the top. The scene emphasizes home safety through the visual message that anchoring furniture prevents dangerous tipping hazards.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_05"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps kit_eligibility_rejection_rate <= 12.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_261",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1553",
       "detail": "ad_05 ran in Chicago on 2025-03-10 and spent $348.9."
-    },
-    {
-      "source_id": "ad_05",
-      "detail": "Creative copy/CTA and media for ad_05."
     }
   ],
   "rationale": "Allocate $60 to ad_05 in scope_804, $35 to ad_05 in scope_805 (unallocated: $25) based on confirmed evidence as of 2026-01-28, optimizing cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."

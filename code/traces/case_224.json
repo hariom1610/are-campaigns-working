@@ -106,12 +106,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_97",
-      "element": "copy and visual hook",
-      "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The ad opens with a retro-themed scene featuring two models wearing Puma apparel and sneakers in a room with vintage decor, a boombox, and art prints. The overlay text reads: 'Early Access and much more are waiting for you on the PUMA App PUMA APP' accompanied by an 'Install Now' call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_97"
+      "ad_variant_id": "ad_98",
+      "element": "ad_copy",
+      "reference": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+      "proposed_change": "Move the mention of 'place your first app order' to the opening clause of the ad copy.",
+      "reason": "Testing if early positioning of the first-order cue reduces low-intent installs while maintaining the 6.76% uninstall rate.",
+      "source_id": "ad_98"
     }
   ],
   "comparisons": [
@@ -119,20 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Current copy with late-stage ordering CTA",
+        "Test: Copy with primary order cue moved to the start"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy phrasing"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "cta"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a seven_day_uninstall_rate <= 10.0% while achieving the lowest cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -191,11 +188,7 @@
     {
       "source_id": "delivery_2398",
       "detail": "ad_98 ran in Texas on 2026-10-03 and spent $880.64."
-    },
-    {
-      "source_id": "ad_97",
-      "detail": "Creative copy/CTA and media for ad_97."
     }
   ],
-  "rationale": "Allocate $45 to ad_97 in scope_1398, $75 to ad_98 in scope_1399 (unallocated: $10) based on confirmed evidence as of 2026-10-14, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+  "rationale": "The current allocation is $45 for ad_97 (scope_1398) and $75 for ad_98 (scope_1399), with $10 unallocated. The proposed creative test should not affect today's spend as it is currently awaiting approval. AD_99 is excluded from consideration because its 15.0% uninstall rate exceeds the 10.0% secondary limit."
 }

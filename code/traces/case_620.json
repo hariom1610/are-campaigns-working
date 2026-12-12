@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_64",
-      "element": "copy and visual hook",
-      "reference": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The opening scene displays a DraftKings advertisement set against a football field background, highlighting a user who won $50,000 with a single $3 lineup. Key visual details include the DraftKings and NFL logos, promotional text stating the winning amount, and a smartphone mockup displaying a winning fantasy lineup totaling 243.64 points.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_64"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps install_eligibility_rejection_rate <= 5.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_620",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1944",
       "detail": "ad_64 ran in designated area B on 2026-05-18 and spent $744.56."
-    },
-    {
-      "source_id": "ad_64",
-      "detail": "Creative copy/CTA and media for ad_64."
     }
   ],
   "rationale": "Allocate $70 to ad_64 in scope_1068, $35 to ad_64 in scope_1069 (unallocated: $35) based on confirmed evidence as of 2026-09-16, optimizing cost_per_outcome while keeping install_eligibility_rejection_rate <= 5.0%."

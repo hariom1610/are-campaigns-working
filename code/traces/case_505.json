@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_117",
-      "element": "copy and visual hook",
-      "reference": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear C",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (Here's a brief description of the video:\n\nThe video opens with two sisters dancing in an airport, setting a fun and adventurous tone. Throughout the clip, they use JBL Soundgear Clips during activities like a 5K run and a music festival, highlighting the product's open-sound technology and versatility.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_117"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_soundgear_clips_return_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_505",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1802",
       "detail": "ad_118 ran in Florida on 2026-07-01 and spent $623.7."
-    },
-    {
-      "source_id": "ad_117",
-      "detail": "Creative copy/CTA and media for ad_117."
     }
   ],
   "rationale": "Allocate $75 to ad_117 in scope_975, $35 to ad_118 in scope_976 (unallocated: $40) based on confirmed evidence as of 2026-07-15, optimizing cost_per_outcome while keeping eligible_soundgear_clips_return_rate <= 10.0%."

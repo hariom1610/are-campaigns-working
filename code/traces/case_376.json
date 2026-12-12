@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_204",
-      "element": "video opening",
-      "reference": "00:21–00:23",
-      "proposed_change": "Lead with the high-engagement segment at 00:21–00:23 (Sure! The video starts with text that says 'Now that you can build faster, launch sooner with Stripe' on a blue background. The video transitions to a Stripe screen demonstrating the process of creating a product and payment link.).",
-      "reason": "Segment video-segment_580 recorded 26 CTA clicks across 4292 starts.",
-      "source_id": "video-segment_580"
+      "ad_variant_id": "ad_205",
+      "element": "CTA",
+      "reference": "Sign Up",
+      "proposed_change": "Change CTA from 'Sign Up' to 'Learn More' to test if informational friction impacts checkout conversion rates for Stripe Payment Links.",
+      "reason": "The winning variant ad_205 currently uses 'Sign Up', while the runner-up used 'Learn More'; isolating the CTA allows us to determine if the superior CPO of $7.87 is driven by the CTA or the video visual content.",
+      "source_id": "ab-test_376"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_205 with original 'Sign Up' CTA",
+        "ad_205 with new 'Learn More' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "Video content"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a live_mode_misrouting_rate <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:21–00:23 had 26 CTA clicks."
     }
   ],
-  "rationale": "Allocate $140 to ad_205 in scope_1263 (unallocated: $0) based on confirmed evidence as of 2026-10-23, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+  "rationale": "Ad_205 is the winning variant with a cost_per_outcome of $7.87 compared to $10.65 for ad_204, both meeting the secondary metric limit of 0.0% misrouting. As of 2026-10-23, ad_205 is approved for rollout as it successfully processed 46 qualifying outcomes against a $362.2 spend in ab-test_376. The follow-up test will isolate the CTA influence while keeping all other variables constant to refine performance."
 }

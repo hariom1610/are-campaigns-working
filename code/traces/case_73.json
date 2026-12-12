@@ -74,37 +74,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_135",
-      "element": "copy and visual hook",
-      "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Open the starter exercise' and visual (Sure! Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_135"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_73",
@@ -153,11 +124,7 @@
     {
       "source_id": "delivery_1987",
       "detail": "ad_136 ran in scope_1101 on 2026-09-01 and spent $439.32."
-    },
-    {
-      "source_id": "ad_135",
-      "detail": "Creative copy/CTA and media for ad_135."
     }
   ],
-  "rationale": "Based on delivery_1988, allocate $125 to ad_135 in scope_1100 as of 2026-10-10 with $0 unallocated. This optimizes cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
+  "rationale": "Allocate $125 to ad_135 in scope_1100 (unallocated: $0) based on confirmed evidence as of 2026-10-10, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
 }

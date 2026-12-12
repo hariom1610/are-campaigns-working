@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_42",
-      "element": "copy and visual hook",
-      "reference": "Share photos with your friends on different phones. See how Quick Share works on the Galax",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Sure, here is a brief description of the Samsung ad:\n\nThe video opens with a man complaining that he can't share photos easily with friends who have different phones. Samsung presents the Galaxy Z Fold8 with Quick Share, which is compatible with AirDrop, making it easy to share with anyone.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_42"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_fold8_return_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_584",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1884",
       "detail": "ad_42 ran in Texas on 2026-03-08 and spent $1007.38."
-    },
-    {
-      "source_id": "ad_42",
-      "detail": "Creative copy/CTA and media for ad_42."
     }
   ],
   "rationale": "Allocate $80 to ad_42 in scope_1033, $35 to ad_42 in scope_1034 (unallocated: $45) based on confirmed evidence as of 2026-03-25, optimizing cost_per_outcome while keeping eligible_fold8_return_rate <= 10.0%."

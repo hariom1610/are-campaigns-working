@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_101",
-      "element": "copy and visual hook",
-      "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (This promotional ad from CHAGEE introduces two variations of its new tiramisu tea series, specifically featuring the \"tea'ramisu Matcha Latte\" both with and without a silky cap. The image provides a detailed breakdown of the drink's layers, pointing out the matcha tea base and tiramisu base, alongside descriptive text highlighting their earthy, creamy, and indulgent flavor profiles.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_101"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -137,11 +128,7 @@
     {
       "source_id": "delivery_2007",
       "detail": "ad_106 ran in scope_1114 on 2026-06-25 and spent $842.17."
-    },
-    {
-      "source_id": "ad_101",
-      "detail": "Creative copy/CTA and media for ad_101."
     }
   ],
-  "rationale": "Based on confirmed evidence as of 2026-07-24, allocate $135 to ad_101 in scope_1113, leaving $0 unallocated. This allocation optimizes cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."
+  "rationale": "Allocate $135 to ad_101 in scope_1113 (unallocated: $0) based on confirmed evidence as of 2026-07-24, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."
 }

@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_117",
-      "element": "copy and visual hook",
-      "reference": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear C",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (Here's a brief description of the video:\n\nThe video opens with two sisters dancing in an airport, setting a fun and adventurous tone. Throughout the clip, they use JBL Soundgear Clips during activities like a 5K run and a music festival, highlighting the product's open-sound technology and versatility.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual",
+      "reference": "The video opens with two sisters dancing in an airport",
+      "proposed_change": "Replace the opening airport dancing sequence with a close-up demonstration of the Soundgear Clips being placed on the ear.",
+      "reason": "This directly addresses the creative research question regarding ear fit while maintaining the 'fun and adventurous' context implied by the use case.",
       "source_id": "ad_117"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Arm A: Original creative (airport dancing opening)",
+        "Arm B: Modified creative (ear-fit demonstration opening)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Initial visual segment"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Use case",
+        "Ad copy",
+        "CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_soundgear_clips_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the creative that minimizes cost per outcome while maintaining a secondary metric of <= 10.0% return rate."
     }
   ],
   "evidence_refs": [
@@ -191,11 +189,7 @@
     {
       "source_id": "delivery_2411",
       "detail": "ad_118 ran in Florida on 2026-07-03 and spent $349.35."
-    },
-    {
-      "source_id": "ad_117",
-      "detail": "Creative copy/CTA and media for ad_117."
     }
   ],
-  "rationale": "Allocate $55 to ad_117 in scope_1407, $85 to ad_118 in scope_1408 (unallocated: $10) based on confirmed evidence as of 2026-07-14, optimizing cost_per_outcome while keeping eligible_soundgear_clips_return_rate <= 10.0%."
+  "rationale": "The current allocation is $55 for scope_1407 and $85 for scope_1408, with $10 unallocated. Ad_117 and ad_118 meet the secondary limit of 10.0% with return rates of 6.45% and 6.67% respectively, whereas ad_121 fails at 14.94% and should be excluded from future spend. The creative comparison should not affect today's spend because the test is awaiting approval, but future iterations should prioritize ad_117's current efficiency (3.18 cost/outcome) while investigating the visual fit inquiry."
 }

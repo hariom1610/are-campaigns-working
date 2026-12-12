@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_63",
-      "element": "copy and visual hook",
-      "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app a",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The opening scene features a dark, textured background resembling dragon scales with an orange header that reads \"INTRODUCING\" above the bold title \"BATTLE ROYALE.\" Key visual elements include the DraftKings logo paired with the NFL shield, along with fine print detailing gambling help resources and eligibility requirements.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_63"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps install_eligibility_rejection_rate <= 5.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_552",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1860",
       "detail": "ad_64 ran in designated area B on 2026-05-27 and spent $1188.6."
-    },
-    {
-      "source_id": "ad_63",
-      "detail": "Creative copy/CTA and media for ad_63."
     }
   ],
   "rationale": "Allocate $70 to ad_63 in scope_1013, $35 to ad_64 in scope_1014 (unallocated: $35) based on confirmed evidence as of 2026-09-16, optimizing cost_per_outcome while keeping install_eligibility_rejection_rate <= 5.0%."

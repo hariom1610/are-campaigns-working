@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_47",
-      "element": "copy and visual hook",
-      "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The scene opens with a perspective view down a modern data center aisle featuring perforated raised flooring, overhead lighting, and glass doors at the far end, lined along the left side by tall server racks housing stacked, gold-faced NVIDIA DGX systems and networking hardware. While the accompanying ad copy promotes a downloadable NVIDIA DGX guide on AI deployment cost and capacity planning, the image itself contains no overlaid on-screen text or call-to-action elements.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_47"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_441",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1724",
       "detail": "ad_47 ran in West Coast on 2026-08-04 and spent $218.94."
-    },
-    {
-      "source_id": "ad_47",
-      "detail": "Creative copy/CTA and media for ad_47."
     }
   ],
   "rationale": "Allocate $60 to ad_47 in scope_921, $35 to ad_47 in scope_922 (unallocated: $25) based on confirmed evidence as of 2026-08-20, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."

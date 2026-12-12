@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_23",
-      "element": "copy and visual hook",
-      "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster n",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Certainly! The video opens with a purple background covered in white dots resembling snow and text reading “Send a free gift secretly to someone special.” Below the text, the Cadbury Secret Santa logo is displayed along with a call to action to “Search Cadbury Secret Santa” and some terms and conditions.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_23"
+      "ad_variant_id": "ad_21",
+      "element": "visual_summary",
+      "reference": "The video opens with a purple shutter rolling up inside a \"Cadbury Secret Santa Postal Service\" booth window",
+      "proposed_change": "Incorporate the \"Search Cadbury Secret Santa\" call-to-action text overlay directly into the visual window scene to match the high-performing format of ad_23.",
+      "reason": "ad_21 has zero qualifying outcomes compared to 60 for ad_23, suggesting the lack of explicit search instructions hinders conversion.",
+      "source_id": "ad_21"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_21 (Baseline current video)",
+        "ad_21_variant (Updated with search CTA overlay)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_summary CTA inclusion"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "budget_allocation_strategy",
+        "target_audience"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps rejected_eligible_area_claim_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select variant that minimizes cost_per_outcome while maintaining a rejected_eligible_area_claim_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_1274",
       "detail": "ad_21 ran in scope_629 on 2026-11-16 and spent $222.3."
-    },
-    {
-      "source_id": "ad_23",
-      "detail": "Creative copy/CTA and media for ad_23."
     }
   ],
-  "rationale": "Allocate $67 to ad_23 in scope_628 (unallocated: $68) based on confirmed evidence as of 2026-12-09, optimizing cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0%."
+  "rationale": "Ad_21 has zero qualifying outcomes and a spend of $444.60, confirming the account note requirement to trigger a follow-up test. While ad_23 achieved 60 outcomes with a confirmed cost_per_outcome of 8.8, both ads meet the secondary limit of <= 8.0% with secondary values of 5.97 and 6.06 respectively. We should commit to modifying ad_21's visuals to mirror the effective search-prompting elements of ad_23."
 }

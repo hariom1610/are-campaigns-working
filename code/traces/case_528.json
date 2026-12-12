@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_174",
-      "element": "copy and visual hook",
-      "reference": "Check the PUMA app for products you can order during the drop.\nLooking for early-access dr",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The ad opens with a retro-themed scene featuring two models wearing Puma apparel and sneakers in a room with vintage decor, a boombox, and art prints. The overlay text reads: 'Early Access and much more are waiting for you on the PUMA App PUMA APP' accompanied by an 'Install Now' call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_174"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -96,28 +87,9 @@
         "This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placin"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-09-04."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA treatment ran on Instagram feed in Colorado on 2026-09-04."
       ],
       "finding": "arm_01 (ad_97, delivery_651): $486.92 spend, 84 outcomes (CPO $5.8), seven_day_uninstall_rate 9.47% (63/665, PASS); arm_02 (ad_174, delivery_652): $486.92 spend, 147 outcomes (CPO $3.31), seven_day_uninstall_rate 8.85% (70/791, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,10 +140,6 @@
     {
       "source_id": "ab-test_528",
       "detail": "Completed comparison ab-test_528 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_174",
-      "detail": "Creative copy/CTA and media for ad_174."
     }
   ],
   "rationale": "Allocate $130 to ad_174 in scope_211 (unallocated: $0) based on confirmed evidence as of 2026-10-17, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."

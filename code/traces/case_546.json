@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_29",
-      "element": "copy and visual hook",
-      "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the o",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (In the opening scene, an AT&T logo spins before the words “Same phones. New plan.” appear.  In the final frame, four hands hold up different phones with colorful cases, and text highlights the $25/mo per line for 4 lines unlimited offer.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_29"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps number_transfer_failure_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_546",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1851",
       "detail": "ad_29 ran in Houston on 2025-05-15 and spent $385.6."
-    },
-    {
-      "source_id": "ad_29",
-      "detail": "Creative copy/CTA and media for ad_29."
     }
   ],
   "rationale": "Allocate $72 to ad_29 in scope_1008, $35 to ad_29 in scope_1009 (unallocated: $38) based on confirmed evidence as of 2026-03-12, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."

@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_131",
-      "element": "copy and visual hook",
-      "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign fro",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (A man lies uncomfortably in a stylized, modern green lounge chair while trying to work on a laptop, visually symbolizing wasted marketing budgets. The ad features bold white text reading \"Cut the bull$pend.\" and the LinkedIn logo, promoting LinkedIn Ads as a tool to drive revenue.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_131"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1292",
       "detail": "ad_131 ran in scope_641 on 2026-08-04 and spent $496.4."
-    },
-    {
-      "source_id": "ad_131",
-      "detail": "Creative copy/CTA and media for ad_131."
     }
   ],
   "rationale": "Allocate $120 to ad_131 in scope_640 (unallocated: $0) based on confirmed evidence as of 2026-08-29, optimizing cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%."

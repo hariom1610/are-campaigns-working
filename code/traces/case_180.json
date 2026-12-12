@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_50",
-      "element": "copy and visual hook",
-      "reference": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and che",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (The video's opening scene shows several Calico Critters standing in front of a dollhouse, with the Calico Critters logo above them. The on-screen text identifies the product as the Red Roof Cozy Cottage Starter House.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_50"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_942",
       "detail": "ad_50 ran in scope_412 on 2026-11-10 and spent $1310.1."
-    },
-    {
-      "source_id": "ad_50",
-      "detail": "Creative copy/CTA and media for ad_50."
     }
   ],
   "rationale": "Allocate $125 to ad_50 in scope_411 (unallocated: $0) based on confirmed evidence as of 2026-12-20, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."

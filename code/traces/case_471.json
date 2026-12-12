@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_153",
-      "element": "copy and visual hook",
-      "reference": "Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leathere",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (stack leatherette fit and finish 2566306807184176).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_153"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -99,25 +90,6 @@
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects treatment ran on Instagram feed in Mumbai on 2025-12"
       ],
       "finding": "arm_01 (ad_33, delivery_561): $981.6 spend, 112 outcomes (CPO $8.76), eligible_case_return_rate 8.74% (72/824, PASS); arm_02 (ad_153, delivery_562): $981.6 spend, 184 outcomes (CPO $5.33), eligible_case_return_rate 9.2% (64/696, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_case_return_rate <= 10.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,10 +140,6 @@
     {
       "source_id": "ab-test_471",
       "detail": "Completed comparison ab-test_471 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_153",
-      "detail": "Creative copy/CTA and media for ad_153."
     }
   ],
   "rationale": "Allocate $150 to ad_153 in scope_152 (unallocated: $0) based on confirmed evidence as of 2026-05-16, optimizing cost_per_outcome while keeping eligible_case_return_rate <= 10.0%."

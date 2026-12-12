@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_37",
-      "element": "copy and visual hook",
-      "reference": "Save on a new iPhone 18 Pro by trading in your Android phone.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check trade-in value' and visual (The opening scene showcases a sleek, conceptual black iPhone with a redesigned pill-shaped camera module standing next to its front display. The accompanying text reads, 'Save on a new iPhone 18 Pro by trading in your Android phone,' accompanied by the 'Check trade-in value' call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_37"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1208",
       "detail": "ad_37 ran in scope_587 on 2026-10-06 and spent $1427.91."
-    },
-    {
-      "source_id": "ad_37",
-      "detail": "Creative copy/CTA and media for ad_37."
     }
   ],
   "rationale": "Allocate $155 to ad_37 in scope_586 (unallocated: $0) based on confirmed evidence as of 2026-11-08, optimizing cost_per_outcome while keeping invalid_estimate_rate <= 8.0%."

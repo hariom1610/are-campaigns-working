@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_197",
-      "element": "video opening",
-      "reference": "00:08–00:10",
-      "proposed_change": "Lead with the high-engagement segment at 00:08–00:10 (In the opening scene, an AT&T logo spins before the words “Same phones. New plan.” appear.  In the final frame, four hands hold up different phones with colorful cases, and text highlights the $25/mo per line for 4 lines unlimited offer.).",
-      "reason": "Segment video-segment_535 recorded 66 CTA clicks across 9895 starts.",
-      "source_id": "video-segment_535"
+      "element": "CTA",
+      "reference": "Shop Now",
+      "proposed_change": "Test an alternative CTA such as 'See Eligibility' to isolate whether the current higher performance is driven by the 'Shop Now' instruction or the video segment timing.",
+      "reason": "ad_197 achieved a lower cost per outcome ($23.07 vs $31.57) and lower transfer failure rate (6.45% vs 7.35%) compared to ad_196, but requires isolation of the CTA versus timing factors for optimization.",
+      "source_id": "ab-test_127"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_197 with current CTA 'Shop Now'",
+        "ad_197 with revised CTA 'See Eligibility'"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "Creative visual assets"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps number_transfer_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a number_transfer_failure_rate <= 10.0% while achieving the lowest cost per outcome."
     }
   ],
   "evidence_refs": [
@@ -178,9 +178,13 @@
       "detail": "Completed comparison ab-test_127 across arm_01,arm_02."
     },
     {
+      "source_id": "video-segment_532",
+      "detail": "Video segment 00:02–00:04 had 59 CTA clicks."
+    },
+    {
       "source_id": "video-segment_535",
       "detail": "Video segment 00:08–00:10 had 66 CTA clicks."
     }
   ],
-  "rationale": "Allocate $145 to ad_197 within scope_1122 as of 2026-03-13, with $0 currently unallocated. This optimizes cost_per_outcome while maintaining a number_transfer_failure_rate of 10.0% or lower based on confirmed evidence."
+  "rationale": "Ad_197 is the optimal choice for the Dallas–Fort Worth placement, having delivered 26 outcomes at a cost of $23.07 per outcome and a transfer failure rate of 6.45%, both of which outperform ad_196. The initial test, ab-test_127, confirmed that ad_197 passed the secondary metric limit of <= 10.0% with a spend of $599.76. We will roll out ad_197 immediately and conduct an A/B test on the CTA to isolate its impact on conversion."
 }

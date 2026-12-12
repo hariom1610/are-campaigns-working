@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_167",
-      "element": "copy and visual hook",
-      "reference": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the A",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The ad image features an Amul ice cream parlour storefront with a modern interior, featuring seating areas and promotional graphics on the walls. The overlay text reads, \"YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU\" along with the parlour's location details in Maharashtra.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_167"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -99,25 +90,6 @@
         "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
       ],
       "finding": "arm_01 (ad_71, delivery_617): $352.23 spend, 48 outcomes (CPO $7.34), invalid_campaign_code_rate 9.17% (30/327, PASS); arm_02 (ad_167, delivery_618+delivery_619): $352.23 spend, 81 outcomes (CPO $4.35), invalid_campaign_code_rate 8.41% (27/321, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_campaign_code_rate <= 10.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -188,10 +160,6 @@
     {
       "source_id": "ab-test_457",
       "detail": "Completed comparison ab-test_457 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_167",
-      "detail": "Creative copy/CTA and media for ad_167."
     }
   ],
   "rationale": "Allocate $150 to ad_167 in scope_189 (unallocated: $0) based on confirmed evidence as of 2026-05-22, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."

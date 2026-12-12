@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_98",
-      "element": "copy and visual hook",
-      "reference": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The scene features a woman in a black-and-white PUMA track jacket leaning on a white studio pedestal while holding a smartphone under bright purple lighting. There is no on-screen text aside from a white PUMA logo in the top-right corner, which pairs with the ad copy and \"Install Now\" CTA to promote exclusive drops and offers on the PUMA App.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_98"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_2112",
       "detail": "ad_99 ran in scope_1189 on 2026-09-17 and spent $691.32."
-    },
-    {
-      "source_id": "ad_98",
-      "detail": "Creative copy/CTA and media for ad_98."
     }
   ],
   "rationale": "Allocate $130 to ad_98 in scope_1188 (unallocated: $0) based on confirmed evidence as of 2026-10-16, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."

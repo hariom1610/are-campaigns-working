@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_24",
-      "element": "copy and visual hook",
-      "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad features an orange and white promotional graphic for a Postman guide titled \"API Platform Engineering: From API Sprawl to Governed by Default,\" accompanied by the headline \"A faster way to tame API sprawl\" and a call-to-action button to \"Read the guide.\" It addresses platform engineering tips for growing API footprints to help manage and govern API sprawl effectively.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Teams building the same API twice?",
+      "proposed_change": "Shift from a question-based hook to a value-proposition hook such as 'Master API ownership and governance.'",
+      "reason": "The current variant ad_24 has a lower CPO of 5.29 compared to ad_25 at 7.40, indicating higher efficiency; refining the opening copy may further optimize lead quality.",
       "source_id": "ad_24"
     }
   ],
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_24 copy: Teams building the same API twice?",
+        "ad_25 copy: Building APIs in financial services?"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "opening_hook_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
         "CTA",
-        "spend per arm"
+        "placement",
+        "PDF_content"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant with the lower cost_per_outcome provided the failed_guide_delivery_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -157,11 +155,7 @@
     {
       "source_id": "delivery_2273",
       "detail": "ad_25 ran in scope_1307 on 2026-01-14 and spent $87.21."
-    },
-    {
-      "source_id": "ad_24",
-      "detail": "Creative copy/CTA and media for ad_24."
     }
   ],
-  "rationale": "Allocate $110 to ad_24 in scope_1306 (unallocated: $30) based on confirmed evidence as of 2026-02-22, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+  "rationale": "The team has 30 USD in unallocated funds, which is sufficient to facilitate a test alongside the existing scope_1306 allocations. Both ad_24 and ad_25 currently meet the secondary metric limit of <= 8.0%, with ad_24 delivering a CPO of 5.29 and ad_25 delivering 7.40. A meaningful comparison is feasible by the February 25 readout using the remaining budget to test opening-copy variations while maintaining the required ad elements."
 }

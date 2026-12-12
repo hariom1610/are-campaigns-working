@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_152",
-      "element": "copy and visual hook",
-      "reference": "Check all four devices before you start switching your household.\nBring four eligible phon",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The opening scene features several hands holding colorful smartphones against a bright blue background to advertise AT&T unlimited plans starting at $25 per month per line for four lines. The on-screen text highlights the pricing offer, promotional details, and fine print regarding network speeds and taxes.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_152"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -96,7 +87,7 @@
         "This is the AT&T treatment in Dallas–Fort Worth. The caption opens with “Check all four devices before you start switching your household.” The button reads “Learn More”. Added an opening line to the existing ad copy. Th"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-03-01."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T treatment ran on Instagram feed in Dallas–Fort Worth on 2026-03-01."
       ],
       "finding": "arm_01 (ad_28, delivery_558): $621.54 spend, 78 outcomes (CPO $7.97), number_transfer_failure_rate 8.57% (21/245, PASS); arm_02 (ad_152, delivery_559): $621.54 spend, 162 outcomes (CPO $3.84), number_transfer_failure_rate 8.66% (33/381, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_294",
       "detail": "Completed comparison ab-test_294 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_152",
-      "detail": "Creative copy/CTA and media for ad_152."
     }
   ],
   "rationale": "Allocate $145 to ad_152 in scope_150 (unallocated: $0) based on confirmed evidence as of 2026-03-14, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."

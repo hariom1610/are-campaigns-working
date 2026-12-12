@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_09",
-      "element": "copy and visual hook",
-      "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (This Target ad for the Apple Watch Series 12 highlights the smartwatch featuring the most accurate heart rate sensing in a wearable. The promotional visual showcases two angles of the watch with a bronze-colored Milanese loop band and a red heart rate interface on the screen, accompanied by Target Circle Card savings details and a \"Shop Now\" call-to-action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_09"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Target treatment in Twin Cities. The caption opens with “Check holiday pickup availability for this Apple Watch before you order.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+        "This is the Target control in Twin Cities. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”. Arm B contains the change. Added"
       ],
       "held_fixed": [
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-05."
       ],
       "finding": "arm_01 (ad_09, delivery_532): $814.87 spend, 91 outcomes (CPO $8.95), late_gift_fulfillment_rate 5.49% (35/637, PASS); arm_02 (ad_145, delivery_533): $814.87 spend, 154 outcomes (CPO $5.29), late_gift_fulfillment_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves max_confirmed_outcomes and keeps late_gift_fulfillment_rate <= 6.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,11 +140,7 @@
     {
       "source_id": "ab-test_128",
       "detail": "Completed comparison ab-test_128 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_09",
-      "detail": "Creative copy/CTA and media for ad_09."
     }
   ],
-  "rationale": "Allocate $125 to ad_09 in scope_133 (unallocated: $0) as of 2026-12-19 based on confirmed evidence. This optimizes max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."
+  "rationale": "Allocate $125 to ad_09 in scope_133 (unallocated: $0) based on confirmed evidence as of 2026-12-19, optimizing max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."
 }

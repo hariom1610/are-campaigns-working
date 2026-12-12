@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_163",
-      "element": "copy and visual hook",
-      "reference": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (creative asset).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_163"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_438",
       "detail": "Completed comparison ab-test_438 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_163",
-      "detail": "Creative copy/CTA and media for ad_163."
     }
   ],
   "rationale": "Allocate $135 to ad_163 in scope_179 (unallocated: $0) based on confirmed evidence as of 2026-04-10, optimizing cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%."

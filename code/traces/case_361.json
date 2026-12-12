@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_85",
-      "element": "copy and visual hook",
-      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delive",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene shows a male model against a plain white background wearing a black Nike polo shirt. Key details include the visible Nike logo on the chest and promotional text offering a first-order discount for new users in the Flipkart app.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_85"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1097",
       "detail": "ad_85 ran in scope_514 on 2026-09-17 and spent $885.72."
-    },
-    {
-      "source_id": "ad_85",
-      "detail": "Creative copy/CTA and media for ad_85."
     }
   ],
   "rationale": "Allocate $120 to ad_85 in scope_513 (unallocated: $0) based on confirmed evidence as of 2026-11-21, optimizing cost_per_outcome while keeping first_order_delivery_failure_rate <= 10.0%."

@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_37",
-      "element": "copy and visual hook",
+      "element": "ad_copy",
       "reference": "Save on a new iPhone 18 Pro by trading in your Android phone.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check trade-in value' and visual (The opening scene showcases a sleek, conceptual black iPhone with a redesigned pill-shaped camera module standing next to its front display. The accompanying text reads, 'Save on a new iPhone 18 Pro by trading in your Android phone,' accompanied by the 'Check trade-in value' call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "proposed_change": "Incorporate a mandatory device qualification verification step explicitly in the ad copy.",
+      "reason": "The current secondary metric for ad_37 is 6.25%, which is well below the 8.0% limit, but adding a model check addresses the draft question by filtering for higher-quality leads.",
       "source_id": "ad_37"
     }
   ],
@@ -119,20 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Current ad copy without explicit device verification.",
+        "Treatment: Ad copy incorporating an explicit device model verification prompt."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Targeting scope",
+        "Creative visual assets"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_estimate_rate <= 8.0% after both arms settle."
+      "decision_rule": "Prioritize the variant that maintains a cost_per_outcome below current baseline while satisfying the secondary invalid_estimate_rate limit of <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -191,11 +188,7 @@
     {
       "source_id": "delivery_2408",
       "detail": "ad_38 ran in New York on 2026-10-24 and spent $1084.09."
-    },
-    {
-      "source_id": "ad_37",
-      "detail": "Creative copy/CTA and media for ad_37."
     }
   ],
-  "rationale": "Allocate $92 to ad_37 in scope_1405, $63 to ad_38 in scope_1406 (unallocated: $0) based on confirmed evidence as of 2026-11-04, optimizing cost_per_outcome while keeping invalid_estimate_rate <= 8.0%."
+  "rationale": "The current budget of $155 is allocated as $92 to ad_37 (scope_1405) and $63 to ad_38 (scope_1406). While ad_37 and ad_38 both meet the secondary metric limit of 8.0% with rates of 6.25% and 5.59% respectively, the proposed creative test should not affect today's spend until the test receives formal approval. The comparison is recommended to validate if explicit model checks improve quality, given ad_154 failed to meet the secondary limit with a 13.4% rate."
 }

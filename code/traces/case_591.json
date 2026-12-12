@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_124",
-      "element": "copy and visual hook",
-      "reference": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coa",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check availability' and visual (The opening scene features a stack of Bose QuietComfort headphones and various earbuds against a bright blue background. The video showcases the limited-edition Coastal Collection, featuring the QuietComfort Headphones (2nd Gen) in a light blue colorway, paired with a model wearing them in a matching denim outfit.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_124"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves net_value and keeps coastal_collection_return_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_591",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1892",
       "detail": "ad_124 ran in Massachusetts on 2026-06-05 and spent $1361.36."
-    },
-    {
-      "source_id": "ad_124",
-      "detail": "Creative copy/CTA and media for ad_124."
     }
   ],
   "rationale": "Allocate $77 to ad_124 in scope_1039, $35 to ad_124 in scope_1040 (unallocated: $43) based on confirmed evidence as of 2026-06-18, optimizing net_value while keeping coastal_collection_return_rate <= 8.0%."

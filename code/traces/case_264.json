@@ -83,12 +83,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_24",
-      "element": "copy and visual hook",
-      "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad features an orange and white promotional graphic for a Postman guide titled \"API Platform Engineering: From API Sprawl to Governed by Default,\" accompanied by the headline \"A faster way to tame API sprawl\" and a call-to-action button to \"Read the guide.\" It addresses platform engineering tips for growing API footprints to help manage and govern API sprawl effectively.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_24"
+      "ad_variant_id": "ad_25",
+      "element": "ad_copy",
+      "reference": "Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+      "proposed_change": "Incorporate specific financial compliance terminology (e.g., 'ISO 20022' or 'regulatory reporting') into the benefit statement.",
+      "reason": "The objective is to test if finance-specific examples make the guide easier to recognize; sharpening the niche context will clarify the utility for the target audience.",
+      "source_id": "ad_25"
     }
   ],
   "comparisons": [
@@ -96,20 +96,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Existing general FinServ ad copy (ad_25)",
+        "New FinServ variant with explicit finance-specific compliance use-case examples"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "cta",
+        "visual_summary"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant that achieves lower cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +153,7 @@
     {
       "source_id": "delivery_2401",
       "detail": "ad_25 ran in Canada on 2025-09-06 and spent $336.12."
-    },
-    {
-      "source_id": "ad_24",
-      "detail": "Creative copy/CTA and media for ad_24."
     }
   ],
-  "rationale": "Allocate $80 to ad_24 in scope_1400, $60 to ad_25 in scope_1401 (unallocated: $0) based on confirmed evidence as of 2026-02-18, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+  "rationale": "As of 2026-02-17, the shared cap is $140, meaning $0 remains available for next week's budget because the current $140 budget is fully allocated to ad_24 ($80) and ad_25 ($60). The current rollout utilizes 57% of funds for ad_24 and 43% for ad_25, both of which currently meet the 8.0% secondary limit with secondary values of 4.6% and 5.68% respectively."
 }

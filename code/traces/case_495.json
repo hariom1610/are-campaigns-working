@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_131",
-      "element": "copy and visual hook",
-      "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign fro",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (A man lies uncomfortably in a stylized, modern green lounge chair while trying to work on a laptop, visually symbolizing wasted marketing budgets. The ad features bold white text reading \"Cut the bull$pend.\" and the LinkedIn logo, promoting LinkedIn Ads as a tool to drive revenue.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+      "proposed_change": "Move the 'draft to published' step to follow the high-level benefit, framing it as: 'Avoid wasted budgets—use the sandbox to take your first campaign from draft to published.'",
+      "reason": "Aligning the high-level benefit before the technical step directly addresses the draft creative question to improve user intent.",
       "source_id": "ad_131"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Copy with draft-to-publish step first",
+        "Copy with high-level benefit first"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy structure"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "cta",
+        "target audience"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_sandbox_publish_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a first_sandbox_publish_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2442",
       "detail": "ad_132 ran in New York on 2026-01-21 and spent $546.0."
-    },
-    {
-      "source_id": "ad_131",
-      "detail": "Creative copy/CTA and media for ad_131."
     }
   ],
-  "rationale": "Allocate $70 to ad_131 in scope_1433, $50 to ad_132 in scope_1434 (unallocated: $0) based on confirmed evidence as of 2026-08-25, optimizing cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%."
+  "rationale": "With the shared cap for ad_131 and ad_132 reduced from $128 on 2026-08-18 to $120 on 2026-08-24, the entire $120 remaining budget is currently allocated to these variants. As ad_131 and ad_132 have already met the secondary limit with failure rates of 8.33% and 6.94% respectively, any future budget shifts should prioritize the higher efficiency of ad_131's primary value of 6.5 over ad_132's 9.1 while testing the structural shift in ad copy."
 }

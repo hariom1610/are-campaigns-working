@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_194",
-      "element": "video opening",
-      "reference": "00:09–00:10",
-      "proposed_change": "Lead with the high-engagement segment at 00:09–00:10 (Sure, here is a brief description of the Samsung ad:\n\nThe video opens with a man complaining that he can't share photos easily with friends who have different phones. Samsung presents the Galaxy Z Fold8 with Quick Share, which is compatible with AirDrop, making it easy to share with anyone.).",
-      "reason": "Segment video-segment_526 recorded 91 CTA clicks across 11785 starts.",
-      "source_id": "video-segment_526"
+      "ad_variant_id": "ad_195",
+      "element": "video_segment",
+      "reference": "00:00–00:01",
+      "proposed_change": "Test a variation of the intro segment (00:00-00:01) against the remainder of the video to isolate the impact of the initial pain-point framing.",
+      "reason": "Ad_195 outperformed ad_194 with a lower CPO ($8.34 vs $11.24) while maintaining a return rate of 6.56%, well below the 10.0% limit; isolating the intro allows for testing if the specific complaint about sharing photos is the primary conversion driver.",
+      "source_id": "ab-test_456"
     }
   ],
   "comparisons": [
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Original ad_195 intro (00:00-00:01)",
+        "Variation of intro segment focusing on the social-utility benefit rather than the photo-sharing complaint"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Intro segment narrative focus"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "CTA (Learn More)",
+        "Remaining video segments (00:01-00:05)"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_fold8_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the arm with the lowest cost_per_outcome that maintains an eligible_fold8_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +183,5 @@
       "detail": "Video segment 00:09–00:10 had 91 CTA clicks."
     }
   ],
-  "rationale": "Allocate $160 to ad_195 in scope_1303 (unallocated: $0) based on confirmed evidence as of 2026-03-26, optimizing cost_per_outcome while keeping eligible_fold8_return_rate <= 10.0%."
+  "rationale": "Ad_195 is the selected creative for rollout because it achieved 93 outcomes at a $8.34 CPO, significantly outperforming ad_194's $11.24 CPO, while remaining within the secondary 10.0% return rate limit at 6.56%. The team can utilize the observed $2.90 per outcome cost efficiency gap between the two variants. A follow-up test will isolate the opening segment (00:00–00:01) of ad_195 to determine if the specific man-complaining visual is the definitive driver of the observed lift."
 }

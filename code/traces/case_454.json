@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_215",
-      "element": "copy and visual hook",
-      "reference": "Check your current phone model and condition for an eligible trade-in estimate.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check trade-in value' and visual (The opening scene showcases a sleek, concept-style iPhone with a white finish, highlighting its redesigned back camera module and front display. The accompanying copy states, \"Save on a new iPhone 18 Pro by trading in your current iPhone,\" paired with a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "cta",
+      "reference": "Shop Now",
+      "proposed_change": "Update CTA from 'Shop Now' to 'Check trade-in value' to match the California trade-in campaign alignment.",
+      "reason": "The existing ad_215 uses 'Shop Now' while the campaign context and ad_214 successful test benchmark confirm 'Check trade-in value' is the required standard for trade-in specific placements.",
       "source_id": "ad_215"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_215 with original 'Shop Now' CTA",
+        "ad_215 with updated 'Check trade-in value' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA"
       ],
       "held_fixed": [
-        "audience",
+        "visual_summary (white finish iPhone)",
+        "ad_copy",
         "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "audience",
+        "destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_estimate_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided invalid_estimate_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +176,7 @@
     {
       "source_id": "ab-test_454",
       "detail": "Completed comparison ab-test_454 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_215",
-      "detail": "Creative copy/CTA and media for ad_215."
     }
   ],
-  "rationale": "Allocate $155 to ad_215 in scope_1299 (unallocated: $0) based on confirmed evidence as of 2026-11-06, optimizing cost_per_outcome while keeping invalid_estimate_rate <= 8.0%."
+  "rationale": "The completed ab-test_454 indicates ad_215 outperformed ad_214 with a cost_per_outcome of $7.04 versus $9.51, and both met the invalid_estimate_rate limit of <= 8.0%. Ad_215 is rollout-ready, but requires a CTA change from 'Shop Now' to 'Check trade-in value' to ensure creative consistency with the trade-in objective. This follow-up test isolates the CTA element while holding the white iPhone visual and copy constant to validate conversion lift."
 }

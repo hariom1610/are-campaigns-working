@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_24",
-      "element": "copy and visual hook",
-      "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad features an orange and white promotional graphic for a Postman guide titled \"API Platform Engineering: From API Sprawl to Governed by Default,\" accompanied by the headline \"A faster way to tame API sprawl\" and a call-to-action button to \"Read the guide.\" It addresses platform engineering tips for growing API footprints to help manage and govern API sprawl effectively.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_24"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,11 +120,7 @@
     {
       "source_id": "delivery_1138",
       "detail": "ad_24 ran in scope_541 on 2025-08-08 and spent $419.76."
-    },
-    {
-      "source_id": "ad_24",
-      "detail": "Creative copy/CTA and media for ad_24."
     }
   ],
-  "rationale": "Allocate $140 to ad_24 in scope_540 (unallocated: $0) as of 2026-02-22, optimizing cost_per_outcome for unique intended PDF downloads while maintaining a failed_guide_delivery_rate <= 8.0%. This decision credits one download per eligible person upon confirmed guide delivery."
+  "rationale": "Allocate $140 to ad_24 in scope_540 (unallocated: $0) based on confirmed evidence as of 2026-02-22, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
 }

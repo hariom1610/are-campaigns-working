@@ -76,11 +76,11 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_09",
-      "element": "copy and visual hook",
-      "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (This Target ad for the Apple Watch Series 12 highlights the smartwatch featuring the most accurate heart rate sensing in a wearable. The promotional visual showcases two angles of the watch with a bronze-colored Milanese loop band and a red heart rate interface on the screen, accompanied by Target Circle Card savings details and a \"Shop Now\" call-to-action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "ad_variant_id": "ad_11",
+      "element": "visual_summary",
+      "reference": "multiple pairs of the headphones nested inside one another in various pastel colors",
+      "proposed_change": "Introduce a lifestyle-focused frame showing the product in use, inspired by the heart rate sensing feature demonstration in ad_09.",
+      "reason": "The peer creative ad_09 highlights product utility (heart rate sensing) while ad_11 focuses on static aesthetics; adding utility context could improve engagement.",
       "source_id": "ad_09"
     }
   ],
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: ad_09 focusing on Apple Watch Series 12 utility",
+        "Test: ad_11 utilizing the new lifestyle-context visual segment"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Visual content strategy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Target Circle Card 5% offer",
+        "CTA: Shop Now",
+        "Budget allocation of 125 USD"
       ],
-      "decision_rule": "Switch only if the variant improves max_confirmed_outcomes and keeps late_gift_fulfillment_rate <= 6.0% after both arms settle."
+      "decision_rule": "Select the arm that maximizes confirmed outcomes while maintaining a late_gift_fulfillment_rate <= 6.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_2024",
       "detail": "Referenced delivery delivery_2024 (ad_10) on 2026-12-09, spend $618.31, 39837 impressions, 1792 clicks."
-    },
-    {
-      "source_id": "ad_09",
-      "detail": "Creative copy/CTA and media for ad_09."
     }
   ],
-  "rationale": "Allocate $125 to ad_09 in scope_1125 (unallocated: $0) based on confirmed evidence as of 2026-12-20, optimizing max_confirmed_outcomes. This maintains a late_gift_fulfillment_rate <= 6.0% using delivery_2024 as the reference extract."
+  "rationale": "As of 2026-12-20, ad_09 delivered 200 confirmed outcomes with a 2.7% fulfillment rate, outperforming ad_11 which yielded 160 outcomes at a 4.0% rate. Both variants currently meet the 6.0% fulfillment limit, confirming that Target spend is viable for net fulfilled Apple units under these metrics. Future tests should use the 200-outcome performance of ad_09 as the engagement benchmark."
 }

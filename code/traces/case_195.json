@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_127",
-      "element": "copy and visual hook",
-      "reference": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (Sure! Here’s a brief description of the Hershey's ad:\n\nThe video starts with a young woman eating a Hershey's bar on a crowded train, followed by a fast-paced montage of other passengers also enjoying the chocolate. The video then showcases the two new Creme Bars: Salted Caramel and Affogato, available for purchase.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual_summary",
+      "reference": "young woman eating a Hershey's bar on a crowded train",
+      "proposed_change": "Introduce an isolated, high-definition 0.5-second macro shot of the Affogato flavor bar packaging before the montage begins.",
+      "reason": "Testing whether isolated flavor focus improves qualified orders addresses the draft creative question while maintaining the existing train setting.",
       "source_id": "ad_127"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Standard montage showing multiple bars",
+        "Isolated flavor-first shot focusing on Affogato"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Opening visual frame composition"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "CTA 'Shop Now'",
+        "Train setting background",
+        "Brand messaging"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps featured_bar_substitution_rate <= 10.0% after both arms settle."
+      "decision_rule": "Prioritize lower cost_per_outcome while maintaining a featured_bar_substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -191,11 +189,7 @@
     {
       "source_id": "delivery_2388",
       "detail": "ad_128 ran in Midwest on 2026-04-24 and spent $1593.44."
-    },
-    {
-      "source_id": "ad_127",
-      "detail": "Creative copy/CTA and media for ad_127."
     }
   ],
-  "rationale": "Allocate $60 to ad_127 in scope_1390, $90 to ad_128 in scope_1391 (unallocated: $10) based on confirmed evidence as of 2026-05-05, optimizing cost_per_outcome while keeping featured_bar_substitution_rate <= 10.0%."
+  "rationale": "The current $160 budget is allocated with $60 to ad_127 and $90 to ad_128, leaving $10 unallocated. Ad_127 provides a lower cost per outcome ($4.98) than ad_128 ($7.66), and both meet the required substitution rate limit of 10.0%, whereas ad_129 exceeds it with a 15.38% substitution value. The proposed creative test should not affect today’s spend until the test is officially approved for deployment."
 }

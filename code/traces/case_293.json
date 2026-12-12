@@ -104,16 +104,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_13",
-      "element": "video opening",
-      "reference": "00:03–00:04",
-      "proposed_change": "Lead with the high-engagement segment at 00:03–00:04 (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
-      "reason": "Segment video-segment_446 recorded 20 CTA clicks across 377 starts.",
-      "source_id": "video-segment_446"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -167,10 +158,6 @@
     {
       "source_id": "delivery_757",
       "detail": "ad_12 ran in Boston on 2026-05-22 and spent $105.0."
-    },
-    {
-      "source_id": "video-segment_446",
-      "detail": "Video segment 00:03–00:04 had 20 CTA clicks."
     }
   ],
   "rationale": "Allocate $62 to ad_13 in scope_291, $58 to ad_12 in scope_292 (unallocated: $0) based on confirmed evidence as of 2026-06-02, optimizing max_confirmed_outcomes while keeping seven_day_uninstall_rate <= 10.0%."

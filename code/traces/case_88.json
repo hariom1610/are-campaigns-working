@@ -106,12 +106,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_01",
-      "element": "copy and visual hook",
-      "reference": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and requ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The image opens with a woman standing with crossed arms while holding a cordless drill, as a young child plays with colorful wooden blocks on the floor beside a white dresser topped with a lit lamp. White on-screen text at the top reads \"Anchoring furniture keeps homes safer,\" pairing with IKEA's accompanying offer for a free furniture-anchoring kit (\"Get your free kit Safer homes start here\") and a \"Learn More\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_01"
+      "ad_variant_id": "ad_05",
+      "element": "ad_copy",
+      "reference": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+      "proposed_change": "Incorporate a direct CTA or instructional guidance to 'Check your model' similar to ad_01.",
+      "reason": "ad_05 is currently failing the secondary metric (14.29% rejection rate); adding model-check language may improve user intent and reduce invalid kit requests.",
+      "source_id": "ad_05"
     }
   ],
   "comparisons": [
@@ -119,20 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_05 with current vague copy",
+        "ad_05 with added 'Check your model' instructions"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "cta"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps kit_eligibility_rejection_rate <= 12.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a kit_eligibility_rejection_rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -187,11 +184,7 @@
     {
       "source_id": "delivery_754",
       "detail": "ad_05 ran in Chicago on 2026-01-16 and spent $91.0."
-    },
-    {
-      "source_id": "ad_01",
-      "detail": "Creative copy/CTA and media for ad_01."
     }
   ],
-  "rationale": "Allocate $81 to ad_01 in scope_289, $68 to ad_05 in scope_290 (unallocated: $17) based on confirmed evidence as of 2026-01-27, optimizing cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."
+  "rationale": "The remaining unallocated balance of $17.00 is insufficient to cover the model-check opening test in New York City, as the current confirmed primary value for successful placements in scope_289 and scope_290 is at least $3.25 to $6.07 per outcome. Since ad_05 in scope_289 has a 14.29% rejection rate, it fails the 12.0% secondary limit, making it ineligible for further investment toward the January 31 deadline."
 }

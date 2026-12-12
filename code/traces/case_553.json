@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_139",
-      "element": "copy and visual hook",
-      "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The video opens with a cursor clicking a 'New automation' button in the GitHub Copilot app, leading to a form for setting up a weekly release notes summary. The ad showcases the app's automation feature, letting users schedule tasks like summarizing merged PRs and generating release notes automatically, with the call-to-action to 'Download'.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_139"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1253",
       "detail": "ad_139 ran in scope_616 on 2026-09-13 and spent $482.72."
-    },
-    {
-      "source_id": "ad_139",
-      "detail": "Creative copy/CTA and media for ad_139."
     }
   ],
   "rationale": "Allocate $130 to ad_139 in scope_615 (unallocated: $0) based on confirmed evidence as of 2026-11-15, optimizing cost_per_outcome while keeping workflow_verification_failure_rate <= 12.0%."

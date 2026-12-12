@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_92",
-      "element": "copy and visual hook",
-      "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a clean, side-profile product shot of a white and navy blue Nike Air Monarch IV sneaker against a plain white background. The ad showcases the shoe's chunky design, signature swoosh, and \"AIR\" branding on the heel, accompanied by the copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" and a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "See available sizes for the Nike Air Monarch IV.",
+      "proposed_change": "Incorporate a specific size-selection utility or prominent size-guide overlay within the first 3 seconds of the ad.",
+      "reason": "Directly addresses the goal of providing an earlier size cue to reduce returns and improve long-term retention.",
       "source_id": "ad_92"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Arm A: Existing ad creative with standard sizing link",
+        "Arm B: Ad creative updated with an embedded size-selection visual cue"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Sizing information visibility"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Media spend of $27 per arm",
+        "One-time $6 setup fee",
+        "Target audience in California"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle.",
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining an Air Monarch IV return rate <= 10.0%.",
       "estimated_cost_usd": 60,
       "available_for_test_usd": 62,
       "fits_budget": true
@@ -190,11 +188,7 @@
     {
       "source_id": "delivery_799",
       "detail": "ad_93 ran in New York on 2026-09-11 and spent $92.0."
-    },
-    {
-      "source_id": "ad_92",
-      "detail": "Creative copy/CTA and media for ad_92."
     }
   ],
-  "rationale": "Allocate $52 to ad_92 in scope_319, $70 to ad_93 in scope_320 (unallocated: $62) based on confirmed evidence as of 2026-09-23, optimizing cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%. Proposed test costs $60 vs $62 available (fits_budget=True)."
+  "rationale": "The total budget of $184.0 supports the $122 rollout allocation for California and New York, leaving $62 for testing. The $60 estimated test cost fits within the $62 balance, enabling the $27-per-arm requirement plus the $6 setup fee. Switching is justified if the new size-cue creative successfully lowers the secondary return rate below the 10.0% threshold while optimizing the primary cost_per_outcome metric."
 }

@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_71",
-      "element": "copy and visual hook",
-      "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The ad image features an Amul ice cream parlour storefront with a modern interior, featuring seating areas and promotional graphics on the walls. The overlay text reads, \"YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU\" along with the parlour's location details in Maharashtra.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_71"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -133,10 +124,6 @@
     {
       "source_id": "delivery_2341",
       "detail": "ad_73 ran in scope_1357 on 2026-03-01 and spent $288.9."
-    },
-    {
-      "source_id": "ad_71",
-      "detail": "Creative copy/CTA and media for ad_71."
     }
   ],
   "rationale": "Allocate $150 to ad_71 in scope_1355 (unallocated: $0) based on confirmed evidence as of 2026-05-21, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."

@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_151",
-      "element": "copy and visual hook",
-      "reference": "Check all four devices before you start switching your household.\nBring four eligible phon",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features several hands holding colorful smartphones against a bright blue background to advertise AT&T unlimited plans starting at $25 per month per line for four lines. The on-screen text highlights the pricing offer, promotional details, and fine print regarding network speeds and taxes.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_151"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains t"
+        "This is the AT&T treatment in Dallas–Fort Worth. The caption opens with “Check all four devices before you start switching your household.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-0"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T treatment ran on Instagram feed in Dallas–Fort Worth on 2026"
       ],
       "finding": "arm_01 (ad_28, delivery_555): $475.56 spend, 52 outcomes (CPO $9.15), number_transfer_failure_rate 8.57% (24/280, PASS); arm_02 (ad_151, delivery_556): $475.56 spend, 108 outcomes (CPO $4.4), number_transfer_failure_rate 8.73% (44/504, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_317",
       "detail": "Completed comparison ab-test_317 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_151",
-      "detail": "Creative copy/CTA and media for ad_151."
     }
   ],
   "rationale": "Allocate $145 to ad_151 in scope_148 (unallocated: $0) based on confirmed evidence as of 2026-03-14, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."

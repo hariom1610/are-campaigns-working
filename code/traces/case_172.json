@@ -76,12 +76,20 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_76",
-      "element": "copy and visual hook",
-      "reference": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault d",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Book Now' and visual (The opening scene shows a white Renault Kangoo E-Tech Electric van parked outside a blue and green building against a clear blue sky. On-screen text introduces the vehicle as the \"Renault Kangoo E-Tech Electric\" alongside the Renault diamond logo and the promotional offer to book a test drive.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_76"
+      "ad_variant_id": "ad_75",
+      "element": "cta",
+      "reference": "Learn More",
+      "proposed_change": "Change CTA from 'Learn More' to 'Book Now'",
+      "reason": "Aligns the CTA with the high-intent action of the test drive objective and mirrors the successful performance of ad_76 which achieved 44 outcomes.",
+      "source_id": "ad_75"
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "element": "ad_copy",
+      "reference": "Could the Kangoo E-Tech electric work for your next route?",
+      "proposed_change": "Incorporate specific fleet-readiness language similar to ad_76",
+      "reason": "The current copy lacks the direct value proposition for business owners that likely contributed to the confirmed outcomes seen in the alternative creative.",
+      "source_id": "ad_75"
     }
   ],
   "comparisons": [
@@ -89,20 +97,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_75 with 'Book Now' CTA and fleet-focused messaging",
+        "ad_76 as the control"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA",
+        "ad_copy messaging"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Scope (scope_406)",
+        "Visual branding assets"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps dealer_no_show_rate <= 18.0% after both arms settle."
+      "decision_rule": "Prioritize the variant with the lowest cost_per_outcome provided the dealer_no_show_rate remains <= 18.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +159,7 @@
     {
       "source_id": "delivery_934",
       "detail": "ad_75 ran in scope_407 on 2026-03-31 and spent $224.44."
-    },
-    {
-      "source_id": "ad_76",
-      "detail": "Creative copy/CTA and media for ad_76."
     }
   ],
-  "rationale": "Allocate $77 to ad_76 in scope_406 (unallocated: $78) based on confirmed evidence as of 2026-04-22, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%."
+  "rationale": "As of 2026-04-22, ad_75 has zero qualifying outcomes despite $448.88 in spend, making a follow-up test necessary under current constraints. Conversely, ad_76 shows a confirmed primary value of 12.11 with 44 outcomes and a secondary_value of 15.93, which is within the 18.0% limit. We can commit the $78 locked unallocated budget to this test to improve performance for the Kangoo E-Tech campaign."
 }

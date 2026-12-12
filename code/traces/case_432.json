@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_23",
-      "element": "copy and visual hook",
-      "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster n",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Certainly! The video opens with a purple background covered in white dots resembling snow and text reading “Send a free gift secretly to someone special.” Below the text, the Cadbury Secret Santa logo is displayed along with a call to action to “Search Cadbury Secret Santa” and some terms and conditions.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_23"
+      "ad_variant_id": "ad_21",
+      "element": "cta",
+      "reference": "Learn More",
+      "proposed_change": "Change CTA from 'Learn More' to 'Claim Free Gift Now'",
+      "reason": "The current CTA lacks the urgency required to convert the 'pending' qualifying outcomes into confirmed free-gift claims observed in ad_23.",
+      "source_id": "ad_21"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_21 with modified direct CTA",
+        "ad_21 with original 'Learn More' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "ad_copy"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps rejected_eligible_area_claim_rate <= 8.0% after both arms settle."
+      "decision_rule": "Proceed with testing ad_21 only if the qualifying_outcomes count remains zero, ensuring the secondary metric of rejected_eligible_area_claim_rate stays <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_1156",
       "detail": "ad_21 ran in scope_553 on 2026-11-17 and spent $171.2."
-    },
-    {
-      "source_id": "ad_23",
-      "detail": "Creative copy/CTA and media for ad_23."
     }
   ],
-  "rationale": "Allocate $67 to ad_23 in scope_552 (unallocated: $68) as of 2026-12-09, optimizing cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0%. A follow-up creative test for ad_21 is not recommended unless the current cohort's confirmed free-gift claims remain at zero."
+  "rationale": "Ad_21 currently shows zero qualifying outcomes with a spend of 342.35 USD, while ad_23 has achieved 50 qualifying outcomes at a cost per outcome of 8.13 USD. Since ad_21 meets the secondary metric limit at 5.97% and has a confirmed status for that metric, we can commit to a follow-up test as the settled count of qualifying outcomes is currently null/zero."
 }

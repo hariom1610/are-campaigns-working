@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_33",
-      "element": "copy and visual hook",
+      "element": "ad_copy",
       "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (stack leatherette fit and finish 2566306807184176).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "proposed_change": "Move 'Check your phone model first' to the opening hook of the copy.",
+      "reason": "Directing the user to verify compatibility early aims to reduce mismatched orders, potentially lowering the return rate below the 10% secondary limit.",
       "source_id": "ad_33"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Original copy focusing on product range.",
+        "Modified copy leading with explicit phone model compatibility instructions."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Ad copy hook"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Visual assets",
+        "Product focus",
+        "Target audience in Mumbai"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_case_return_rate <= 10.0% after both arms settle.",
+      "decision_rule": "The winning variant must achieve a lower cost per outcome while maintaining an eligible_case_return_rate <= 10.0%.",
       "estimated_cost_usd": 56,
       "available_for_test_usd": 65,
       "fits_budget": true
@@ -190,11 +188,7 @@
     {
       "source_id": "delivery_775",
       "detail": "ad_34 ran in Delhi NCR on 2026-05-02 and spent $100.0."
-    },
-    {
-      "source_id": "ad_33",
-      "detail": "Creative copy/CTA and media for ad_33."
     }
   ],
-  "rationale": "Allocate $60 to ad_33 in scope_303, $82 to ad_34 in scope_304 (unallocated: $65) based on confirmed evidence as of 2026-05-13, optimizing cost_per_outcome while keeping eligible_case_return_rate <= 10.0%. Proposed test costs $56 vs $65 available (fits_budget=True)."
+  "rationale": "The total budget of $207.0 supports the $142.0 rollout allocation and leaves $65.0, which covers the $56.0 required for the Mumbai test. This assessment is supported by the as_of date 2026-05-13, ensuring that the test satisfies the $20 per arm minimum spend and $16 setup fee requirement."
 }

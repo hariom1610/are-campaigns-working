@@ -74,37 +74,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_01",
-      "element": "copy and visual hook",
-      "reference": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and requ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The image opens with a woman standing with crossed arms while holding a cordless drill, as a young child plays with colorful wooden blocks on the floor beside a white dresser topped with a lit lamp. White on-screen text at the top reads \"Anchoring furniture keeps homes safer,\" pairing with IKEA's accompanying offer for a free furniture-anchoring kit (\"Get your free kit Safer homes start here\") and a \"Learn More\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_01"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps kit_eligibility_rejection_rate <= 12.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_164",
@@ -149,11 +120,7 @@
     {
       "source_id": "delivery_925",
       "detail": "ad_01 ran in scope_401 on 2026-01-18 and spent $111.83."
-    },
-    {
-      "source_id": "ad_01",
-      "detail": "Creative copy/CTA and media for ad_01."
     }
   ],
-  "rationale": "Allocate $120 to ad_01 in scope_400 (unallocated: $0) based on confirmed evidence as of 2026-01-29. This allocation optimizes cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."
+  "rationale": "Allocate $120 to ad_01 in scope_400 (unallocated: $0) based on confirmed evidence as of 2026-01-29, optimizing cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."
 }

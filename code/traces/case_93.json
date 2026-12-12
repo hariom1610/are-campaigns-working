@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_215",
-      "element": "copy and visual hook",
-      "reference": "Check your current phone model and condition for an eligible trade-in estimate.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check trade-in value' and visual (The opening scene showcases a sleek, concept-style iPhone with a white finish, highlighting its redesigned back camera module and front display. The accompanying copy states, \"Save on a new iPhone 18 Pro by trading in your current iPhone,\" paired with a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "cta",
+      "reference": "Shop Now",
+      "proposed_change": "Update CTA to 'Check trade-in value' to match the copy's trade-in intent.",
+      "reason": "Aligning the CTA with the trade-in offer improves conversion consistency, as demonstrated by the success of ad_215 in past readouts.",
       "source_id": "ad_215"
     }
   ],
@@ -104,20 +104,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_215 with 'Shop Now' CTA",
+        "ad_215 with 'Check trade-in value' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Visual summary (white iPhone)",
+        "Ad copy",
+        "Audience",
+        "Placement"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_estimate_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an invalid_estimate_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +175,7 @@
     {
       "source_id": "ab-test_93",
       "detail": "Completed comparison ab-test_93 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_215",
-      "detail": "Creative copy/CTA and media for ad_215."
     }
   ],
-  "rationale": "Allocate $155 to ad_215 in scope_1108 with $0 unallocated, based on evidence confirmed as of 2026-11-06. This optimization targets cost_per_outcome while maintaining an invalid_estimate_rate of <= 8.0%."
+  "rationale": "In the analysis of ab-test_93, ad_215 achieved 100 qualifying outcomes at a CPO of $7.04 compared to $9.51 for ad_214, with both successfully meeting the secondary limit of <= 8.0% invalid_estimate_rate. Ad_215 is rollout-ready as it performed within the specified metric bounds during the period ending 2026-11-06. The proposed test isolates the CTA to verify if aligning the button with the trade-in copy further optimizes the $7.04 cost_per_outcome."
 }

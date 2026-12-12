@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_13",
-      "element": "copy and visual hook",
-      "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating s",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual_summary",
+      "reference": "woman smiling and holding a green iced beverage",
+      "proposed_change": "Introduce a specific branded menu item or 'Dunkin'-style' limited-time beverage promotion overlay.",
+      "reason": "Dunkin' competitors typically leverage high-visibility seasonal drink imagery to drive immediate engagement; adding this to the current Starbucks visual can improve the CTR of the app install flow.",
       "source_id": "ad_13"
     }
   ],
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Ad variant ad_13 with existing copy",
+        "Ad variant ad_13 modified with competitive seasonal drink imagery"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_summary"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "cta"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the creative that minimizes cost_per_outcome while maintaining a seven_day_uninstall_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_2348",
       "detail": "Referenced delivery delivery_2348 (ad_17) on 2026-05-26, spend $486.43, 32242 impressions, 1134 clicks."
-    },
-    {
-      "source_id": "ad_13",
-      "detail": "Creative copy/CTA and media for ad_13."
     }
   ],
-  "rationale": "Allocate $130 to ad_13 in scope_1361 (unallocated: $0) based on confirmed evidence as of 2026-06-06, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+  "rationale": "Ad_13 is currently the superior performer for first fulfilled orders with a primary value of 4.58 USD compared to 5.72 USD for ad_12, while maintaining a 6.52% uninstall rate within the 10.0% limit. Based on delivery_2348 data, we can allocate the remaining 130.0 USD to test engagement-focused creative. The current cost structure allows for continued spend on ad_13 as it meets the performance criteria for first paid app orders."
 }

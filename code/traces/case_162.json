@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_75",
-      "element": "copy and visual hook",
-      "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van be",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Set against a clean, softly lit gray studio backdrop, the ad centers on a white Renault Kangoo Van with a black front bumper and grille, angled toward the viewer with no promotional offer details visible. Bold white on-screen text in the upper left reads \"RENAULT KANGOO VAN,\" matched by a \"KANGOO VAN\" front license plate and a large white Renault diamond logo in the lower right corner.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_75"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -137,10 +128,6 @@
     {
       "source_id": "delivery_2053",
       "detail": "ad_169 ran in scope_1147 on 2026-02-11 and spent $515.28."
-    },
-    {
-      "source_id": "ad_75",
-      "detail": "Creative copy/CTA and media for ad_75."
     }
   ],
   "rationale": "Allocate $155 to ad_75 in scope_1146 (unallocated: $0) based on confirmed evidence as of 2026-04-24, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%."

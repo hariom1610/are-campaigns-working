@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_23",
-      "element": "copy and visual hook",
-      "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster n",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Certainly! The video opens with a purple background covered in white dots resembling snow and text reading “Send a free gift secretly to someone special.” Below the text, the Cadbury Secret Santa logo is displayed along with a call to action to “Search Cadbury Secret Santa” and some terms and conditions.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_23"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps rejected_eligible_area_claim_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_334",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1618",
       "detail": "ad_23 ran in West Midlands on 2026-11-23 and spent $1189.5."
-    },
-    {
-      "source_id": "ad_23",
-      "detail": "Creative copy/CTA and media for ad_23."
     }
   ],
   "rationale": "Allocate $67 to ad_23 in scope_850, $35 to ad_23 in scope_851 (unallocated: $33) based on confirmed evidence as of 2026-12-10, optimizing cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0%."

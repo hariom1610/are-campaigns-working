@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_154",
-      "element": "copy and visual hook",
-      "reference": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPho",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check trade-in value' and visual (The opening scene showcases a sleek, conceptual black iPhone with a redesigned pill-shaped camera module standing next to its front display. The accompanying text reads, 'Save on a new iPhone 18 Pro by trading in your Android phone,' accompanied by the 'Check trade-in value' call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_154"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line to"
+        "This is the Apple treatment in California. The caption opens with “Check whether your Android model qualifies before starting an estimate.” The button reads “Check trade-in value”. Added an opening line to the existing a"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple control ran on Google display in California on 2026-10-23."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple treatment ran on Google display in California on 2026-10-23"
       ],
       "finding": "arm_01 (ad_37, delivery_567): $574.98 spend, 66 outcomes (CPO $8.71), invalid_estimate_rate 7.02% (32/456, PASS); arm_02 (ad_154, delivery_568): $574.98 spend, 150 outcomes (CPO $3.83), invalid_estimate_rate 6.9% (48/696, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_318",
       "detail": "Completed comparison ab-test_318 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_154",
-      "detail": "Creative copy/CTA and media for ad_154."
     }
   ],
   "rationale": "Allocate $155 to ad_154 in scope_156 (unallocated: $0) based on confirmed evidence as of 2026-11-07, optimizing cost_per_outcome while keeping invalid_estimate_rate <= 8.0%."

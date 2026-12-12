@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_123",
-      "element": "copy and visual hook",
-      "reference": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coa",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a close-up of a young man wearing a navy blue jacket and a turquoise shirt, holding up the hood while sporting blue open-ear earbuds. Key visual details include the \"BOSE\" branding on the earbuds and the text overlay \"Flex a cool hue\" in the top frame, followed by a zoomed-in shot of the earbud labeled \"Sport Open Earbuds\" in the bottom frame.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_123"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_996",
       "detail": "ad_123 ran in scope_448 on 2026-05-20 and spent $1212.12."
-    },
-    {
-      "source_id": "ad_123",
-      "detail": "Creative copy/CTA and media for ad_123."
     }
   ],
   "rationale": "Allocate $155 to ad_123 in scope_447 (unallocated: $0) based on confirmed evidence as of 2026-06-21, optimizing net_value while keeping coastal_collection_return_rate <= 8.0%."

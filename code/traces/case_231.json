@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_25",
-      "element": "copy and visual hook",
-      "reference": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managin",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad opens with an orange-gradient background featuring the Postman logo, bold headline text, and an illustration of a guide titled \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default.\" The accompanying text highlights platform engineering tips for managing a growing API footprint, supported by a prominent orange \"Read the guide\" call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_25"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_982",
       "detail": "ad_24 ran in scope_439 on 2025-08-18 and spent $313.98."
-    },
-    {
-      "source_id": "ad_25",
-      "detail": "Creative copy/CTA and media for ad_25."
     }
   ],
   "rationale": "Allocate $140 to ad_25 in scope_438 (unallocated: $0) based on confirmed evidence as of 2026-02-22, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."

@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_50",
-      "element": "copy and visual hook",
-      "reference": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and che",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (The video's opening scene shows several Calico Critters standing in front of a dollhouse, with the Calico Critters logo above them. The on-screen text identifies the product as the Red Roof Cozy Cottage Starter House.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_50"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Barnes & Noble control in Northeast. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…” The button reads “Shop now”. Arm B contains"
+        "This is the Barnes & Noble treatment in Northeast. The caption opens with “Check when the Cozy Cottage playset can arrive before ordering.” The button reads “Shop now”. Added an opening line to the existing ad copy."
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble treatment ran on Instagram feed in Northeast on 20"
       ],
       "finding": "arm_01 (ad_50, delivery_590): $742.62 spend, 84 outcomes (CPO $8.84), late_gift_delivery_rate 7.14% (18/252, PASS); arm_02 (ad_159, delivery_591): $742.62 spend, 138 outcomes (CPO $5.38), late_gift_delivery_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves net_value and keeps late_gift_delivery_rate <= 8.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,10 +140,6 @@
     {
       "source_id": "ab-test_222",
       "detail": "Completed comparison ab-test_222 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_50",
-      "detail": "Creative copy/CTA and media for ad_50."
     }
   ],
   "rationale": "Allocate $125 to ad_50 in scope_171 (unallocated: $0) based on confirmed evidence as of 2026-12-19, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."

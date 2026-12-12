@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_175",
-      "element": "copy and visual hook",
-      "reference": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu te",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (The opening scene presents a stylized advertisement for CHAGEE's Tiramisu milk tea, featuring two polaroid-style photos set against a light background with handwritten notes describing its ingredients. The key visual highlights a cup of Da Hong Pao tea with a silky cap, cocoa dusting, and a tiramisu base, complemented by text at the bottom that reads \"tearamisu Da Hong Pao Milk tea with Cap.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_175"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,7 +84,7 @@
         "arm_02"
       ],
       "varied": [
-        "This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The ad has no CTA label. Added an opening line to the existing ad copy."
+        "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change"
       ],
       "held_fixed": [
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-"
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_378",
       "detail": "Completed comparison ab-test_378 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_175",
-      "detail": "Creative copy/CTA and media for ad_175."
     }
   ],
   "rationale": "Allocate $135 to ad_175 in scope_215 (unallocated: $0) based on confirmed evidence as of 2026-07-25, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."

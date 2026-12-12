@@ -1,0 +1,11 @@
+{
+  "gemini-3.1-flash-lite": {
+    "provider": "google",
+    "model": "gemini-3.1-flash-lite",
+    "calls": 11,
+    "input_tokens": 12516,
+    "output_tokens": 656,
+    "total_tokens": 13172,
+    "estimated_cost_usd": 0.001514
+  }
+}

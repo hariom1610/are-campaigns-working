@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_54",
-      "element": "copy and visual hook",
-      "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps fina",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Set against a softly blurred olive-green background, the ad opens with the white \"ramp\" logo at the top left above the headline \"AI costs. Clearer ownership.\" and subheadline \"See spend by team, project or key where available.\" Beneath the copy, overlapping white UI cards illustrate Ramp's AI spend tracking dashboard, featuring \"$884K spent this week\" with a blue progress bar for \"Claude Opus 4.6\" ($598,400), alongside smaller cards highlighting \"Opus 4.6 / Highest spend\" and \"984M / Total tokens consumed.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+      "proposed_change": "Incorporate a concrete cost-ownership example such as 'e.g., trace a $5,000 AWS bill to a specific engineering project' to replace the abstract mention of people and projects.",
+      "reason": "The objective is to make the offer clearer for finance teams; concrete dollar-based examples reduce cognitive load for finance users validating spend ownership.",
       "source_id": "ad_54"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Current ad_54 copy focusing on high-level spend tracing",
+        "Modified ad_54 copy including a specific, tangible dollar-based project cost ownership example"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy messaging style (abstract vs. concrete)"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Visual dashboard elements",
+        "Call to action",
+        "Targeting scope (scope_309)"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps qualified_demo_no_show_rate <= 20.0% after both arms settle.",
+      "decision_rule": "Select the variant that achieves a lower cost_per_outcome while maintaining a qualified_demo_no_show_rate <= 20.0%.",
       "estimated_cost_usd": 60,
       "available_for_test_usd": 43,
       "fits_budget": false
@@ -190,11 +188,7 @@
     {
       "source_id": "delivery_784",
       "detail": "ad_55 ran in West Coast on 2026-01-02 and spent $102.0."
-    },
-    {
-      "source_id": "ad_54",
-      "detail": "Creative copy/CTA and media for ad_54."
     }
   ],
-  "rationale": "Based on confirmed 2026-01-13 evidence, allocate $80 to ad_54 in scope_309 and $73 to ad_55 in scope_310, leaving $43 unallocated while targeting cost_per_outcome and maintaining a qualified_demo_no_show_rate <= 20.0%. The proposed test costs $60 against $43 available, meaning fits_budget=False."
+  "rationale": "The total remaining budget is $43, which is insufficient for the $60 estimated cost to run the proposed test ($48 for media plus $12 setup fee). Consequently, the available $43 budget does not support the required test setup as of 2026-01-13. The comparison is designed to optimize for cost_per_outcome while strictly adhering to the secondary metric limit of 20.0% no-show rate for qualified demos."
 }

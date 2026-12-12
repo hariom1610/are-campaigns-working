@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_182",
-      "element": "copy and visual hook",
-      "reference": "Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a close-up of a young man wearing a navy blue jacket and a turquoise shirt, holding up the hood while sporting blue open-ear earbuds. Key visual details include the \"BOSE\" branding on the earbuds and the text overlay \"Flex a cool hue\" in the top frame, followed by a zoomed-in shot of the earbud labeled \"Sport Open Earbuds\" in the bottom frame.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_182"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Bose control in New York. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in t"
+        "This is the Bose treatment in New York. Added an opening line to the existing ad copy. The caption opens with “Check availability for the Coastal Collection open earbuds first.” The button reads “Shop Now”."
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose treatment ran on Instagram feed in New York on 2026-06-03."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose control ran on Instagram feed in New York on 2026-06-03."
       ],
       "finding": "arm_01 (ad_123, delivery_681): $642.32 spend, 104 outcomes (CPO $6.18), coastal_collection_return_rate 6.61% (40/605, PASS); arm_02 (ad_182, delivery_682): $642.32 spend, 176 outcomes (CPO $3.65), coastal_collection_return_rate 7.53% (56/744, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves net_value and keeps coastal_collection_return_rate <= 8.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,10 +140,6 @@
     {
       "source_id": "ab-test_474",
       "detail": "Completed comparison ab-test_474 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_182",
-      "detail": "Creative copy/CTA and media for ad_182."
     }
   ],
   "rationale": "Allocate $155 to ad_182 in scope_231 (unallocated: $0) based on confirmed evidence as of 2026-06-20, optimizing net_value while keeping coastal_collection_return_rate <= 8.0%."

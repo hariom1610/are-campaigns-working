@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_11",
-      "element": "copy and visual hook",
-      "reference": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restriction",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene presents a promotional image for \"AirPods Max 2,\" featuring multiple pairs of the headphones nested inside one another in various pastel colors against a clean white background. Accompanying text includes promotional copy about saving 5% with a Target Circle Card and a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_11"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1171",
       "detail": "ad_09 ran in scope_563 on 2026-11-27 and spent $1011.69."
-    },
-    {
-      "source_id": "ad_11",
-      "detail": "Creative copy/CTA and media for ad_11."
     }
   ],
   "rationale": "Allocate $125 to ad_11 in scope_562 (unallocated: $0) based on confirmed evidence as of 2026-12-20, optimizing max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."

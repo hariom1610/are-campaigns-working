@@ -6,7 +6,7 @@
     "size_bytes": 396607,
     "brand": "Amazon",
     "slug_summary": "grocery feeding a household",
-    "visual_summary": "Sure! Here's a brief description of the Amazon ad video:\n\nThe ad opens with a woman walking out of her house, smiling as she approaches several Amazon Grocery bags left by her door. It then transitions to scenes showcasing a variety of fresh groceries and kids enjoying meals, highlighting the message to \"Spend less. Smile more\" on groceries with Amazon."
+    "visual_summary": "The ad opens with a woman walking out of her house, smiling as she approaches several Amazon Grocery bags left by her door. It then transitions to scenes showcasing a variety of fresh groceries and kids enjoying meals, highlighting the message to \"Spend less. Smile more\" on groceries with Amazon."
   },
   "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
     "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
@@ -96,7 +96,7 @@
     "size_bytes": 953376,
     "brand": "Barnes & Noble",
     "slug_summary": "calico critters country home",
-    "visual_summary": "Certainly! Here's a brief description of the video's beginning, key visuals, and on-screen text:\n\nThe video opens with a delightful shot of the Calico Critters Red Roof Country Home playset. Key visual highlights include the detailed dollhouse, cozy interior settings, and the various critter figures dressed in holiday attire, showcasing the playset's interactive and imaginative features. On-screen text features the Calico Critters logo and holiday-themed messaging."
+    "visual_summary": "The video opens with a delightful shot of the Calico Critters Red Roof Country Home playset. Key visual highlights include the detailed dollhouse, cozy interior settings, and the various critter figures dressed in holiday attire, showcasing the playset's interactive and imaginative features. On-screen text features the Calico Critters logo and holiday-themed messaging."
   },
   "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
     "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
@@ -159,7 +159,7 @@
     "size_bytes": 200522,
     "brand": "Cadbury",
     "slug_summary": "secret santa shushing santa 10s",
-    "visual_summary": "Certainly! The video opens with a purple background covered in white dots resembling snow and text reading “Send a free gift secretly to someone special.” Below the text, the Cadbury Secret Santa logo is displayed along with a call to action to “Search Cadbury Secret Santa” and some terms and conditions."
+    "visual_summary": "The video opens with a purple background covered in white dots resembling snow and text reading “Send a free gift secretly to someone special.” Below the text, the Cadbury Secret Santa logo is displayed along with a call to action to “Search Cadbury Secret Santa” and some terms and conditions."
   },
   "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
     "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
@@ -170,15 +170,6 @@
     "slug_summary": "tiramisu teas 1 1714832280077078",
     "visual_summary": "The opening scene presents a stylized advertisement for CHAGEE's Tiramisu milk tea, featuring two polaroid-style photos set against a light background with handwritten notes describing its ingredients. The key visual highlights a cup of Da Hong Pao tea with a silky cap, cocoa dusting, and a tiramisu base, complemented by text at the bottom that reads \"tearamisu Da Hong Pao Milk tea with Cap.\""
   },
-  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
-    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
-    "media_type": "image",
-    "exists": false,
-    "size_bytes": 0,
-    "brand": "CHAGEE",
-    "slug_summary": "tiramisu teas 1 1714832280077078",
-    "visual_summary": "tiramisu teas 1 1714832280077078"
-  },
   "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
     "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
     "media_type": "image",
@@ -188,14 +179,41 @@
     "slug_summary": "tiramisu teas 1 1714832280077078",
     "visual_summary": "This promotional ad from CHAGEE introduces two variations of its new tiramisu tea series, specifically featuring the \"tea'ramisu Matcha Latte\" both with and without a silky cap. The image provides a detailed breakdown of the drink's layers, pointing out the matcha tea base and tiramisu base, alongside descriptive text highlighting their earthy, creamy, and indulgent flavor profiles."
   },
-  "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg": {
-    "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+  "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
     "media_type": "image",
-    "exists": false,
-    "size_bytes": 0,
+    "exists": true,
+    "size_bytes": 37917,
+    "brand": "CHAGEE",
+    "slug_summary": "tiramisu teas 1 1714832280077078",
+    "visual_summary": "This image features a CHAGEE drink cup displayed within a stacked Polaroid-style photo frame against a textured white background. On-screen text labels the beverage as \"tearamisu Da Hong Pao Milk tea\" and highlights its \"tiramisu Base,\" \"Da Hong Pao tea,\" and \"velvety, full-bodied, smooth\" characteristics."
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg": {
+    "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 34507,
     "brand": "CHAGEE",
     "slug_summary": "tiramisu teas 2 1891550318706123",
-    "visual_summary": "tiramisu teas 2 1891550318706123"
+    "visual_summary": "The image features a CHAGEE beverage titled \"tearamisu Da Hong Pao Milk tea with Cap\" presented within a Polaroid-style frame against a textured background. Labels pointing to the drink highlight its \"layered, creamy, indulgent\" nature, \"silky cap & cocoa dusting,\" \"tiramisu base,\" and \"Da Hong Pao tea.\""
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg": {
+    "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 35060,
+    "brand": "CHAGEE",
+    "slug_summary": "tiramisu teas 2 1891550318706123",
+    "visual_summary": "The image displays two versions of CHAGEE’s \"tea'ramisu Matcha Latte,\" showcasing a layered beverage with a matcha base and a tiramisu base. The visual presentation features the drinks in polaroid-style framing, accompanied by labels highlighting the specific components and product variations."
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg": {
+    "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 37917,
+    "brand": "CHAGEE",
+    "slug_summary": "tiramisu teas 2 1891550318706123",
+    "visual_summary": "The image features a CHAGEE branded cup positioned at the center, layered against a white-bordered, retro-style photo print. On-screen text identifies the beverage as \"tearamisu Da Hong Pao Milk tea,\" highlighting its \"tiramisu Base\" and \"Da Hong Pao tea\" components with a \"velvety, full-bodied, smooth\" flavor description."
   },
   "media/cursor/demo-first-review-1533986461599660.mp4": {
     "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
@@ -213,7 +231,7 @@
     "size_bytes": 705324,
     "brand": "Cursor",
     "slug_summary": "review agent work faster",
-    "visual_summary": "Sure! Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs."
+    "visual_summary": "Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs."
   },
   "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": {
     "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
@@ -224,14 +242,23 @@
     "slug_summary": "stack leatherette camera control",
     "visual_summary": "In the opening scene, a red phone case is shown from the back, where small particles form around the camera cutout and the DailyObjects logo, revealing the product. Key visual details showcase the case's textured finish, compatibility with iPhone models, and additional accessories like a stand, grip, and lanyard in various colors such as black, blue, and beige, with on-screen text highlighting \"Stack Leatherette\" at the end."
   },
-  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": {
-    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
     "media_type": "image",
-    "exists": false,
-    "size_bytes": 0,
+    "exists": true,
+    "size_bytes": 26259,
     "brand": "DailyObjects",
     "slug_summary": "stack leatherette fit and finish 2566306807184176",
-    "visual_summary": "stack leatherette fit and finish 2566306807184176"
+    "visual_summary": "An angled arrangement of phone cases featuring various colors with integrated camera bump covers is displayed against a clean, light-colored background. Text in the upper-left corner reads \"Stack Leatherette\" and \"A Finer Way To Stack,\" accompanied by a stylized logo in the top right."
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg": {
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 25499,
+    "brand": "DailyObjects",
+    "slug_summary": "stack leatherette fit and finish 2566306807184176",
+    "visual_summary": "A side-by-side view shows a smartphone partially encased in a dark blue, leatherette-textured protective cover against a minimalist off-white background. Text at the top reads, \"Simply Timeless\" followed by the description, \"A Refined Silhouette of Rich Leatherette.\""
   },
   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
     "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
@@ -241,6 +268,51 @@
     "brand": "DailyObjects",
     "slug_summary": "stack leatherette fit and finish 2566306807184176",
     "visual_summary": "A woman in a black blazer holds a maroon-red DailyObjects Stack Leatherette phone case. The ad presents the product with the copy: 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'"
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg": {
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 26224,
+    "brand": "DailyObjects",
+    "slug_summary": "stack leatherette fit and finish 2566306807184176",
+    "visual_summary": "This advertisement features a close-up, angled view of a tan-colored smartphone case protecting a triple-lens camera module. On-screen text reads \"Elevated Protection\" and \"Raised Camera Bezel For Everyday Protection.\""
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg": {
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 26504,
+    "brand": "DailyObjects",
+    "slug_summary": "stack leatherette fit and finish 2566306807184176",
+    "visual_summary": "This exploded-view graphic showcases a multi-layered camera control button, detailing its components including matte glass, a metal frame, silicone, a printed circuit board, and a silicone coating. The visual is accompanied by the headline \"Always In Control\" and the subtext \"Intuitive Camera Control For Effortless Interaction.\""
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg": {
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 19445,
+    "brand": "DailyObjects",
+    "slug_summary": "stack leatherette fit and finish 2566306807184176",
+    "visual_summary": "A side-profile shot features a person wearing a blazer and brown trousers holding a black smartphone with a silver camera module cover. The product is framed centrally against a minimalist, bright background, with no visible on-screen text or copy."
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg": {
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 21824,
+    "brand": "DailyObjects",
+    "slug_summary": "stack leatherette fit and finish 2566306807184176",
+    "visual_summary": "This promotional image features various DailyObjects smartphone cases and accessories arranged against a clean, light grey studio background. The text \"Do More With Stack\" and \"Mix. Match. Make It Yours!\" appears in the upper-left corner, emphasizing the modular, customizable design of the featured products."
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": {
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "media_type": "image",
+    "exists": true,
+    "size_bytes": 20382,
+    "brand": "DailyObjects",
+    "slug_summary": "stack leatherette fit and finish 2566306807184176",
+    "visual_summary": "Three phone cases in varying colors—blue, dark red, and black—are arranged on a round, red pedestal table against a plain white background. The brand logo \"DA\" is embossed on the bottom right corner of each case."
   },
   "media/draftkings/battle-royale-app-1697032385453118.jpg": {
     "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
@@ -321,7 +393,7 @@
     "size_bytes": 369800,
     "brand": "GitHub",
     "slug_summary": "one patch every repo",
-    "visual_summary": "Certainly! Here’s a description of the GitHub ad: \n\nThe ad opens with a dynamic demonstration of GitHub Copilot’s cross-repository capabilities, showcasing how a single prompt can automate changes in multiple codebases. On-screen text emphasizes this streamlined workflow, reading: 'A single change, scaled across the stack.'"
+    "visual_summary": "Here’s a description of the GitHub ad: \n\nThe ad opens with a dynamic demonstration of GitHub Copilot’s cross-repository capabilities, showcasing how a single prompt can automate changes in multiple codebases. On-screen text emphasizes this streamlined workflow, reading: 'A single change, scaled across the stack.'"
   },
   "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
     "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
@@ -348,7 +420,7 @@
     "size_bytes": 776461,
     "brand": "Hershey’s",
     "slug_summary": "creme bars 15s",
-    "visual_summary": "Sure! Here’s a brief description of the Hershey's ad:\n\nThe video starts with a young woman eating a Hershey's bar on a crowded train, followed by a fast-paced montage of other passengers also enjoying the chocolate. The video then showcases the two new Creme Bars: Salted Caramel and Affogato, available for purchase."
+    "visual_summary": "Here’s a brief description of the Hershey's ad:\n\nThe video starts with a young woman eating a Hershey's bar on a crowded train, followed by a fast-paced montage of other passengers also enjoying the chocolate. The video then showcases the two new Creme Bars: Salted Caramel and Affogato, available for purchase."
   },
   "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
     "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
@@ -402,7 +474,7 @@
     "size_bytes": 2994973,
     "brand": "JBL",
     "slug_summary": "soundgear sisters getaway",
-    "visual_summary": "Here's a brief description of the video:\n\nThe video opens with two sisters dancing in an airport, setting a fun and adventurous tone. Throughout the clip, they use JBL Soundgear Clips during activities like a 5K run and a music festival, highlighting the product's open-sound technology and versatility."
+    "visual_summary": "The video opens with two sisters dancing in an airport, setting a fun and adventurous tone. Throughout the clip, they use JBL Soundgear Clips during activities like a 5K run and a music festival, highlighting the product's open-sound technology and versatility."
   },
   "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
     "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
@@ -411,7 +483,7 @@
     "size_bytes": 3775385,
     "brand": "JBL",
     "slug_summary": "soundgear sisters training",
-    "visual_summary": "Sure, here is a description of the opening scene, key visual details, and on-screen text in the video:\n\nThe video opens with a cheerful sister in workout gear, inviting viewers to tag along as she heads out for a run with her running-enthusiast sister. On-screen text introduces the premise: \"Signed up for a 5K with my runner sister... accidentally joined training camp.\""
+    "visual_summary": "The video opens with a cheerful sister in workout gear, inviting viewers to tag along as she heads out for a run with her running-enthusiast sister. On-screen text introduces the premise: \"Signed up for a 5K with my runner sister... accidentally joined training camp.\""
   },
   "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
     "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
@@ -447,7 +519,7 @@
     "size_bytes": 253247,
     "brand": "Lovable",
     "slug_summary": "tools that fit 15s",
-    "visual_summary": "Sure, here's a brief description of the ad:\n\nThe opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization."
+    "visual_summary": "The opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization."
   },
   "media/lovable/tools-that-fit-35s-1553684446562893.mp4": {
     "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
@@ -627,7 +699,7 @@
     "size_bytes": 397702,
     "brand": "Samsung",
     "slug_summary": "fold8 quick share",
-    "visual_summary": "Sure, here is a brief description of the Samsung ad:\n\nThe video opens with a man complaining that he can't share photos easily with friends who have different phones. Samsung presents the Galaxy Z Fold8 with Quick Share, which is compatible with AirDrop, making it easy to share with anyone."
+    "visual_summary": "The video opens with a man complaining that he can't share photos easily with friends who have different phones. Samsung presents the Galaxy Z Fold8 with Quick Share, which is compatible with AirDrop, making it easy to share with anyone."
   },
   "media/square/merchant-payment-setup-1430259711995845.jpg": {
     "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
@@ -672,7 +744,7 @@
     "size_bytes": 456849,
     "brand": "Stripe",
     "slug_summary": "get paid without code",
-    "visual_summary": "Sure! The video starts with text that says 'Now that you can build faster, launch sooner with Stripe' on a blue background. The video transitions to a Stripe screen demonstrating the process of creating a product and payment link."
+    "visual_summary": "The video starts with text that says 'Now that you can build faster, launch sooner with Stripe' on a blue background. The video transitions to a Stripe screen demonstrating the process of creating a product and payment link."
   },
   "media/stripe/share-a-payment-link-1683921193299585.mp4": {
     "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",

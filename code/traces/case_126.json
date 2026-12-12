@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_198",
-      "element": "video opening",
-      "reference": "00:07–00:09",
-      "proposed_change": "Lead with the high-engagement segment at 00:07–00:09 (Sure, here's a brief description of the ad:\n\nThe opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization.).",
-      "reason": "Segment video-segment_544 recorded 112 CTA clicks across 13666 starts.",
-      "source_id": "video-segment_544"
+      "ad_variant_id": "ad_199",
+      "element": "video_segment",
+      "reference": "00:00–00:01",
+      "proposed_change": "Introduce a visual text overlay summarizing the Lovable app benefit in the opening second.",
+      "reason": "ad_199 shows higher efficiency (CPO $15.13 vs $20.56) and lower verification failure rate (6.45% vs 7.35%), justifying a focused refinement of its high-engagement opening segment.",
+      "source_id": "ab-test_126"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_199 with original opening 00:00–00:01",
+        "ad_199 with proposed visual text overlay at 00:00–00:01"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_overlay_presence"
       ],
       "held_fixed": [
         "audience",
         "placement",
         "offer",
-        "CTA",
-        "spend per arm"
+        "destination",
+        "CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps post_publish_verification_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Prioritize arm with lowest CPO given post_publish_verification_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:07–00:09 had 112 CTA clicks."
     }
   ],
-  "rationale": "Allocate $145 to ad_199 in scope_1120 (unallocated: $0) based on confirmed evidence as of 2026-02-06, optimizing cost_per_outcome while keeping post_publish_verification_failure_rate <= 10.0%."
+  "rationale": "Ad_199 is the superior creative with a CPO of $15.13 and a verification failure rate of 6.45%, both of which pass the 10.0% constraint. The test confirms ad_199 outperformed ad_198, which had a CPO of $20.56 and a 7.35% failure rate. Today's rollout reserves ad_199 for the Northeast Lovable account following the successful performance validation."
 }

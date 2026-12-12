@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_188",
-      "element": "copy and visual hook",
-      "reference": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेव",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The ad image features an Amul ice cream parlour storefront with a modern interior, featuring seating areas and promotional graphics on the walls. The overlay text reads, \"YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU\" along with the parlour's location details in Maharashtra.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_188"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Amul control in Nashik. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”. Arm B contains the change. Primary ad c"
+        "This is the Amul treatment in Nashik. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The button reads “Learn more”. Primary ad copy language fr"
       ],
       "held_fixed": [
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Amul control ran on Facebook feed in Nashik on 2026-05-11."
       ],
       "finding": "arm_01 (ad_71, delivery_2468): $115.62 spend, 16 outcomes (CPO $7.23), invalid_campaign_code_rate 9.17% (10/109, PASS); arm_02 (ad_188, delivery_2469+delivery_2470): $115.62 spend, 27 outcomes (CPO $4.28), invalid_campaign_code_rate 8.41% (9/107, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_campaign_code_rate <= 10.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -180,10 +152,6 @@
     {
       "source_id": "ab-test_638",
       "detail": "Completed comparison ab-test_638 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_188",
-      "detail": "Creative copy/CTA and media for ad_188."
     }
   ],
   "rationale": "Allocate $150 to ad_188 in scope_1453 (unallocated: $0) based on confirmed evidence as of 2026-05-22, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."

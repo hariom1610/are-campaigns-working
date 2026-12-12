@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_149",
-      "element": "copy and visual hook",
-      "reference": "Find out who owns each API before your next platform review.\nTeams building the same API t",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad features an orange and white promotional graphic for a Postman guide titled \"API Platform Engineering: From API Sprawl to Governed by Default,\" accompanied by the headline \"A faster way to tame API sprawl\" and a call-to-action button to \"Read the guide.\" It addresses platform engineering tips for growing API footprints to help manage and govern API sprawl effectively.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_149"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,7 +84,7 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Postman control in United States. The caption opens with “Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API…” The button reads “Download”. Arm B contains"
+        "This is the Postman treatment in United States. The caption opens with “Find out who owns each API before your next platform review.” The button reads “Download”. Added an opening line to the existing ad copy."
       ],
       "held_fixed": [
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Postman control ran on LinkedIn feed in United States on 2026-01-"
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_337",
       "detail": "Completed comparison ab-test_337 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_149",
-      "detail": "Creative copy/CTA and media for ad_149."
     }
   ],
   "rationale": "Allocate $140 to ad_149 in scope_144 (unallocated: $0) based on confirmed evidence as of 2026-02-21, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."

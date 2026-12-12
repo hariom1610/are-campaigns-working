@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_117",
-      "element": "copy and visual hook",
-      "reference": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear C",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (Here's a brief description of the video:\n\nThe video opens with two sisters dancing in an airport, setting a fun and adventurous tone. Throughout the clip, they use JBL Soundgear Clips during activities like a 5K run and a music festival, highlighting the product's open-sound technology and versatility.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_117"
+      "element": "ad_copy",
+      "reference": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+      "proposed_change": "Incorporate a specific lifestyle benefit hook inspired by ad_118's narrative, such as: 'Stop guessing the fit—see how Soundgear Clips handle your toughest 5K training sessions.'",
+      "reason": "Ad 118 successfully utilized a specific narrative ('Signed up for a 5K') which drove higher engagement potential; shifting the copy to be more scenario-specific will improve click-through relevance.",
+      "source_id": "ad_118"
     }
   ],
   "comparisons": [
@@ -89,20 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Broad appeal lifestyle content focusing on aesthetics (ad_117)",
+        "Narrative-driven content focusing on training scenarios (ad_118)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy framing",
+        "visual narrative hook"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "CTA ('Shop now')",
+        "Product focus (JBL Soundgear Clips)",
+        "Target audience segment"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_soundgear_clips_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a secondary_metric return rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +152,7 @@
     {
       "source_id": "delivery_2203",
       "detail": "Referenced delivery delivery_2203 (ad_122) on 2026-07-07, spend $893.09, 77407 impressions, 1518 clicks."
-    },
-    {
-      "source_id": "ad_117",
-      "detail": "Creative copy/CTA and media for ad_117."
     }
   ],
-  "rationale": "Allocate $150 to ad_117 in scope_1255 (unallocated: $0) based on confirmed evidence as of 2026-07-18, optimizing cost_per_outcome while keeping eligible_soundgear_clips_return_rate <= 10.0%."
+  "rationale": "Anker soundcore cannot be used to set the engagement target as the current data is exclusive to JBL, where ad_117 yielded a cost_per_outcome of 4.72 and ad_118 yielded 6.44. Both variants currently meet the secondary_metric limit of <= 10.0% return rate, with ad_117 at 8.33% and ad_118 at 7.14%. Client spend remains viable for both, as they are confirmed to meet the performance threshold based on the 165 and 121 retained orders respectively."
 }

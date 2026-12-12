@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_207",
-      "element": "video opening",
-      "reference": "00:00–00:02",
-      "proposed_change": "Lead with the high-engagement segment at 00:00–00:02 (The video opens with a software developer talking about the benefits of multi-agent development. Later, the Cursor logo is shown, followed by the requested ad copy and CTA.).",
-      "reason": "Segment video-segment_592 recorded 48 CTA clicks across 6616 starts.",
-      "source_id": "video-segment_592"
+      "element": "cta",
+      "reference": "Sign Up",
+      "proposed_change": "Change CTA from 'Sign Up' to 'Open the starter exercise'",
+      "reason": "ad_207 outperformed ad_206 in cost_per_outcome ($11.27 vs $15.26), but ad_206 uses the more contextually relevant 'Open the starter exercise' CTA which may drive higher intent.",
+      "source_id": "ab-test_246"
     }
   ],
   "comparisons": [
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_207 with current 'Sign Up' CTA",
+        "ad_207 with new 'Open the starter exercise' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Ad copy",
+        "Visuals",
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a first_exercise_test_failure_rate <= 12.0% while achieving a lower cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -178,9 +179,13 @@
       "detail": "Completed comparison ab-test_246 across arm_01,arm_02."
     },
     {
+      "source_id": "video-segment_595",
+      "detail": "Video segment 00:00–00:02 had 35 CTA clicks."
+    },
+    {
       "source_id": "video-segment_592",
       "detail": "Video segment 00:00–00:02 had 48 CTA clicks."
     }
   ],
-  "rationale": "Allocate $125 to ad_207 in scope_1190 (unallocated: $0) based on confirmed evidence as of 2026-10-08, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
+  "rationale": "Ad_207 is currently the winner with a $11.27 cost_per_outcome and a 8.7% failure rate, which sits well below the 12.0% limit. The existing test compared ad_207 and ad_206, confirming both passed the failure rate threshold, but ad_207 is more efficient. We will now isolate the CTA variable to test if the specific instructional language found in ad_206 can improve performance when applied to the winning visual structure of ad_207."
 }

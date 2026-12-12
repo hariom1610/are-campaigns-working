@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_166",
-      "element": "copy and visual hook",
-      "reference": "Check participating retailers for the featured multipack before the holidays.\nGetting toge",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The video opens with an animated holiday scene showing two winged people holding Red Bull cans and dancing beneath Christmas string lights alongside two festive reindeer. A winged reindeer sipping a Red Bull can then pulls a small pink sleigh showcasing cans of Red Bull Zero and Red Bull The Pink Edition Sugarfree (Forest Fruits), accompanied by the on-screen slogan \"Red Bull gives you wiiings.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_166"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Red Bull treatment in Greater London. The caption opens with “Check participating retailers for the featured multipack before the holidays.” The button reads “Learn more”. Added an opening line to the existin"
+        "This is the Red Bull control in Greater London. The caption opens with “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” The button reads “Learn more”. Arm B cont"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull treatment ran on Instagram feed in Greater London on 202"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red Bull control ran on Instagram feed in Greater London on 2026-"
       ],
       "finding": "arm_01 (ad_67, delivery_611): $584.94 spend, 84 outcomes (CPO $6.96), stock_related_cancellation_rate 7.29% (42/576, PASS); arm_02 (ad_166, delivery_612): $584.94 spend, 138 outcomes (CPO $4.24), stock_related_cancellation_rate 6.6% (42/636, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps stock_related_cancellation_rate <= 8.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,11 +140,7 @@
     {
       "source_id": "ab-test_415",
       "detail": "Completed comparison ab-test_415 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_166",
-      "detail": "Creative copy/CTA and media for ad_166."
     }
   ],
-  "rationale": "Allocate $145 to ad_166 within scope_185 using confirmed evidence as of 2026-12-19, leaving $0 unallocated. This budget optimization improves cost_per_outcome while maintaining a stock_related_cancellation_rate of 8.0% or lower."
+  "rationale": "Allocate $145 to ad_166 in scope_185 (unallocated: $0) based on confirmed evidence as of 2026-12-19, optimizing cost_per_outcome while keeping stock_related_cancellation_rate <= 8.0%."
 }

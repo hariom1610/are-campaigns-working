@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_54",
-      "element": "copy and visual hook",
-      "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps fina",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Set against a softly blurred olive-green background, the ad opens with the white \"ramp\" logo at the top left above the headline \"AI costs. Clearer ownership.\" and subheadline \"See spend by team, project or key where available.\" Beneath the copy, overlapping white UI cards illustrate Ramp's AI spend tracking dashboard, featuring \"$884K spent this week\" with a blue progress bar for \"Claude Opus 4.6\" ($598,400), alongside smaller cards highlighting \"Opus 4.6 / Highest spend\" and \"984M / Total tokens consumed.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_54"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1266",
       "detail": "ad_54 ran in scope_624 on 2025-12-04 and spent $405.96."
-    },
-    {
-      "source_id": "ad_54",
-      "detail": "Creative copy/CTA and media for ad_54."
     }
   ],
   "rationale": "Allocate $130 to ad_54 in scope_623 (unallocated: $0) based on confirmed evidence as of 2026-01-17, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."

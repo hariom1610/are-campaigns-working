@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_55",
-      "element": "copy and visual hook",
-      "reference": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Tok",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Request a demo' and visual (Set against a soft, muted green gradient background with the white Ramp logo in the top left, the image displays the bold headline \"AI spend changed. Know why.\" above the subtext \"Trace changes by provider and model.\" Below the text, a white \"Insights: AI token spend\" dashboard mockup highlights Ramp's spend-tracking interface—complete with Overview, Briefing, API keys, and People tabs—showing \"$106K\" in total spend, \"$9.51\" price per million tokens, and floating cards for \"Cursor\" ($1,090) and \"2.46B Output tokens.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_55"
+      "ad_variant_id": "ad_54",
+      "element": "cta",
+      "reference": "Learn More",
+      "proposed_change": "Change CTA from 'Learn More' to 'Request a demo'",
+      "reason": "Aligns the CTA with the outcome-focused goal of the qualified demo, matching the successful conversion pattern seen in ad_55.",
+      "source_id": "ad_54"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_54 (Revised)",
+        "ad_55 (Control)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA type"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Visual style",
+        "Value proposition",
+        "Budget allocation"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps qualified_demo_no_show_rate <= 20.0% after both arms settle."
+      "decision_rule": "Select variant with lowest cost_per_outcome provided qualified_demo_no_show_rate <= 20.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_889",
       "detail": "ad_54 ran in scope_378 on 2025-12-20 and spent $134.22."
-    },
-    {
-      "source_id": "ad_55",
-      "detail": "Creative copy/CTA and media for ad_55."
     }
   ],
-  "rationale": "Allocate $65 to ad_55 in scope_377 (unallocated: $65) based on confirmed evidence as of 2026-01-13, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."
+  "rationale": "Ad_54 currently has zero qualifying outcomes, confirming the cohort has a settled count of zero and justifying the follow-up test. Ad_55 is performing effectively with a cost_per_outcome of 10.63 and a no-show rate of 18.06%, which remains within the 20.0% secondary limit. We can commit the remaining 65.00 USD unallocated budget to validate whether updating the ad_54 CTA improves lead qualification."
 }

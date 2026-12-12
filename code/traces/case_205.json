@@ -106,12 +106,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_63",
-      "element": "copy and visual hook",
-      "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app a",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The opening scene features a dark, textured background resembling dragon scales with an orange header that reads \"INTRODUCING\" above the bold title \"BATTLE ROYALE.\" Key visual elements include the DraftKings logo paired with the NFL shield, along with fine print detailing gambling help resources and eligibility requirements.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_63"
+      "ad_variant_id": "ad_64",
+      "element": "ad_copy",
+      "reference": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+      "proposed_change": "Simplify copy to explain the specific steps of the first session clearly without abstract descriptions.",
+      "reason": "Current copy for ad_64 is vague, and testing a simpler explanation directly addresses the objective of improving verified first app opens.",
+      "source_id": "ad_64"
     }
   ],
   "comparisons": [
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Current ad_64 copy",
+        "New, plain-language copy explaining the first session steps"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "cta",
+        "target_scope"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps install_eligibility_rejection_rate <= 5.0% after both arms settle."
+      "decision_rule": "Select the variant yielding the lowest cost_per_outcome, provided it maintains an install_eligibility_rejection_rate <= 5.0%."
     }
   ],
   "evidence_refs": [
@@ -191,11 +189,7 @@
     {
       "source_id": "delivery_2391",
       "detail": "ad_64 ran in designated area B on 2026-09-04 and spent $860.97."
-    },
-    {
-      "source_id": "ad_63",
-      "detail": "Creative copy/CTA and media for ad_63."
     }
   ],
-  "rationale": "Allocate $85 to ad_63 in scope_1392, $55 to ad_64 in scope_1393 (unallocated: $0) based on confirmed evidence as of 2026-09-15, optimizing cost_per_outcome while keeping install_eligibility_rejection_rate <= 5.0%."
+  "rationale": "Current spend is allocated $85 to scope_1392 (ad_63) and $55 to scope_1393 (ad_64), both of which meet the secondary rejection rate limit of 5.0% with secondary values of 2.8% and 2.65% respectively. Since ad_63 outperforms ad_64 in cost per outcome ($3.13 vs $4.35) while both remain under the threshold, the proposed creative comparison should not alter today's $140 spend until the test results confirm efficiency improvements."
 }

@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_92",
-      "element": "copy and visual hook",
-      "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a clean, side-profile product shot of a white and navy blue Nike Air Monarch IV sneaker against a plain white background. The ad showcases the shoe's chunky design, signature swoosh, and \"AIR\" branding on the heel, accompanied by the copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" and a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_92"
+      "element": "cta",
+      "reference": "Shop Now",
+      "proposed_change": "Update CTA from 'Shop Now' to 'See available sizes'",
+      "reason": "ad_93 uses 'See available sizes' as its CTA, and ad_93 shows a higher primary value cost of $6.19 compared to $4.54 for ad_92, suggesting a potential conversion friction difference to test.",
+      "source_id": "ad_93"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_92 with existing 'Shop Now' CTA",
+        "ad_92 with modified 'See available sizes' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "ad_copy"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select variant with lowest cost_per_outcome provided secondary_metric eligible_air_monarch_iv_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_1977",
       "detail": "Referenced delivery delivery_1977 (ad_95) on 2026-09-16, spend $603.54, 42723 impressions, 972 clicks."
-    },
-    {
-      "source_id": "ad_92",
-      "detail": "Creative copy/CTA and media for ad_92."
     }
   ],
-  "rationale": "Based on delivery_1977, allocate $125 to ad_92 in scope_1092 with $0 unallocated as of 2026-09-27. This optimizes cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%."
+  "rationale": "Using New Balance as an engagement target is not viable as current campaign data is limited to Nike Air Monarch IV benchmarks. Current spend for ad_92 yields a primary cost of $4.54 and a return rate of 6.25%, well within the 10.0% limit, justifying continued investment for this product. Based on delivery_1977, ad_93 represents a viable alternative if engagement targets shift, as its return rate of 7.35% remains compliant with the secondary limit."
 }

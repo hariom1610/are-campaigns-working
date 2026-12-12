@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_155",
-      "element": "copy and visual hook",
-      "reference": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPho",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The opening scene showcases a sleek, conceptual black iPhone with a redesigned pill-shaped camera module standing next to its front display. The accompanying text reads, 'Save on a new iPhone 18 Pro by trading in your Android phone,' accompanied by the 'Check trade-in value' call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_155"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_347",
       "detail": "Completed comparison ab-test_347 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_155",
-      "detail": "Creative copy/CTA and media for ad_155."
     }
   ],
   "rationale": "Allocate $155 to ad_155 in scope_158 (unallocated: $0) based on confirmed evidence as of 2026-11-07, optimizing cost_per_outcome while keeping invalid_estimate_rate <= 8.0%."

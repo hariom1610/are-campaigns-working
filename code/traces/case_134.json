@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_148",
-      "element": "copy and visual hook",
-      "reference": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See Details' and visual (The video opens with a purple shutter rolling up inside a \"Cadbury Secret Santa Postal Service\" booth window, revealing a smiling postal worker standing in front of a lit Christmas tree and shelves stacked with purple parcels. He presents a purple parcel bearing the text \"Send a free gift secretly\"—with small-print promotional terms visible at the bottom—before pulling the shutter back down to display the \"Cadbury Secret Santa\" logo.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_148"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,7 +84,7 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Cadbury control in Greater London. The caption opens with “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” The button reads “Learn More”. Arm B contains the"
+        "This is the Cadbury treatment in Greater London. The caption opens with “Find a participating Secret Santa poster to start your gift claim.” The button reads “See Details”. Added an opening line to the existing ad copy. "
       ],
       "held_fixed": [
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cadbury control ran on Facebook feed in Greater London on 2026-11-25."
@@ -149,11 +140,7 @@
     {
       "source_id": "ab-test_134",
       "detail": "Completed comparison ab-test_134 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_148",
-      "detail": "Creative copy/CTA and media for ad_148."
     }
   ],
-  "rationale": "Allocate $135 to ad_148 in scope_142 (unallocated: $0) as of 2026-12-12 to optimize cost_per_outcome based on confirmed free-gift claims. This allocation maintains the rejected_eligible_area_claim_rate at or below 8.0%."
+  "rationale": "Allocate $135 to ad_148 in scope_142 (unallocated: $0) based on confirmed evidence as of 2026-12-12, optimizing cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0%."
 }

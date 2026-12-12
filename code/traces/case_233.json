@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_28",
-      "element": "copy and visual hook",
-      "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features several hands holding colorful smartphones against a bright blue background to advertise AT&T unlimited plans starting at $25 per month per line for four lines. The on-screen text highlights the pricing offer, promotional details, and fine print regarding network speeds and taxes.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Bring four eligible phones",
+      "proposed_change": "Update to 'Bring two or more eligible phones to see if your household qualifies'",
+      "reason": "Directly addresses interest from households with fewer than four lines to qualify them earlier in the conversion funnel.",
       "source_id": "ad_28"
     }
   ],
@@ -119,20 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Copy highlighting 4-line requirement",
+        "Copy highlighting 2+ line eligibility"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
         "CTA",
-        "spend per arm"
+        "Visual theme"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps number_transfer_failure_rate <= 10.0% after both arms settle.",
+      "decision_rule": "Select variant with lowest cost_per_outcome provided number_transfer_failure_rate is <= 10.0%.",
       "estimated_cost_usd": 64,
       "available_for_test_usd": 44,
       "fits_budget": false
@@ -190,11 +187,7 @@
     {
       "source_id": "delivery_772",
       "detail": "ad_29 ran in Houston on 2026-02-27 and spent $93.0."
-    },
-    {
-      "source_id": "ad_28",
-      "detail": "Creative copy/CTA and media for ad_28."
     }
   ],
-  "rationale": "Allocate $96 to ad_28 in scope_301, $75 to ad_29 in scope_302 (unallocated: $44) based on confirmed evidence as of 2026-03-11, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%. Proposed test costs $64 vs $44 available (fits_budget=False)."
+  "rationale": "The total budget of $215 is fully committed to locked allocations ($171) and a remaining balance of $44, which is insufficient for the $64 estimated test cost. While ad_28 and ad_29 (scope_302) meet the 10% transfer failure rate limit, the current test budget of $44 does not reach the $64 needed for a valid test or the $32 per arm minimum required for statistical comparison. Therefore, no rollout can be supported until the $44 balance is increased or test costs are reduced."
 }

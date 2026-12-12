@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_135",
-      "element": "copy and visual hook",
-      "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Open the starter exercise' and visual (Sure! Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual_summary",
+      "reference": "Two men are discussing a software program in a well-lit office",
+      "proposed_change": "Insert a frame demonstrating a successful passing test result immediately prior to the demo preview.",
+      "reason": "Directly addresses the draft creative question to see if showing a passing test result increases engagement.",
       "source_id": "ad_135"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Current video sequence focusing on demo previews.",
+        "Treatment: Video sequence featuring a validated passing test result screen before the demo preview."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_sequence"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "cta",
+        "target_audience"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome, provided it maintains a first_exercise_test_failure_rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2386",
       "detail": "ad_136 ran in West Coast on 2026-08-26 and spent $438.06."
-    },
-    {
-      "source_id": "ad_135",
-      "detail": "Creative copy/CTA and media for ad_135."
     }
   ],
-  "rationale": "Allocate $72 to ad_135 in scope_1388, $53 to ad_136 in scope_1389 (unallocated: $0) based on confirmed evidence as of 2026-10-06, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
+  "rationale": "The current shared budget cap is $125, fully allocated between ad_135 ($72) and ad_136 ($53), leaving $0 for additional spending next week. To test the creative question regarding passing test results, the second variant should be evaluated against the current $125 cap to ensure the first_exercise_test_failure_rate remains below the 12.0% limit."
 }

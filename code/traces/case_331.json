@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_85",
-      "element": "copy and visual hook",
-      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delive",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene shows a male model against a plain white background wearing a black Nike polo shirt. Key details include the visible Nike logo on the chest and promotional text offering a first-order discount for new users in the Flipkart app.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual_summary",
+      "reference": "male model against a plain white background wearing a black Nike polo shirt",
+      "proposed_change": "Introduce a lifestyle setting instead of a plain white background, drawing inspiration from the category-focused appeal seen in the fitness disc ad.",
+      "reason": "ad_85 has a lower primary value of 5.3 compared to ad_86's 6.54; diversifying the visual context may improve engagement rates.",
       "source_id": "ad_85"
     }
   ],
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_85 current fashion-focused creative",
+        "ad_85 variant with lifestyle-contextualized product placement"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "background environment"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "cta",
+        "target audience"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_order_delivery_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the first_order_delivery_failure_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_2187",
       "detail": "Referenced delivery delivery_2187 (ad_91) on 2026-11-10, spend $438.52, 84552 impressions, 2248 clicks."
-    },
-    {
-      "source_id": "ad_85",
-      "detail": "Creative copy/CTA and media for ad_85."
     }
   ],
-  "rationale": "Allocate $120 to ad_85 in scope_1243 (unallocated: $0) based on confirmed evidence as of 2026-11-21, optimizing cost_per_outcome while keeping first_order_delivery_failure_rate <= 10.0%."
+  "rationale": "Meesho engagement targets are viable as both ad_85 and ad_86 currently meet the 10.0% delivery failure limit with values of 6.25% and 6.9% respectively. Given ad_85 achieved 147 qualifying outcomes at a cost of 5.3 per outcome, it remains the most efficient choice for paid delivered app orders. Future spend allocation should prioritize ad_85 to maintain the cost_per_outcome advantage while adhering to the 120.0 USD budget as of 2026-11-21."
 }

@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_180",
-      "element": "copy and visual hook",
-      "reference": "Run the required workflow before publishing your first project.\nReady to share your first ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Sure, here's a brief description of the ad:\n\nThe opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_180"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the chan"
+        "This is the Lovable treatment in Northeast. The caption opens with “Run the required workflow before publishing your first project.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA c"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Lovable treatment ran on YouTube in feed in Northeast on 2025-12-11."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-11."
       ],
       "finding": "arm_01 (ad_113, delivery_672): $783.37 spend, 77 outcomes (CPO $10.17), post_publish_verification_failure_rate 8.8% (77/875, PASS); arm_02 (ad_180, delivery_673): $783.37 spend, 175 outcomes (CPO $4.48), post_publish_verification_failure_rate 9.38% (84/896, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_613",
       "detail": "Completed comparison ab-test_613 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_180",
-      "detail": "Creative copy/CTA and media for ad_180."
     }
   ],
   "rationale": "Allocate $145 to ad_180 in scope_225 (unallocated: $0) based on confirmed evidence as of 2026-02-07, optimizing cost_per_outcome while keeping post_publish_verification_failure_rate <= 10.0%."

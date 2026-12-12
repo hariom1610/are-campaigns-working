@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_108",
-      "element": "copy and visual hook",
-      "reference": "Start with a Payment Link instead of building a checkout page. Create a link and try a pay",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (Sure! The video starts with text that says 'Now that you can build faster, launch sooner with Stripe' on a blue background. The video transitions to a Stripe screen demonstrating the process of creating a product and payment link.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_108"
+      "ad_variant_id": "ad_107",
+      "element": "ad_copy",
+      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+      "proposed_change": "Update copy to focus on the benefit of 'launching sooner' rather than instructional steps.",
+      "reason": "The current ad_107 has zero qualifying outcomes despite $223.68 spend, suggesting the instructional tone is not driving conversions.",
+      "source_id": "ad_107"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_107 with 'launch faster' value proposition",
+        "ad_108 existing baseline copy"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy messaging"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "CTA: Sign Up",
+        "visual theme: Stripe payment link workflow interface"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
+      "decision_rule": "Select winner based on lowest cost_per_outcome provided live_mode_misrouting_rate remains <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_1280",
       "detail": "ad_107 ran in scope_633 on 2026-09-26 and spent $111.84."
-    },
-    {
-      "source_id": "ad_108",
-      "detail": "Creative copy/CTA and media for ad_108."
     }
   ],
-  "rationale": "Allocate $70 to ad_108 in scope_632 (unallocated: $70) based on confirmed evidence as of 2026-10-21, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+  "rationale": "Ad_107 currently has 0 qualifying outcomes and a primary status of unavailable, satisfying the account note requirement to trigger a follow-up creative test. We must commit to testing an updated variant for ad_107 while retaining ad_108, which has already achieved 52 qualifying outcomes at a confirmed primary value of 5.11."
 }

@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_209",
-      "element": "video opening",
-      "reference": "00:01–00:02",
-      "proposed_change": "Lead with the high-engagement segment at 00:01–00:02 (The video opens with close-up shots of manicured hands holding the new Hershey’s Salted Caramel Creme and King Size Affogato chocolate bars against a fast-moving train background. It then cuts to three women dancing in the aisle of a subway car behind bold white and yellow on-screen text that reads, \"NEW HERSHEY'S Creme Bars.\").",
-      "reason": "Segment video-segment_613 recorded 102 CTA clicks across 12391 starts.",
-      "source_id": "video-segment_613"
+      "ad_variant_id": "ad_208",
+      "element": "visual_opening",
+      "reference": "00:00–00:01",
+      "proposed_change": "Introduce a product close-up shot similar to ad_209 during the 00:00–00:01 segment to test if higher visual product prominence improves early engagement.",
+      "reason": "ad_208 outperformed ad_209 in CPO ($7.84 vs $10.55), but ad_209 had higher cta_clicks (61 vs 47) in the opening segment, suggesting a hybrid approach may optimize both cost and click-through performance.",
+      "source_id": "ab-test_397"
     }
   ],
   "comparisons": [
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_208 (Original Opening)",
+        "ad_208 (Modified Opening with Product Close-up)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "video_segment_609 visual content"
       ],
       "held_fixed": [
+        "ad_copy",
+        "cta",
         "audience",
         "placement",
         "offer",
-        "CTA",
-        "spend per arm"
+        "destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps featured_bar_substitution_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a featured_bar_substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -178,9 +179,13 @@
       "detail": "Completed comparison ab-test_397 across arm_01,arm_02."
     },
     {
+      "source_id": "video-segment_610",
+      "detail": "Video segment 00:01–00:02 had 79 CTA clicks."
+    },
+    {
       "source_id": "video-segment_613",
       "detail": "Video segment 00:01–00:02 had 102 CTA clicks."
     }
   ],
-  "rationale": "Allocate $160 to ad_208 in scope_1277 (unallocated: $0) based on confirmed evidence as of 2026-05-07, optimizing cost_per_outcome while keeping featured_bar_substitution_rate <= 10.0%."
+  "rationale": "The A/B test results confirm ad_208 is the superior performer with a cost_per_outcome of $7.84 and a substitution rate of 6.52%, both of which meet the required thresholds. Ad_209 performed worse with a $10.55 CPO and a 7.41% substitution rate, despite having higher initial engagement in its opening segment. Ad_208 is ready for rollout today with the $160.00 budget allocation."
 }

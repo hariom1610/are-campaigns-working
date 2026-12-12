@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_160",
-      "element": "copy and visual hook",
-      "reference": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams ow",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Set against a softly blurred olive-green background, the ad opens with the white \"ramp\" logo at the top left above the headline \"AI costs. Clearer ownership.\" and subheadline \"See spend by team, project or key where available.\" Beneath the copy, overlapping white UI cards illustrate Ramp's AI spend tracking dashboard, featuring \"$884K spent this week\" with a blue progress bar for \"Claude Opus 4.6\" ($598,400), alongside smaller cards highlighting \"Opus 4.6 / Highest spend\" and \"984M / Total tokens consumed.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_160"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -96,7 +87,7 @@
         "This is the Ramp treatment in Northeast. The caption opens with “See which team owns a charge before your next AI-spend review.” The button reads “Learn More”. Added an opening line to the existing ad copy."
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp control ran on LinkedIn feed in Northeast on 2025-10-13."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp treatment ran on LinkedIn feed in Northeast on 2025-10-13."
       ],
       "finding": "arm_01 (ad_54, delivery_593): $342.36 spend, 44 outcomes (CPO $7.78), qualified_demo_no_show_rate 18.75% (33/176, PASS); arm_02 (ad_160, delivery_594): $342.36 spend, 100 outcomes (CPO $3.42), qualified_demo_no_show_rate 19.2% (24/125, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,11 +140,7 @@
     {
       "source_id": "ab-test_48",
       "detail": "Completed comparison ab-test_48 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_160",
-      "detail": "Creative copy/CTA and media for ad_160."
     }
   ],
-  "rationale": "Based on confirmed evidence as of 2026-01-16 and counting one attended Token Spend Management demo per qualifying company, allocate $130 to ad_160 in scope_173 (unallocated: $0). This allocation optimizes cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%, limiting confirmed performance claims and repeatability to ad_160 in scope_173."
+  "rationale": "Allocate $130 to ad_160 in scope_173 (unallocated: $0) based on confirmed evidence as of 2026-01-16, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."
 }

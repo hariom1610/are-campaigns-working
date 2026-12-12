@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_177",
-      "element": "copy and visual hook",
-      "reference": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (The opening scene of the Stripe ad video features a man wearing glasses and a cap, speaking about payment systems and introducing the Stripe payment link workflow. The video showcases the Stripe interface, demonstrating how easy it is to create payment links, embed them in various channels, and manage transactions in real-time, with on-screen text reinforcing key steps and features like \"Create a checkout page,\" \"Buy button,\" and \"Payment Links.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_177"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -96,28 +87,9 @@
         "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the cha"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Stripe treatment ran on LinkedIn feed in US Eastern on 2026-01-02"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Stripe control ran on LinkedIn feed in US Eastern on 2026-01-02."
       ],
       "finding": "arm_01 (ad_107, delivery_663): $689.7 spend, 84 outcomes (CPO $8.21), live_mode_misrouting_rate 0.99% (6/606, PASS); arm_02 (ad_177, delivery_664): $689.7 spend, 168 outcomes (CPO $4.11), live_mode_misrouting_rate 1.18% (6/510, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,10 +140,6 @@
     {
       "source_id": "ab-test_531",
       "detail": "Completed comparison ab-test_531 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_177",
-      "detail": "Creative copy/CTA and media for ad_177."
     }
   ],
   "rationale": "Allocate $140 to ad_177 in scope_219 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."

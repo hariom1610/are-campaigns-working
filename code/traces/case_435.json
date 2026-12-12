@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_220",
-      "element": "video opening",
-      "reference": "00:06–00:08",
-      "proposed_change": "Lead with the high-engagement segment at 00:06–00:08 (The opening scene features a woman walking out of a house with Amazon Grocery bags delivered to her doorstep, followed by scenes of her using the Amazon app and talking about her husband's health kick. The key visual product is Amazon Grocery, offering low prices on essentials with on-screen text reading \"Low prices, every day\" and concluding with the tagline \"Spend less. Smile more.\").",
-      "reason": "Segment video-segment_625 recorded 83 CTA clicks across 8612 starts.",
-      "source_id": "video-segment_625"
+      "element": "video_segments",
+      "reference": "00:06–00:08 (video-segment_625)",
+      "proposed_change": "Extend the visual duration of the husband's health kick scene in the 00:06–00:08 segment to capture more conversion intent.",
+      "reason": "Segment 00:06–00:08 generated the highest clicks (83) compared to other segments, indicating this specific content drives stronger engagement.",
+      "source_id": "ad_220"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_220 (current high-performer featuring health-kick narrative)",
+        "ad_220 with shortened 00:04–00:06 opener"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "segment duration"
       ],
       "held_fixed": [
         "audience",
         "placement",
         "offer",
-        "CTA",
-        "spend per arm"
+        "destination",
+        "CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps substitution_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select variant with lowest CPO while maintaining substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:06–00:08 had 83 CTA clicks."
     }
   ],
-  "rationale": "Based on confirmed evidence as of 2026-07-03, allocate $160 to ad_220 in scope_1289 (unallocated: $0). This optimizes cost_per_outcome while keeping the substitution_rate at or below 10.0%."
+  "rationale": "Ad_220 is approved for rollout as it achieved 110 outcomes at a CPO of $6.04, significantly outperforming ad_221's CPO of $8.10. Both ads met the substitution rate limit, with ad_220 at 7.41% and ad_221 at 6.38%, well under the 10.0% threshold. The trial measured performance across identical $664.08 spends for both arms, confirming ad_220 as the optimal choice for current deployment."
 }

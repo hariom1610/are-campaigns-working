@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_102",
-      "element": "copy and visual hook",
-      "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (The opening scene presents a stylized advertisement for CHAGEE's Tiramisu milk tea, featuring two polaroid-style photos set against a light background with handwritten notes describing its ingredients. The key visual highlights a cup of Da Hong Pao tea with a silky cap, cocoa dusting, and a tiramisu base, complemented by text at the bottom that reads \"tearamisu Da Hong Pao Milk tea with Cap.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_102"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1060",
       "detail": "ad_102 ran in scope_489 on 2026-06-30 and spent $1252.68."
-    },
-    {
-      "source_id": "ad_102",
-      "detail": "Creative copy/CTA and media for ad_102."
     }
   ],
   "rationale": "Allocate $135 to ad_102 in scope_488 (unallocated: $0) based on confirmed evidence as of 2026-07-26, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."

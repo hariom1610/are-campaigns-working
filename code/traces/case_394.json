@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_193",
-      "element": "video opening",
-      "reference": "00:03–00:07",
-      "proposed_change": "Lead with the high-engagement segment at 00:03–00:07 (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
-      "reason": "Segment video-segment_514 recorded 78 CTA clicks across 8298 starts.",
-      "source_id": "video-segment_514"
+      "element": "video_segments",
+      "reference": "video-segment_514 (00:03–00:07)",
+      "proposed_change": "Test a shorter transition time or direct call-out in the 00:03-00:07 segment to further increase CTA conversion.",
+      "reason": "This segment drove the highest CTA clicks (78) in the winning ad (ad_193), suggesting it is the primary driver of current outcome efficiency.",
+      "source_id": "ad_193"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_193 (CTA: 'Install Now')",
+        "ad_192 (CTA: 'Learn More')"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "CTA button text"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "Video creative assets"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select ad_193 as the rollout winner based on the lower Cost Per Outcome ($15.62 vs $21.19) while remaining under the 10.0% seven_day_uninstall_rate limit."
     }
   ],
   "evidence_refs": [
@@ -214,9 +214,13 @@
       "detail": "Completed comparison ab-test_394 across arm_01,arm_02."
     },
     {
+      "source_id": "video-segment_517",
+      "detail": "Video segment 00:01–00:02 had 57 CTA clicks."
+    },
+    {
       "source_id": "video-segment_514",
       "detail": "Video segment 00:03–00:07 had 78 CTA clicks."
     }
   ],
-  "rationale": "Allocate $130 to ad_193 in scope_896 (unallocated: $0) based on confirmed evidence as of 2026-06-05, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+  "rationale": "Ad_193 delivered 38 outcomes at a cost of $15.62 per outcome, outperforming ad_192 which yielded 28 outcomes at $21.19 per outcome. Both ads passed the secondary limit requirement, with ad_193 recording a 6.54% seven_day_uninstall_rate compared to 5.13% for ad_192. Based on the successful outcome of ab-test_394, ad_193 is approved to move forward for the Seattle pickup placement rollout."
 }

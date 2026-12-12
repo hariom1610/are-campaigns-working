@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_210",
-      "element": "copy and visual hook",
-      "reference": "Download the assigned Postman guide to managing API sprawl.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad opens with an orange-gradient background featuring the Postman logo, bold headline text, and an illustration of a guide titled \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default.\" The accompanying text highlights platform engineering tips for managing a growing API footprint, supported by a prominent orange \"Read the guide\" call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_210"
+      "element": "Headline",
+      "reference": "Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
+      "proposed_change": "Update the headline to match the clearer value proposition found in ad_211: 'A faster way to tame API sprawl'.",
+      "reason": "ad_210 outperformed ad_211 in cost per outcome ($6.07 vs $8.21) and needs a more concise headline to maintain engagement while leveraging its superior conversion performance.",
+      "source_id": "ab-test_241"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_210 (Control): Existing headline + current guide illustration",
+        "ad_210_v2 (Variant): 'A faster way to tame API sprawl' headline + current guide illustration"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Headline copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +176,7 @@
     {
       "source_id": "ab-test_241",
       "detail": "Completed comparison ab-test_241 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_210",
-      "detail": "Creative copy/CTA and media for ad_210."
     }
   ],
-  "rationale": "Allocate $140 to ad_210 in scope_1186 (unallocated: $0) based on confirmed evidence as of 2026-02-20, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+  "rationale": "The completed test (ab-test_241) confirms ad_210 achieved a superior cost per outcome of $6.07 compared to $8.21 for ad_211, both passing the failed_guide_delivery_rate constraint of <= 8.0% with actual rates of 5.88% and 5.56% respectively. Ad_210 is ready for immediate rollout as the primary driver for the US engineering audience. The proposed A/B test isolates the headline copy to determine if ad_210's performance can be further optimized by adopting the punchier messaging style seen in ad_211."
 }

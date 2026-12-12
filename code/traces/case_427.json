@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_185",
-      "element": "copy and visual hook",
-      "reference": "Run the starter tests before submitting your first agent-change review.\nRun one prompt acr",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Open the starter exercise' and visual (Sure! Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_185"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +84,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Cursor treatment in Northeast. The caption opens with “Run the starter tests before submitting your first agent-change review.” The button reads “Open the starter exercise”. Added an opening line to the exist"
+        "This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B cont"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-07-30."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor treatment ran on LinkedIn feed in Northeast on 2026-07-30."
       ],
       "finding": "arm_01 (ad_135, delivery_701): $212.49 spend, 36 outcomes (CPO $5.9), first_exercise_test_failure_rate 10.68% (33/309, PASS); arm_02 (ad_185, delivery_702): $212.49 spend, 78 outcomes (CPO $2.72), first_exercise_test_failure_rate 10.87% (30/276, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,11 +140,7 @@
     {
       "source_id": "ab-test_427",
       "detail": "Completed comparison ab-test_427 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_185",
-      "detail": "Creative copy/CTA and media for ad_185."
     }
   ],
-  "rationale": "Allocate $125 to ad_185 in scope_244 with $0 unallocated, based on confirmed evidence as of 2026-10-09. This optimizes cost_per_outcome while maintaining a first_exercise_test_failure_rate <= 12.0%."
+  "rationale": "Allocate $125 to ad_185 in scope_244 (unallocated: $0) based on confirmed evidence as of 2026-10-09, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
 }

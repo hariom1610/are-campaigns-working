@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_210",
-      "element": "copy and visual hook",
-      "reference": "Download the assigned Postman guide to managing API sprawl.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad opens with an orange-gradient background featuring the Postman logo, bold headline text, and an illustration of a guide titled \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default.\" The accompanying text highlights platform engineering tips for managing a growing API footprint, supported by a prominent orange \"Read the guide\" call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "headline_text",
+      "reference": "visual_summary: 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'",
+      "proposed_change": "Update headline to match ad_211's more concise value proposition: 'A faster way to tame API sprawl'.",
+      "reason": "ad_210 is currently the best performer ($6.07 CPO); aligning the headline with the specific benefit stated in ad_211 may further improve engagement.",
       "source_id": "ad_210"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_210 (Control): 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'",
+        "ad_210_modified (Variant): 'A faster way to tame API sprawl'"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "headline_text"
       ],
       "held_fixed": [
         "audience",
         "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "cta",
+        "destination",
+        "ad_copy"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +176,7 @@
     {
       "source_id": "ab-test_579",
       "detail": "Completed comparison ab-test_579 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_210",
-      "detail": "Creative copy/CTA and media for ad_210."
     }
   ],
-  "rationale": "Allocate $140 to ad_210 in scope_1342 (unallocated: $0) based on confirmed evidence as of 2026-02-20, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+  "rationale": "Ad_210 is the clear winner for rollout, achieving a CPO of $6.07 compared to $8.21 for ad_211, both passing the secondary metric threshold of <= 8.0%. The previous A/B test (ab-test_579) confirmed the superiority of ad_210, which secured 92 outcomes versus 68 for ad_211 with identical spend. Given the performance, ad_210 is ready for live allocation as of 2026-02-20."
 }

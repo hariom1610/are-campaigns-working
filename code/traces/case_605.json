@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_68",
-      "element": "copy and visual hook",
-      "reference": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is availa",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The ad opens with an animated illustration of two winged people holding Red Bull cans while dancing with two festive reindeer beneath holiday string lights and floating musical notes. After a scarf-wearing polar bear walks past with a can, the closing shot displays a pink sleigh carrying cans of \"Red Bull ZERO\" and \"THE PINK EDITION SUGARFREE\" (Forest Fruits) above the on-screen text, \"Red Bull gives you wiiings.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_68"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps stock_related_cancellation_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_605",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1919",
       "detail": "ad_68 ran in West Midlands on 2026-11-27 and spent $1126.58."
-    },
-    {
-      "source_id": "ad_68",
-      "detail": "Creative copy/CTA and media for ad_68."
     }
   ],
   "rationale": "Allocate $72 to ad_68 in scope_1053, $35 to ad_68 in scope_1054 (unallocated: $38) based on confirmed evidence as of 2026-12-17, optimizing cost_per_outcome while keeping stock_related_cancellation_rate <= 8.0%."

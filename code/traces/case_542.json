@@ -74,37 +74,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_108",
-      "element": "copy and visual hook",
-      "reference": "Start with a Payment Link instead of building a checkout page. Create a link and try a pay",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (Sure! The video starts with text that says 'Now that you can build faster, launch sooner with Stripe' on a blue background. The video transitions to a Stripe screen demonstrating the process of creating a product and payment link.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_108"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_542",
@@ -149,10 +120,6 @@
     {
       "source_id": "delivery_1239",
       "detail": "ad_107 ran in scope_607 on 2026-04-26 and spent $540.66."
-    },
-    {
-      "source_id": "ad_108",
-      "detail": "Creative copy/CTA and media for ad_108."
     }
   ],
   "rationale": "Allocate $140 to ad_108 in scope_606 (unallocated: $0) based on confirmed evidence as of 2026-10-25, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."

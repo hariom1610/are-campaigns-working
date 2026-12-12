@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1422"
       },
-      "allocation_usd": 60
+      "allocation_usd": 45
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_24",
@@ -83,12 +83,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_24",
-      "element": "copy and visual hook",
-      "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad features an orange and white promotional graphic for a Postman guide titled \"API Platform Engineering: From API Sprawl to Governed by Default,\" accompanied by the headline \"A faster way to tame API sprawl\" and a call-to-action button to \"Read the guide.\" It addresses platform engineering tips for growing API footprints to help manage and govern API sprawl effectively.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_24"
+      "ad_variant_id": "ad_25",
+      "element": "ad_copy",
+      "reference": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+      "proposed_change": "Incorporate specific financial compliance terminology and concrete regulatory examples into the copy.",
+      "reason": "The draft creative question specifically asks if finance-specific examples make the guide easier to recognize for the target audience.",
+      "source_id": "case_392"
     }
   ],
   "comparisons": [
@@ -96,20 +96,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_24: General platform engineering guide focus",
+        "ad_25: Finance-specific platform engineering guide focus"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy",
+        "visual_summary"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "cta",
+        "brand",
+        "budget"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant that yields the lowest cost per outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +155,7 @@
     {
       "source_id": "delivery_2427",
       "detail": "ad_25 ran in Canada on 2025-09-27 and spent $797.3."
-    },
-    {
-      "source_id": "ad_24",
-      "detail": "Creative copy/CTA and media for ad_24."
     }
   ],
-  "rationale": "Allocate $80 to ad_24 in scope_1421, $60 to ad_25 in scope_1422 (unallocated: $0) based on confirmed evidence as of 2026-02-18, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+  "rationale": "As of 2026-02-18, the client has $140 total, with $125 of that currently locked into a shared cap and $15 in unallocated funds available for next week. Both variants currently meet the secondary limit, as ad_24 has a 4.6% failed delivery rate and ad_25 has 5.68%. Testing of the finance-specific approach can be supported by allocating the remaining $15 of unallocated budget alongside the current locked allocations to reach the target outcomes."
 }

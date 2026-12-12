@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_47",
-      "element": "copy and visual hook",
-      "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The scene opens with a perspective view down a modern data center aisle featuring perforated raised flooring, overhead lighting, and glass doors at the far end, lined along the left side by tall server racks housing stacked, gold-faced NVIDIA DGX systems and networking hardware. While the accompanying ad copy promotes a downloadable NVIDIA DGX guide on AI deployment cost and capacity planning, the image itself contains no overlaid on-screen text or call-to-action elements.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_47"
+      "ad_variant_id": "ad_46",
+      "element": "cta",
+      "reference": "Learn more",
+      "proposed_change": "Change CTA from 'Learn more' to 'Download'",
+      "reason": "Current CTA is vague; changing to 'Download' aligns with the primary objective of confirmed AI factory guide downloads as demonstrated by the success of ad_47.",
+      "source_id": "ad_46"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_46 (Revised with 'Download' CTA)",
+        "ad_47 (Current version with 'Download' CTA)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy",
+        "visual_summary"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
         "CTA",
-        "spend per arm"
+        "scope_id"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+      "decision_rule": "Prioritize the creative that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate below or equal to 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_830",
       "detail": "ad_46 ran in scope_339 on 2026-07-28 and spent $133.45."
-    },
-    {
-      "source_id": "ad_47",
-      "detail": "Creative copy/CTA and media for ad_47."
     }
   ],
-  "rationale": "Allocate $60 to ad_47 in scope_338 (unallocated: $60) based on confirmed evidence as of 2026-08-19. This optimizes cost_per_outcome while maintaining a failed_guide_delivery_rate of 8.0% or lower."
+  "rationale": "Ad_46 currently has zero qualifying outcomes despite $266.90 in spend, meeting the requirement to trigger a follow-up test. Ad_47 is confirmed at a cost of 5.28 per outcome with a 5.31% failed delivery rate, validating the feasibility of the campaign objective. We commit to testing a CTA revision on ad_46 to align with the successful conversion path identified in ad_47."
 }

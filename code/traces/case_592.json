@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_75",
-      "element": "copy and visual hook",
-      "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van be",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Set against a clean, softly lit gray studio backdrop, the ad centers on a white Renault Kangoo Van with a black front bumper and grille, angled toward the viewer with no promotional offer details visible. Bold white on-screen text in the upper left reads \"RENAULT KANGOO VAN,\" matched by a \"KANGOO VAN\" front license plate and a large white Renault diamond logo in the lower right corner.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "cta",
+      "reference": "Learn More",
+      "proposed_change": "Update CTA to 'Book Test Drive Now' to align with the objective of driving small-fleet arrivals.",
+      "reason": "The current CTA lacks urgency for the primary objective of booking test drives, whereas ad_76 demonstrates higher intent-based conversions with a clearer CTA.",
       "source_id": "ad_75"
     }
   ],
@@ -119,20 +119,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Current ad_76 messaging focusing on fleet suitability",
+        "Variant: Ad_76 with added localized booking instructions for participating dealers"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta_clarity",
+        "booking_instruction_detail"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "creative_visual_assets",
+        "target_audience_demographics",
+        "media_spend_allocation_per_arm"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps dealer_no_show_rate <= 18.0% after both arms settle.",
+      "decision_rule": "The winning variant must achieve a cost per outcome lower than $6.50 while maintaining a dealer no-show rate <= 18.0%.",
       "estimated_cost_usd": 56,
       "available_for_test_usd": 57,
       "fits_budget": true
@@ -190,11 +189,7 @@
     {
       "source_id": "delivery_793",
       "detail": "ad_76 ran in West Midlands on 2026-04-11 and spent $104.0."
-    },
-    {
-      "source_id": "ad_75",
-      "detail": "Creative copy/CTA and media for ad_75."
     }
   ],
-  "rationale": "Allocate $69 to ad_75 in scope_315, $78 to ad_76 in scope_316 (unallocated: $57) based on confirmed evidence as of 2026-04-22, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%. Proposed test costs $56 vs $57 available (fits_budget=True)."
+  "rationale": "The remaining budget of $57 allows for a $28.50 per arm A/B test, which meets the minimum $28 requirement. Ad_75 qualifies with a cost per outcome of $4.52 and a no-show rate of 16.0%, while ad_76 performed better in scope_316 with a 15.22% no-show rate. Rolling out these qualified placements is supported by the budget and ensures compliance with the 18% secondary metric limit as of 2026-04-22."
 }

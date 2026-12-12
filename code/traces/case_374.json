@@ -107,10 +107,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_33",
-      "element": "copy and visual hook",
+      "element": "ad_copy",
       "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (stack leatherette fit and finish 2566306807184176).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "proposed_change": "Change copy to 'First, select your phone model, then pick your perfect Stack Leatherette colour.'",
+      "reason": "Explicitly instructing the user to select the phone model first prioritizes compatibility to potentially reduce return rates.",
       "source_id": "ad_33"
     }
   ],
@@ -119,20 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Original ad copy prioritizing brand and product variety.",
+        "Treatment: Variant copy leading with an explicit instruction to check phone model compatibility first."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy sequence"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "product category",
+        "target audience"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_case_return_rate <= 10.0% after both arms settle.",
+      "decision_rule": "Select the variant with lower cost_per_outcome that maintains eligible_case_return_rate <= 10.0%.",
       "estimated_cost_usd": 56,
       "available_for_test_usd": 37,
       "fits_budget": false
@@ -190,11 +188,7 @@
     {
       "source_id": "delivery_778",
       "detail": "ad_34 ran in Delhi NCR on 2026-05-02 and spent $100.0."
-    },
-    {
-      "source_id": "ad_33",
-      "detail": "Creative copy/CTA and media for ad_33."
     }
   ],
-  "rationale": "Allocate $88 to ad_33 in scope_305, $82 to ad_34 in scope_306 (unallocated: $37) based on confirmed evidence as of 2026-05-13, optimizing cost_per_outcome while keeping eligible_case_return_rate <= 10.0%. Proposed test costs $56 vs $37 available (fits_budget=False)."
+  "rationale": "The total budget is $207.00 with $170.00 allocated to approved rollouts, leaving $37.00, which is insufficient for the $56.00 required for a valid test (two $20 arms plus a $16 setup fee). Consequently, the budget and current feasibility assessment do not support the test, as the remaining $37.00 falls below the $56.00 requirement. The primary objective is cost_per_outcome with a secondary limit of 10.0% on eligible case return rates."
 }

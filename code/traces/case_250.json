@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_161",
-      "element": "copy and visual hook",
-      "reference": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams ow",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See Details' and visual (Set against a softly blurred olive-green background, the ad opens with the white \"ramp\" logo at the top left above the headline \"AI costs. Clearer ownership.\" and subheadline \"See spend by team, project or key where available.\" Beneath the copy, overlapping white UI cards illustrate Ramp's AI spend tracking dashboard, featuring \"$884K spent this week\" with a blue progress bar for \"Claude Opus 4.6\" ($598,400), alongside smaller cards highlighting \"Opus 4.6 / Highest spend\" and \"984M / Total tokens consumed.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_161"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_250",
       "detail": "Completed comparison ab-test_250 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_161",
-      "detail": "Creative copy/CTA and media for ad_161."
     }
   ],
   "rationale": "Allocate $130 to ad_161 in scope_175 (unallocated: $0) based on confirmed evidence as of 2026-01-16, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."

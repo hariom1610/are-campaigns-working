@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_13",
-      "element": "video opening",
+      "element": "video_segment",
       "reference": "00:04–00:07",
-      "proposed_change": "Lead with the high-engagement segment at 00:04–00:07 (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
-      "reason": "Segment video-segment_451 recorded 244 CTA clicks across 6772 starts.",
+      "proposed_change": "Move the video segment 00:04–00:07 to the opening of the ad creative.",
+      "reason": "This segment generated 244 CTA clicks, the highest volume in the segment report, indicating superior user engagement.",
       "source_id": "video-segment_451"
     }
   ],
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Original ad_13 opening",
+        "Optimized opening starting with segment 00:04–00:07"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "initial_video_segment_order"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "cta",
+        "target_scope"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select variant with lower cost_per_outcome while maintaining a seven_day_uninstall_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -163,5 +161,5 @@
       "detail": "Video segment 00:04–00:07 had 244 CTA clicks."
     }
   ],
-  "rationale": "Allocate $130 to ad_12 in scope_1179 (unallocated: $0) based on confirmed evidence as of 2026-06-04, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+  "rationale": "Ad_13 is the recommended version to book because it maintains a secondary_value of 7.84% (under the 10.0% limit) and an identical primary_value of 6.41 as ad_12. Based on the video segment report for ad_13, the segment from 00:04–00:07 captured the highest engagement with 244 CTA clicks, suggesting it should lead future tests."
 }

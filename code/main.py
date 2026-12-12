@@ -32,8 +32,8 @@ def run_pipeline(
     output_csv: Path = DEFAULT_OUTPUT_CSV,
 ) -> list[dict]:
     store = DatasetStore.load()
-    media_index = build_media_index(force=False)
     tracker = UsageTracker()
+    media_index = build_media_index(force=False, tracker=tracker)
     llm = BoundedLLMClient(tracker=tracker)
 
     TRACES_DIR.mkdir(parents=True, exist_ok=True)

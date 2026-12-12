@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_107",
-      "element": "copy and visual hook",
-      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and co",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (The opening scene of the Stripe ad video features a man wearing glasses and a cap, speaking about payment systems and introducing the Stripe payment link workflow. The video showcases the Stripe interface, demonstrating how easy it is to create payment links, embed them in various channels, and manage transactions in real-time, with on-screen text reinforcing key steps and features like \"Create a checkout page,\" \"Buy button,\" and \"Payment Links.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_107"
+      "element": "visual_summary",
+      "reference": "man wearing glasses and a cap, speaking about payment systems",
+      "proposed_change": "Incorporate a direct callout text overlay showing the 'Test Mode' toggle within the Stripe interface early in the opening sequence.",
+      "reason": "The peer creative ad_108 successfully emphasizes the specific workflow benefits of Payment Links; mirroring this tactical focus on the interface will improve clarity for first-time test-mode users.",
+      "source_id": "ad_108"
     }
   ],
   "comparisons": [
@@ -89,20 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_107 focusing on the end-to-end customer experience",
+        "ad_108 focusing on the faster launch workflow"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy messaging",
+        "visual feature emphasis"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "cta",
+        "target audience segment",
+        "test mode environment"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a live_mode_misrouting_rate <= 2.0% while achieving the lowest cost_per_outcome based on completed test-mode checkouts."
     }
   ],
   "evidence_refs": [
@@ -153,11 +152,7 @@
     {
       "source_id": "delivery_2159",
       "detail": "Referenced delivery delivery_2159 (ad_110) on 2026-10-14, spend $831.6, 76604 impressions, 1683 clicks."
-    },
-    {
-      "source_id": "ad_107",
-      "detail": "Creative copy/CTA and media for ad_107."
     }
   ],
-  "rationale": "Allocate $140 to ad_107 in scope_1223 (unallocated: $0) based on confirmed evidence as of 2026-10-25, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+  "rationale": "Square can be used to set an engagement target by measuring completion rates against the $4.35 cost_per_outcome observed in ad_107. Client spend remains efficient for checkouts at the $470.28 level, as both ad_107 and ad_108 currently meet the secondary metric limit with 0.0% misrouting. Credit for the first completed checkout is assigned to ad_107 based on the reference delivery_2159 documentation."
 }

@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1382"
       },
-      "allocation_usd": 53
+      "allocation_usd": 38
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_135",
@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_135",
-      "element": "copy and visual hook",
-      "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Open the starter exercise' and visual (Sure! Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Review demos, not diffs.",
+      "proposed_change": "Insert text overlay showing a green 'Pass' status icon or checkmark over the demo preview section.",
+      "reason": "Directly tests the hypothesis of whether showing a passing test result before the demo preview influences user engagement.",
       "source_id": "ad_135"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Standard demo preview without explicit test pass indicators",
+        "Demo preview featuring an explicit 'Passing Test Result' status badge"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Visual inclusion of test pass status"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Ad copy text",
+        "Target audience",
+        "Landing page CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "Prioritize variant with lowest cost_per_outcome provided first_exercise_test_failure_rate is <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2377",
       "detail": "ad_136 ran in West Coast on 2026-09-09 and spent $407.45."
-    },
-    {
-      "source_id": "ad_135",
-      "detail": "Creative copy/CTA and media for ad_135."
     }
   ],
-  "rationale": "Allocate $72 to ad_135 in scope_1381 and $53 to ad_136 in scope_1382 based on confirmed evidence as of 2026-10-06, keeping unallocated funds at $0 while maintaining a first_exercise_test_failure_rate <= 12.0%. To test the second variant later once approved, compare its performance against the current allocation under the active $110 shared cap."
+  "rationale": "With a current shared cap of $110 effective 2026-10-05 and $110 of the $125 total budget already locked into ad_135 and ad_136, $15 remains unallocated for next week's support of first submitted reviews. The proposed test isolates the impact of displaying passing test results within the visual demo, ensuring adherence to the 12.0% secondary metric failure rate limit."
 }

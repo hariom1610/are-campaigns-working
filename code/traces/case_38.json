@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_67",
-      "element": "copy and visual hook",
-      "reference": "Getting together over the holidays? Look for the featured Red Bull multipack at a particip",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The video opens with an animated holiday scene showing two winged people holding Red Bull cans and dancing beneath Christmas string lights alongside two festive reindeer. A winged reindeer sipping a Red Bull can then pulls a small pink sleigh showcasing cans of Red Bull Zero and Red Bull The Pink Edition Sugarfree (Forest Fruits), accompanied by the on-screen slogan \"Red Bull gives you wiiings.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_67"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,11 +120,7 @@
     {
       "source_id": "delivery_816",
       "detail": "ad_67 ran in scope_330 on 2026-11-22 and spent $1259.2."
-    },
-    {
-      "source_id": "ad_67",
-      "detail": "Creative copy/CTA and media for ad_67."
     }
   ],
-  "rationale": "Allocate $145 to ad_67 in scope_329 (unallocated: $0) as of 2026-12-20 to optimize fulfilled featured multipack orders. This allocation meets the criteria by keeping the stock-related cancellation rate at or below 8.0%."
+  "rationale": "Allocate $145 to ad_67 in scope_329 (unallocated: $0) based on confirmed evidence as of 2026-12-20, optimizing cost_per_outcome while keeping stock_related_cancellation_rate <= 8.0%."
 }

@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_28",
-      "element": "copy and visual hook",
-      "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features several hands holding colorful smartphones against a bright blue background to advertise AT&T unlimited plans starting at $25 per month per line for four lines. The on-screen text highlights the pricing offer, promotional details, and fine print regarding network speeds and taxes.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_28"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps number_transfer_failure_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_556",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1863",
       "detail": "ad_29 ran in Houston on 2025-05-18 and spent $392.44."
-    },
-    {
-      "source_id": "ad_28",
-      "detail": "Creative copy/CTA and media for ad_28."
     }
   ],
   "rationale": "Allocate $72 to ad_28 in scope_1015, $35 to ad_29 in scope_1016 (unallocated: $38) based on confirmed evidence as of 2026-03-12, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."

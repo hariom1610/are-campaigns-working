@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_67",
-      "element": "copy and visual hook",
-      "reference": "Getting together over the holidays? Look for the featured Red Bull multipack at a particip",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The video opens with an animated holiday scene showing two winged people holding Red Bull cans and dancing beneath Christmas string lights alongside two festive reindeer. A winged reindeer sipping a Red Bull can then pulls a small pink sleigh showcasing cans of Red Bull Zero and Red Bull The Pink Edition Sugarfree (Forest Fruits), accompanied by the on-screen slogan \"Red Bull gives you wiiings.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_67"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_2327",
       "detail": "ad_70 ran in scope_1345 on 2026-11-18 and spent $724.16."
-    },
-    {
-      "source_id": "ad_67",
-      "detail": "Creative copy/CTA and media for ad_67."
     }
   ],
   "rationale": "Allocate $145 to ad_67 in scope_1344 (unallocated: $0) based on confirmed evidence as of 2026-12-18, optimizing cost_per_outcome while keeping stock_related_cancellation_rate <= 8.0%."

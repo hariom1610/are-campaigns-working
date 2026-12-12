@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_55",
-      "element": "copy and visual hook",
-      "reference": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Tok",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Request a demo' and visual (Set against a soft, muted green gradient background with the white Ramp logo in the top left, the image displays the bold headline \"AI spend changed. Know why.\" above the subtext \"Trace changes by provider and model.\" Below the text, a white \"Insights: AI token spend\" dashboard mockup highlights Ramp's spend-tracking interface—complete with Overview, Briefing, API keys, and People tabs—showing \"$106K\" in total spend, \"$9.51\" price per million tokens, and floating cards for \"Cursor\" ($1,090) and \"2.46B Output tokens.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_55"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,11 +120,7 @@
     {
       "source_id": "delivery_911",
       "detail": "ad_54 ran in scope_392 on 2025-12-16 and spent $384.28."
-    },
-    {
-      "source_id": "ad_55",
-      "detail": "Creative copy/CTA and media for ad_55."
     }
   ],
-  "rationale": "Allocate $130 to ad_55 in scope_391 (unallocated: $0) based on confirmed evidence as of 2026-01-17. This allocation optimizes cost_per_outcome while maintaining a qualified_demo_no_show_rate <= 20.0%."
+  "rationale": "Allocate $130 to ad_55 in scope_391 (unallocated: $0) based on confirmed evidence as of 2026-01-17, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."
 }

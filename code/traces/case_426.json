@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_21",
-      "element": "copy and visual hook",
-      "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster n",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The video opens with a purple shutter rolling up inside a \"Cadbury Secret Santa Postal Service\" booth window, revealing a smiling postal worker standing in front of a lit Christmas tree and shelves stacked with purple parcels. He presents a purple parcel bearing the text \"Send a free gift secretly\"—with small-print promotional terms visible at the bottom—before pulling the shutter back down to display the \"Cadbury Secret Santa\" logo.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_21"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps rejected_eligible_area_claim_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_426",
@@ -187,11 +158,7 @@
     {
       "source_id": "delivery_766",
       "detail": "ad_23 ran in West Midlands on 2026-11-28 and spent $112.0."
-    },
-    {
-      "source_id": "ad_21",
-      "detail": "Creative copy/CTA and media for ad_21."
     }
   ],
-  "rationale": "Allocate $58 to ad_21 in scope_297 and $77 to ad_23 in scope_298, leaving $46 unallocated based on confirmed evidence as of 2026-12-09. This distribution optimizes cost_per_outcome while maintaining a rejected_eligible_area_claim_rate of 8.0% or lower."
+  "rationale": "Allocate $58 to ad_21 in scope_297, $77 to ad_23 in scope_298 (unallocated: $46) based on confirmed evidence as of 2026-12-09, optimizing cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0%."
 }

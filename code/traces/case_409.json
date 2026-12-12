@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_213",
-      "element": "copy and visual hook",
-      "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The image opens with a woman standing with crossed arms while holding a cordless drill, as a young child plays with colorful wooden blocks on the floor beside a white dresser topped with a lit lamp. White on-screen text at the top reads \"Anchoring furniture keeps homes safer,\" pairing with IKEA's accompanying offer for a free furniture-anchoring kit (\"Get your free kit Safer homes start here\") and a \"Learn More\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual_summary",
+      "reference": "woman standing with crossed arms while holding a cordless drill",
+      "proposed_change": "Replace the image of the woman holding a drill with an action shot of a person actively installing the wall-anchor kit.",
+      "reason": "The current visual implies the task is completed or static; a more instructional visual could improve conversion intent while maintaining the successful safety messaging.",
       "source_id": "ad_213"
     }
   ],
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_213 (Current high-performer with drill-holding visual)",
+        "ad_213-modified (Proposed installation-action visual)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_summary"
       ],
       "held_fixed": [
         "audience",
         "placement",
+        "ad_copy",
         "offer",
-        "CTA",
-        "spend per arm"
+        "destination",
+        "CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps kit_eligibility_rejection_rate <= 12.0% after both arms settle."
+      "decision_rule": "Select the variant with the lower cost_per_outcome, provided kit_eligibility_rejection_rate remains <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +177,7 @@
     {
       "source_id": "ab-test_409",
       "detail": "Completed comparison ab-test_409 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_213",
-      "detail": "Creative copy/CTA and media for ad_213."
     }
   ],
-  "rationale": "Allocate $120 to ad_213 in scope_1281 (unallocated: $0) as of 2026-01-29, optimizing cost per outcome while keeping the kit eligibility rejection rate at or below 12.0%. This decision is supported by confirmed evidence and maintains all baseline campaign parameters."
+  "rationale": "The completed A/B test ab-test_409 confirms ad_213 achieved a superior cost-per-outcome of $14.07 compared to ad_212 at $19.15, while maintaining a kit_eligibility_rejection_rate of 8.82%. Consequently, ad_213 is the optimal creative to roll out today as it successfully meets the secondary metric limit of <= 12.0%. The proposed follow-up test isolates the visual element to determine if active installation imagery can further improve the current performance baseline."
 }

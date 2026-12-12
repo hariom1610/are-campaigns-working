@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_82",
-      "element": "copy and visual hook",
-      "reference": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are ava",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a woman walking out of a house with Amazon Grocery bags delivered to her doorstep, followed by scenes of her using the Amazon app and talking about her husband's health kick. The key visual product is Amazon Grocery, offering low prices on essentials with on-screen text reading \"Low prices, every day\" and concluding with the tagline \"Spend less. Smile more.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_82"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1283",
       "detail": "ad_81 ran in scope_635 on 2026-06-10 and spent $1498.32."
-    },
-    {
-      "source_id": "ad_82",
-      "detail": "Creative copy/CTA and media for ad_82."
     }
   ],
   "rationale": "Allocate $160 to ad_82 in scope_634 (unallocated: $0) based on confirmed evidence as of 2026-07-05, optimizing cost_per_outcome while keeping substitution_rate <= 10.0%."

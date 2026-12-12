@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_21",
-      "element": "copy and visual hook",
-      "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster n",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The video opens with a purple shutter rolling up inside a \"Cadbury Secret Santa Postal Service\" booth window, revealing a smiling postal worker standing in front of a lit Christmas tree and shelves stacked with purple parcels. He presents a purple parcel bearing the text \"Send a free gift secretly\"—with small-print promotional terms visible at the bottom—before pulling the shutter back down to display the \"Cadbury Secret Santa\" logo.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "visual_summary",
+      "reference": "smiling postal worker standing in front of a lit Christmas tree",
+      "proposed_change": "Introduce a specific Lindt-style gold-foil aesthetic overlay or character element during the postal worker reveal.",
+      "reason": "Peer creative ad_23 suggests that simplifying visual messaging while maintaining the 'Secret Santa' theme improves clarity, and aligning visual cues with Lindt-style premium indicators can test if higher engagement thresholds are possible.",
       "source_id": "ad_21"
     }
   ],
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Standard Cadbury creative with human-centric storytelling",
+        "Modified creative featuring premium aesthetic triggers to test engagement targets"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Visual content style",
+        "Engagement-focused text overlays"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "CTA: Learn More",
+        "Ad copy: What if you could send a free gift, in secret, to someone special?"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps rejected_eligible_area_claim_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant that optimizes cost_per_outcome while maintaining a rejected_eligible_area_claim_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_2050",
       "detail": "Referenced delivery delivery_2050 (ad_20) on 2026-12-02, spend $735.84, 58023 impressions, 1539 clicks."
-    },
-    {
-      "source_id": "ad_21",
-      "detail": "Creative copy/CTA and media for ad_21."
     }
   ],
-  "rationale": "Based on delivery_2050 data as of 2026-12-13, allocate $135 to ad_21 in scope_1144 with $0 unallocated. This optimizes cost_per_outcome while maintaining a rejected_eligible_area_claim_rate of <= 8.0%."
+  "rationale": "Lindt can be used to set a target because ad_21 currently achieves a cost per outcome of 8.11 USD compared to 11.35 USD for ad_23, both falling well within the 8.0% rejected claim rate limit. For confirmed free-gift claims, a spend of 1135.4 USD per ad remains efficient as both variants currently meet the secondary metric limit. Per delivery_2050, ad_21 is the superior performer for scaling given its lower primary value."
 }

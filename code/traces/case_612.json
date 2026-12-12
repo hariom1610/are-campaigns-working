@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_197",
-      "element": "video opening",
-      "reference": "00:08–00:10",
-      "proposed_change": "Lead with the high-engagement segment at 00:08–00:10 (In the opening scene, an AT&T logo spins before the words “Same phones. New plan.” appear.  In the final frame, four hands hold up different phones with colorful cases, and text highlights the $25/mo per line for 4 lines unlimited offer.).",
-      "reason": "Segment video-segment_538 recorded 66 CTA clicks across 9895 starts.",
-      "source_id": "video-segment_538"
+      "element": "cta",
+      "reference": "Shop Now",
+      "proposed_change": "Update CTA to 'Learn More' to test if educational engagement drives higher conversion than the aggressive 'Shop Now' call.",
+      "reason": "ad_197 achieved a lower cost-per-outcome of $23.07 compared to ad_196's $31.57; isolating the CTA is necessary to determine if the superior performance is due to the CTA or delivery timing.",
+      "source_id": "ab-test_612"
     }
   ],
   "comparisons": [
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_197 (Shop Now CTA, segments 00:07-00:11)",
+        "ad_197-variant (Learn More CTA, segments 00:07-00:11)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
+        "ad_copy",
+        "visual_summary",
         "audience",
         "placement",
         "offer",
-        "CTA",
-        "spend per arm"
+        "destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps number_transfer_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a number_transfer_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -178,9 +179,13 @@
       "detail": "Completed comparison ab-test_612 across arm_01,arm_02."
     },
     {
+      "source_id": "video-segment_541",
+      "detail": "Video segment 00:02–00:04 had 59 CTA clicks."
+    },
+    {
       "source_id": "video-segment_538",
       "detail": "Video segment 00:08–00:10 had 66 CTA clicks."
     }
   ],
-  "rationale": "Allocate $145 to ad_197 in scope_1371 (unallocated: $0) based on confirmed evidence as of 2026-03-13, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."
+  "rationale": "Historical data from ab-test_612 confirms ad_197 outperformed ad_196 with a CPO of $23.07 versus $31.57, while maintaining a safe transfer failure rate of 6.45%. Given these results, ad_197 is cleared for rollout today as it successfully met the objective while staying under the 10.0% transfer failure limit. The proposed follow-up test isolates the CTA element to confirm if the primary performance driver is the current 'Shop Now' messaging or the video sequence duration."
 }

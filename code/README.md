@@ -17,7 +17,7 @@ A deterministic-first, production-oriented agent and independent evaluator for t
    - Allocates greedily by per-dollar objective efficiency (`-cost_per_outcome`, `net_value / spend_usd`, `qualifying_outcomes / spend_usd`) in whole-USD integers, enforcing `eligible == 1`, `ad_source == 'campaign'`, `meets_limit == True`, `net_value > 0`, scope caps, and `ad_limits` caps.
 5. **Media Cache & Bounded Hybrid Synthesizer (`tools/media_cache.py`, `llm_client.py`, `synthesizer.py`)**
    - Pre-indexes all 88 unique assets in `dataset/media/` once into `code/cache/media_index.json`.
-   - Uses `gemini3.1-flash-lite` (with `gemini-3.8-flash` fallback) when `GEMINI_API_KEY` / `GOOGLE_API_KEY` is set, and falls back deterministically offline with zero API calls when unset.
+   - Uses `gemini-3.1-flash-lite` (with `gemini-3.8-flash` fallback) when `GEMINI_API_KEY` / `GOOGLE_API_KEY` is set, and falls back deterministically offline with zero API calls when unset.
 6. **Hard Immutability Verifier (`verifier.py`) & Independent Evaluator (`evaluation/main.py`)**
    - Locks all numeric allocations, unallocated budget, and `decision_metrics_json` values from the deterministic engine, validates every `source_id` against `as_of`, and writes per-case traces to `code/traces/`.
    - `evaluation/main.py` independently audits all 500 cases across Evidence, Reasoning, and Decision checks, writing `code/evaluation/evaluation.md`.

@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_75",
-      "element": "copy and visual hook",
-      "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van be",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Set against a clean, softly lit gray studio backdrop, the ad centers on a white Renault Kangoo Van with a black front bumper and grille, angled toward the viewer with no promotional offer details visible. Bold white on-screen text in the upper left reads \"RENAULT KANGOO VAN,\" matched by a \"KANGOO VAN\" front license plate and a large white Renault diamond logo in the lower right corner.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_75"
+      "element": "cta",
+      "reference": "Learn More",
+      "proposed_change": "Change CTA to 'Book Now' to mirror the high-performing conversion path of ad_76.",
+      "reason": "ad_76 generated more actionable intent for test drives despite a higher cost per outcome, suggesting the direct booking CTA is more effective for this objective.",
+      "source_id": "ad_76"
     }
   ],
   "comparisons": [
@@ -89,20 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Ad copy featuring general product awareness (ad_75)",
+        "Ad copy featuring specific fleet-owner call-to-action (ad_76)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy",
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_style",
+        "target_audience_segment",
+        "budget"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps dealer_no_show_rate <= 18.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a dealer_no_show_rate <= 18.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +152,7 @@
     {
       "source_id": "delivery_2211",
       "detail": "Referenced delivery delivery_2211 (ad_78) on 2026-04-15, spend $85.0, 9000 impressions, 270 clicks."
-    },
-    {
-      "source_id": "ad_75",
-      "detail": "Creative copy/CTA and media for ad_75."
     }
   ],
-  "rationale": "Allocate $155 to ad_75 in scope_1261 (unallocated: $0) based on confirmed evidence as of 2026-04-26, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%."
+  "rationale": "Ford Pro UK cannot be used to set benchmarks here because the eligible candidates are currently Renault Kangoo E-Tech specific with ad_75 at a cost per outcome of 5.01 USD and ad_76 at 6.83 USD. Both variants currently meet the secondary metric limit of <= 18.0% dealer no-show rate, with ad_75 at 14.29% and ad_76 at 14.06%. Future spend should prioritize ad_75 for cost efficiency while utilizing the 'Book Now' CTA learning from ad_76 to drive attended test drive outcomes."
 }

@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_51",
-      "element": "copy and visual hook",
-      "reference": "Set the scene for a new story with the Calico Critters Country Home playset. See what come",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (Certainly! Here's a brief description of the video's beginning, key visuals, and on-screen text:\n\nThe video opens with a delightful shot of the Calico Critters Red Roof Country Home playset. Key visual highlights include the detailed dollhouse, cozy interior settings, and the various critter figures dressed in holiday attire, showcasing the playset's interactive and imaginative features. On-screen text features the Calico Critters logo and holiday-themed messaging.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_51"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves net_value and keeps late_gift_delivery_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_472",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1768",
       "detail": "ad_51 ran in Midwest on 2026-12-01 and spent $588.16."
-    },
-    {
-      "source_id": "ad_51",
-      "detail": "Creative copy/CTA and media for ad_51."
     }
   ],
   "rationale": "Allocate $62 to ad_51 in scope_949, $35 to ad_51 in scope_950 (unallocated: $28) based on confirmed evidence as of 2026-12-17, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."

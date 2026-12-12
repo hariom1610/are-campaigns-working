@@ -51,37 +51,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_24",
-      "element": "copy and visual hook",
-      "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad features an orange and white promotional graphic for a Postman guide titled \"API Platform Engineering: From API Sprawl to Governed by Default,\" accompanied by the headline \"A faster way to tame API sprawl\" and a call-to-action button to \"Read the guide.\" It addresses platform engineering tips for growing API footprints to help manage and govern API sprawl effectively.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_24"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_433",
@@ -134,11 +105,7 @@
     {
       "source_id": "delivery_718",
       "detail": "ad_24 ran in scope_256 on 2026-02-16 and spent $75.0."
-    },
-    {
-      "source_id": "ad_24",
-      "detail": "Creative copy/CTA and media for ad_24."
     }
   ],
-  "rationale": "Allocate $110 to ad_24 in scope_253 ($30 unallocated) based on 2026-02-22 evidence to optimize cost_per_outcome. This allocation maintains a failed_guide_delivery_rate of 8.0% or lower per confirmed delivery."
+  "rationale": "Allocate $110 to ad_24 in scope_253 (unallocated: $30) based on confirmed evidence as of 2026-02-22, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
 }

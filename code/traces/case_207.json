@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1395"
       },
-      "allocation_usd": 50
+      "allocation_usd": 35
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_131",
@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_131",
-      "element": "copy and visual hook",
-      "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign fro",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (A man lies uncomfortably in a stylized, modern green lounge chair while trying to work on a laptop, visually symbolizing wasted marketing budgets. The ad features bold white text reading \"Cut the bull$pend.\" and the LinkedIn logo, promoting LinkedIn Ads as a tool to drive revenue.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+      "proposed_change": "Reorder the structure to present the high-level benefit (LinkedIn Ads driving revenue) immediately before the draft-to-publish instructional step.",
+      "reason": "Directly addresses the draft creative question to see if benefit-first messaging improves the conversion flow.",
       "source_id": "ad_131"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Draft-to-publish instructional copy as current",
+        "Variant: Benefit-led copy preceding instructional step"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy sequence"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
         "CTA",
-        "spend per arm"
+        "Visual summary content",
+        "Target audience"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_sandbox_publish_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with lower cost_per_outcome provided the first_sandbox_publish_failure_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2394",
       "detail": "ad_132 ran in New York on 2026-01-22 and spent $733.8."
-    },
-    {
-      "source_id": "ad_131",
-      "detail": "Creative copy/CTA and media for ad_131."
     }
   ],
-  "rationale": "Allocate $70 to ad_131 in scope_1394, $50 to ad_132 in scope_1395 (unallocated: $0) based on confirmed evidence as of 2026-08-25, optimizing cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%."
+  "rationale": "With a total budget of $120 and $15 currently unallocated, $15 can be rolled into next week’s budget. The shared cap decreased from $128 on 2026-08-18 to $105 on 2026-08-24, indicating constrained capacity for the $105 combined allocation assigned to ad_131 ($70) and ad_132 ($35). Testing the draft-to-publish order versus the high-level benefit helps optimize the primary cost_per_outcome objective while staying within the 10.0% failure rate secondary limit."
 }

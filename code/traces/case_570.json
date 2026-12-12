@@ -76,35 +76,15 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_13",
-      "element": "video opening",
-      "reference": "00:04–00:07",
-      "proposed_change": "Lead with the high-engagement segment at 00:04–00:07 (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
-      "reason": "Segment video-segment_462 recorded 149 CTA clicks across 7231 starts.",
-      "source_id": "video-segment_462"
+      "ad_variant_id": "ad_12",
+      "element": "ad_copy",
+      "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+      "proposed_change": "Change to 'Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.'",
+      "reason": "This update incorporates specific pickup scheduling language to better align with the intent of the Seattle placement requirements.",
+      "source_id": "ad_146"
     }
   ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_570",
@@ -163,5 +143,5 @@
       "detail": "Video segment 00:04–00:07 had 149 CTA clicks."
     }
   ],
-  "rationale": "Allocate $130 to ad_12 in scope_1335 (unallocated: $0) based on confirmed evidence as of 2026-06-04, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+  "rationale": "Ad_12 meets the 10.0% secondary metric limit with a 6.52% uninstall rate, while ad_13 exceeds the secondary limit at 7.84%. Therefore, ad_12 is the current version that successfully meets the Seattle placement criteria without requiring new assets. The recommendation improves ad_12's copy to better address the placement needs by mirroring the structure found in ad_146."
 }

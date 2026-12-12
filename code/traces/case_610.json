@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_124",
-      "element": "copy and visual hook",
-      "reference": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coa",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check availability' and visual (The opening scene features a stack of Bose QuietComfort headphones and various earbuds against a bright blue background. The video showcases the limited-edition Coastal Collection, featuring the QuietComfort Headphones (2nd Gen) in a light blue colorway, paired with a model wearing them in a matching denim outfit.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_124"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_2359",
       "detail": "ad_126 ran in scope_1370 on 2026-05-23 and spent $560.0."
-    },
-    {
-      "source_id": "ad_124",
-      "detail": "Creative copy/CTA and media for ad_124."
     }
   ],
   "rationale": "Allocate $155 to ad_124 in scope_1369 (unallocated: $0) based on confirmed evidence as of 2026-06-19, optimizing net_value while keeping coastal_collection_return_rate <= 8.0%."

@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_41",
-      "element": "copy and visual hook",
-      "reference": "Curious what happens to your group chats when you switch? See how conversations carry over",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The ad begins with a man talking to a therapist about his anxiety regarding switching phone brands. The video then transitions to showcase the Galaxy Z Fold8 Ultra and Fold8 phones with RCS messaging features.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_41"
+      "element": "ad_copy",
+      "reference": "Curious what happens to your group chats when you switch?",
+      "proposed_change": "Incorporate a specific reference to Google Pixel messaging compatibility in the copy to test if cross-device engagement improves.",
+      "reason": "The peer creative ad_42 focuses on cross-device functionality (Quick Share), suggesting that addressing platform interoperability concerns directly can attract switchers.",
+      "source_id": "ad_42"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Copy highlighting RCS/group chat retention",
+        "Copy highlighting cross-platform photo sharing compatibility"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "cta",
+        "scope_id"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_fold8_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a cost_per_outcome below current levels while keeping eligible_fold8_return_rate at or below 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_2064",
       "detail": "Referenced delivery delivery_2064 (ad_44) on 2026-03-17, spend $1531.2, 141135 impressions, 3045 clicks."
-    },
-    {
-      "source_id": "ad_41",
-      "detail": "Creative copy/CTA and media for ad_41."
     }
   ],
-  "rationale": "Allocate $160 to ad_41 in scope_1154 (unallocated: $0) based on confirmed evidence as of 2026-03-28, optimizing cost_per_outcome while keeping eligible_fold8_return_rate <= 10.0%."
+  "rationale": "Ad_41 currently shows a primary_value of 6.18 and a secondary_value of 7.69, both meeting the required limit of 10.0%. Given that ad_41 and ad_42 both qualify under current constraints, spend for Fold8 switcher orders remains viable by allocating budget toward the higher-performing variant identified by the lower cost_per_outcome (ad_41 at 6.18 vs ad_42 at 8.43)."
 }

@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_63",
-      "element": "copy and visual hook",
-      "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app a",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The opening scene features a dark, textured background resembling dragon scales with an orange header that reads \"INTRODUCING\" above the bold title \"BATTLE ROYALE.\" Key visual elements include the DraftKings logo paired with the NFL shield, along with fine print detailing gambling help resources and eligibility requirements.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_63"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,11 +120,7 @@
     {
       "source_id": "delivery_1970",
       "detail": "ad_164 ran in scope_1088 on 2026-07-18 and spent $773.58."
-    },
-    {
-      "source_id": "ad_63",
-      "detail": "Creative copy/CTA and media for ad_63."
     }
   ],
-  "rationale": "Allocate $140 to ad_63 in scope_1087 (unallocated: $0) as of 2026-09-17, optimizing cost_per_outcome while maintaining an install_eligibility_rejection_rate <= 5.0%. This funding utilizes confirmed evidence to satisfy the placement review requirement for the football-season first-app-session explainer."
+  "rationale": "Allocate $140 to ad_63 in scope_1087 (unallocated: $0) based on confirmed evidence as of 2026-09-17, optimizing cost_per_outcome while keeping install_eligibility_rejection_rate <= 5.0%."
 }

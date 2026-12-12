@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_173",
-      "element": "copy and visual hook",
-      "reference": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the fi",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a clean, side-profile product shot of a white and navy blue Nike Air Monarch IV sneaker against a plain white background. The ad showcases the shoe's chunky design, signature swoosh, and \"AIR\" branding on the heel, accompanied by the copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" and a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Check available Air Monarch IV sizes before ordering.",
+      "proposed_change": "Incorporate a sizing guide link or specific size-fit disclaimer in the ad_copy.",
+      "reason": "To further lower the return rate below the 9.17% observed in ad_173, proactively managing sizing expectations can reduce returns.",
       "source_id": "ad_173"
     }
   ],
@@ -104,20 +104,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_173 (incumbent with sizing reminder)",
+        "ad_93 (challenger with minimalist messaging)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy messaging strategy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "scope_206",
+        "channel",
+        "market"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an eligible_air_monarch_iv_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -180,11 +179,7 @@
     {
       "source_id": "ab-test_449",
       "detail": "Completed comparison ab-test_449 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_173",
-      "detail": "Creative copy/CTA and media for ad_173."
     }
   ],
-  "rationale": "Allocate $125 to ad_173 in scope_206 (unallocated: $0) based on confirmed evidence as of 2026-09-26, optimizing cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%."
+  "rationale": "Ad_173 outperformed ad_92 with a cost_per_outcome of $5.32 versus $9.83, while maintaining a secondary return rate of 9.17% which satisfies the 10.0% limit. The test supports the rollout of ad_173 as it effectively scales outcomes within the defined risk constraints. To mitigate future return risk, ad_173 should incorporate explicit sizing guidance to ensure consumers confirm fit before purchasing."
 }

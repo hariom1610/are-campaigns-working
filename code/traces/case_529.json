@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_93",
-      "element": "copy and visual hook",
-      "reference": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See available sizes' and visual (The opening scene features a clean, minimalist white background highlighting a single all-black Nike Air Monarch IV sneaker shown in profile. The display emphasizes the shoe's chunky, durable design, leather upper, and signature cushioning, accompanied by the bold on-screen text \"Get the gear not afraid to put in the work. Nike Air Monarch IV\" and a \"Shop Now\" call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_93"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_529",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1828",
       "detail": "ad_93 ran in New York on 2025-12-21 and spent $676.8."
-    },
-    {
-      "source_id": "ad_93",
-      "detail": "Creative copy/CTA and media for ad_93."
     }
   ],
   "rationale": "Allocate $62 to ad_93 in scope_994, $35 to ad_93 in scope_995 (unallocated: $28) based on confirmed evidence as of 2026-09-24, optimizing cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%."

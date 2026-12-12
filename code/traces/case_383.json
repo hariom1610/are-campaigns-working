@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_85",
-      "element": "copy and visual hook",
-      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delive",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene shows a male model against a plain white background wearing a black Nike polo shirt. Key details include the visible Nike logo on the chest and promotional text offering a first-order discount for new users in the Flipkart app.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+      "proposed_change": "Explicitly include a 'check your area's PIN-code eligibility before checkout' call-to-action in the copy.",
+      "reason": "Directly addresses the draft question by testing if clarifying PIN-code eligibility before the click reduces delivery mismatches.",
       "source_id": "ad_85"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Standard first-order offer messaging",
+        "Offer messaging emphasizing upfront PIN-code delivery eligibility verification"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
         "CTA",
-        "spend per arm"
+        "visual_summary",
+        "audience targeting"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_order_delivery_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with lower first_order_delivery_failure_rate while maintaining a cost_per_outcome below the current average of $2.36."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2423",
       "detail": "ad_86 ran in Pune on 2026-03-20 and spent $456.88."
-    },
-    {
-      "source_id": "ad_85",
-      "detail": "Creative copy/CTA and media for ad_85."
     }
   ],
-  "rationale": "Allocate $70 to ad_85 in scope_1417, $50 to ad_86 in scope_1418 (unallocated: $0) based on confirmed evidence as of 2026-11-17, optimizing cost_per_outcome while keeping first_order_delivery_failure_rate <= 10.0%."
+  "rationale": "The client has $0 remaining for next week's budget because the full $120 shared cap effective on 2026-11-16 is already exhausted by the $70 allocation for ad_85 and $50 for ad_86. To address the PIN-code eligibility question, ad_85 and ad_86 should be compared by modifying the copy to explicitly prompt eligibility checks, ensuring the first_order_delivery_failure_rate remains under the 10.0% threshold."
 }

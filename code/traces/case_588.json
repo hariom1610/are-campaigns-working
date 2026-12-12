@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_219",
-      "element": "copy and visual hook",
-      "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a clean, side-profile product shot of a white and navy blue Nike Air Monarch IV sneaker against a plain white background. The ad showcases the shoe's chunky design, signature swoosh, and \"AIR\" branding on the heel, accompanied by the copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" and a \"Shop Now\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_219"
+      "element": "visual_summary",
+      "reference": "white and navy blue Nike Air Monarch IV sneaker",
+      "proposed_change": "Substitute the all-black sneaker profile from ad_218 into the ad_219 visual template while maintaining existing copy.",
+      "reason": "ad_219 demonstrated superior performance with a $5.57 CPO compared to $7.51 for ad_218, and isolating the color variant will confirm if the color choice or the visual template drove the 1.94 USD efficiency gain.",
+      "source_id": "ab-test_588"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_219 (white and navy blue sneaker profile)",
+        "ad_219-variant (all-black sneaker profile)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "sneaker colorway"
       ],
       "held_fixed": [
+        "ad_copy",
+        "cta",
         "audience",
         "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lower cost_per_outcome provided the return rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +176,7 @@
     {
       "source_id": "ab-test_588",
       "detail": "Completed comparison ab-test_588 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_219",
-      "detail": "Creative copy/CTA and media for ad_219."
     }
   ],
-  "rationale": "Allocate $125 to ad_219 in scope_1353 (unallocated: $0) based on confirmed evidence as of 2026-09-25, optimizing cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%."
+  "rationale": "The completed test (ab-test_588) showed ad_219 outperformed ad_218 with 93 outcomes at a $5.57 CPO, while both met the return rate limit (7.02% vs 7.14%). Ad_219 is selected for rollout as it fulfills the requirement to identify the top performer in scope_1353 while preserving the approved SKU presentation. The follow-up test isolates the colorway variable to determine if the visual presentation shift impacts the confirmed primary value."
 }

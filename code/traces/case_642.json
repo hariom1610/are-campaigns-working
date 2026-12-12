@@ -18,7 +18,7 @@
   },
   "allocations": [
     {
-      "ad_variant_id": "ad_107",
+      "ad_variant_id": "ad_191",
       "scope": {
         "scope_id": "scope_1462"
       },
@@ -65,25 +65,19 @@
       },
       "secondary": {
         "name": "live_mode_misrouting_rate",
-        "value": null,
+        "value": 2.0,
         "unit": "percent",
-        "status": "pending",
+        "status": "confirmed",
         "operator": "<=",
         "limit": 2.0,
-        "meets_limit": null
+        "meets_limit": true,
+        "best_case_pct": 0.0,
+        "worst_case_pct": 2.0,
+        "max_tolerable_additional": 2
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_107",
-      "element": "copy and visual hook",
-      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and co",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (The opening scene of the Stripe ad video features a man wearing glasses and a cap, speaking about payment systems and introducing the Stripe payment link workflow. The video showcases the Stripe interface, demonstrating how easy it is to create payment links, embed them in various channels, and manage transactions in real-time, with on-screen text reinforcing key steps and features like \"Create a checkout page,\" \"Buy button,\" and \"Payment Links.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_107"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,31 +87,12 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the cha"
+        "This is the Stripe treatment in US Eastern. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” The button reads “Sign Up”. Primary ad copy language"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe control ran on Facebook feed in US Eastern on 2026-10-13."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13."
       ],
       "finding": "arm_01 (ad_107, delivery_2482): $112.7 spend, 14 outcomes (CPO $8.05), live_mode_misrouting_rate 0.99% (1/101, PASS); arm_02 (ad_191, delivery_2483): $112.7 spend, 28 outcomes (CPO $4.03), live_mode_misrouting_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -168,11 +143,7 @@
     {
       "source_id": "ab-test_642",
       "detail": "Completed comparison ab-test_642 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_107",
-      "detail": "Creative copy/CTA and media for ad_107."
     }
   ],
-  "rationale": "Allocate $140 to ad_107 in scope_1462 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+  "rationale": "Allocate $140 to ad_191 in scope_1462 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
 }

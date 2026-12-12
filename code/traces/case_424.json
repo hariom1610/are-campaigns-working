@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_157",
-      "element": "copy and visual hook",
-      "reference": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The opening scene shows a woman with long braided hair examining and interacting with a server rack featuring NVIDIA DGX systems. The visual highlights the enterprise-grade AI infrastructure powered by NVIDIA and Intel technologies, accompanied by the call to action to \"Learn more.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_157"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,7 +84,7 @@
         "arm_02"
       ],
       "varied": [
-        "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “Learn more”. Added an opening line to the existing ad copy."
+        "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the cha"
       ],
       "held_fixed": [
         "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-28."
@@ -149,11 +140,7 @@
     {
       "source_id": "ab-test_424",
       "detail": "Completed comparison ab-test_424 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_157",
-      "detail": "Creative copy/CTA and media for ad_157."
     }
   ],
-  "rationale": "Allocate $120 to ad_157 in scope_165 with $0 unallocated, based on confirmed delivery evidence as of 2026-08-22 following an eligible ad click. This optimization improves cost_per_outcome while maintaining a failed_guide_delivery_rate of <= 8.0%."
+  "rationale": "Allocate $120 to ad_157 in scope_165 (unallocated: $0) based on confirmed evidence as of 2026-08-22, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
 }

@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_200",
-      "element": "video opening",
-      "reference": "00:01–00:03",
-      "proposed_change": "Lead with the high-engagement segment at 00:01–00:03 (Sure, here is a description of the opening scene, key visual details, and on-screen text in the video:\n\nThe video opens with a cheerful sister in workout gear, inviting viewers to tag along as she heads out for a run with her running-enthusiast sister. On-screen text introduces the premise: \"Signed up for a 5K with my runner sister... accidentally joined training camp.\").",
-      "reason": "Segment video-segment_565 recorded 82 CTA clicks across 10708 starts.",
-      "source_id": "video-segment_565"
+      "ad_variant_id": "ad_201",
+      "element": "video_segment",
+      "reference": "video-segment_561 (00:31-00:33)",
+      "proposed_change": "Extend the duration of video-segment_561 by 2 seconds to increase exposure to the product fit visualization.",
+      "reason": "This segment maintained the highest engagement relative to others in the trial, and extending it may further lower the CPO from the current $9.94.",
+      "source_id": "ab-test_192"
     }
   ],
   "comparisons": [
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Current ad_201 (00:31-00:35 segment)",
+        "Modified ad_201 (extended 00:31-00:33 segment)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Video segment duration/pacing"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
+        "Ad copy",
         "CTA",
-        "spend per arm"
+        "Placement",
+        "Audience",
+        "Offer",
+        "Destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_soundgear_clips_return_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lower CPO provided the return rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +183,5 @@
       "detail": "Video segment 00:01–00:03 had 82 CTA clicks."
     }
   ],
-  "rationale": "Allocate $150 to ad_201 in scope_1161 (unallocated: $0) based on confirmed evidence as of 2026-07-16, optimizing cost_per_outcome while keeping eligible_soundgear_clips_return_rate <= 10.0%."
+  "rationale": "The completed trial (ab-test_192) established that ad_201 outperformed ad_200 with a $9.94 CPO versus $13.45, while both met the return rate limit (6.35% and 6.67% respectively). Based on these confirmed performance metrics, ad_201 is selected for continued rollout. The proposed follow-up test aims to refine ad_201 by adjusting segment pacing to capitalize on the observed engagement in video-segment_561."
 }

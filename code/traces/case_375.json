@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1416"
       },
-      "allocation_usd": 63
+      "allocation_usd": 48
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_113",
@@ -84,11 +84,19 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_113",
-      "element": "copy and visual hook",
-      "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then p",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (Sure, here's a brief description of the ad:\n\nThe opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Verify that the required workflow works, then publish it and check the URL.",
+      "proposed_change": "Move the workflow verification instruction to the beginning of the copy to align with the proposed test objective.",
+      "reason": "The draft creative question specifically asks when the workflow check should appear, and current copy places it after initial project sharing.",
       "source_id": "ad_113"
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "element": "ad_copy",
+      "reference": "Check the starter workflow before you publish.",
+      "proposed_change": "Shift the workflow check instruction to follow the publish action to test the inverse of ad_113.",
+      "reason": "This tests the impact of workflow verification timing on the primary cost_per_outcome metric as requested.",
+      "source_id": "ad_114"
     }
   ],
   "comparisons": [
@@ -96,20 +104,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Workflow check before publish",
+        "Workflow check after publish"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "placement of workflow verification instruction in ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "brand messaging"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps post_publish_verification_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that achieves the lower cost_per_outcome while maintaining a post_publish_verification_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +161,7 @@
     {
       "source_id": "delivery_2421",
       "detail": "ad_114 ran in West Coast on 2025-09-30 and spent $664.2."
-    },
-    {
-      "source_id": "ad_113",
-      "detail": "Creative copy/CTA and media for ad_113."
     }
   ],
-  "rationale": "Allocate $82 to ad_113 in scope_1415, $63 to ad_114 in scope_1416 (unallocated: $0) based on confirmed evidence as of 2026-02-04, optimizing cost_per_outcome while keeping post_publish_verification_failure_rate <= 10.0%."
+  "rationale": "With $15 USD unallocated from the $145 budget, all $15 can be moved to next week's budget to support verified first published projects. The shared budget cap for ad_113 and ad_114 decreased from $153 on 2026-01-28 to $130 on 2026-02-03. The second variant will be tested by modifying the ad_copy order to determine if workflow verification timing impacts the objective of minimizing cost_per_outcome."
 }

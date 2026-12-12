@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_09",
-      "element": "copy and visual hook",
-      "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (This Target ad for the Apple Watch Series 12 highlights the smartwatch featuring the most accurate heart rate sensing in a wearable. The promotional visual showcases two angles of the watch with a bronze-colored Milanese loop band and a red heart rate interface on the screen, accompanied by Target Circle Card savings details and a \"Shop Now\" call-to-action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_09"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves max_confirmed_outcomes and keeps late_gift_fulfillment_rate <= 6.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_156",
@@ -191,11 +162,7 @@
     {
       "source_id": "delivery_1419",
       "detail": "ad_11 ran in Chicago on 2026-12-01 and spent $1158.85."
-    },
-    {
-      "source_id": "ad_09",
-      "detail": "Creative copy/CTA and media for ad_09."
     }
   ],
-  "rationale": "Allocate $62 to ad_09 in scope_725 and $35 to ad_11 in scope_726, leaving $28 unallocated, based on confirmed data as of 2026-12-17. This distribution optimizes max_confirmed_outcomes while maintaining a late_gift_fulfillment_rate of 6.0% or less."
+  "rationale": "Allocate $62 to ad_09 in scope_725, $35 to ad_11 in scope_726 (unallocated: $28) based on confirmed evidence as of 2026-12-17, optimizing max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."
 }

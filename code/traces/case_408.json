@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_114",
-      "element": "copy and visual hook",
-      "reference": "Start with the example brief and build a working version in Lovable. Check the starter wor",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (Sure, here's a brief description of the ad:\n\nThe opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_114"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,11 +120,7 @@
     {
       "source_id": "delivery_1132",
       "detail": "ad_113 ran in scope_537 on 2025-09-10 and spent $648.0."
-    },
-    {
-      "source_id": "ad_114",
-      "detail": "Creative copy/CTA and media for ad_114."
     }
   ],
-  "rationale": "Allocate $145 to ad_114 in scope_536 (unallocated: $0) as of 2026-02-08 to optimize cost_per_outcome. This maintains the post_publish_verification_failure_rate at <= 10.0% while prioritizing verified first published working projects."
+  "rationale": "Allocate $145 to ad_114 in scope_536 (unallocated: $0) based on confirmed evidence as of 2026-02-08, optimizing cost_per_outcome while keeping post_publish_verification_failure_rate <= 10.0%."
 }

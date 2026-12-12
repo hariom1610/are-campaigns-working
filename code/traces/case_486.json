@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_165",
-      "element": "copy and visual hook",
-      "reference": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The opening scene features a dark, textured background resembling dragon scales with an orange header that reads \"INTRODUCING\" above the bold title \"BATTLE ROYALE.\" Key visual elements include the DraftKings logo paired with the NFL shield, along with fine print detailing gambling help resources and eligibility requirements.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_165"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Learn More”. Added an opening line to the existi"
+        "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm "
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings treatment ran on Facebook feed in designated area A on 2026-09-04"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-09-04."
       ],
       "finding": "arm_01 (ad_63, delivery_608): $614.18 spend, 91 outcomes (CPO $6.75), install_eligibility_rejection_rate 3.66% (15/410, PASS); arm_02 (ad_165, delivery_609): $614.18 spend, 189 outcomes (CPO $3.25), install_eligibility_rejection_rate 4.35% (24/552, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_486",
       "detail": "Completed comparison ab-test_486 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_165",
-      "detail": "Creative copy/CTA and media for ad_165."
     }
   ],
   "rationale": "Allocate $140 to ad_165 in scope_183 (unallocated: $0) based on confirmed evidence as of 2026-09-18, optimizing cost_per_outcome while keeping install_eligibility_rejection_rate <= 5.0%."

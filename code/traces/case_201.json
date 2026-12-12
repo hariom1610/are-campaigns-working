@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_41",
-      "element": "copy and visual hook",
-      "reference": "Curious what happens to your group chats when you switch? See how conversations carry over",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The ad begins with a man talking to a therapist about his anxiety regarding switching phone brands. The video then transitions to showcase the Galaxy Z Fold8 Ultra and Fold8 phones with RCS messaging features.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_41"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_fold8_return_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_201",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1478",
       "detail": "ad_42 ran in Texas on 2026-03-11 and spent $1320.16."
-    },
-    {
-      "source_id": "ad_41",
-      "detail": "Creative copy/CTA and media for ad_41."
     }
   ],
   "rationale": "Allocate $80 to ad_41 in scope_760, $35 to ad_42 in scope_761 (unallocated: $45) based on confirmed evidence as of 2026-03-25, optimizing cost_per_outcome while keeping eligible_fold8_return_rate <= 10.0%."

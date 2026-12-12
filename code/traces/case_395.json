@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_86",
-      "element": "copy and visual hook",
-      "reference": "Start with something for your home. Check delivery to your PIN code and review the first-o",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The image features a red, circular fitness waist twist disc on a plain white background, designed for core workouts and foot reflexology massage. A small promotional text overlay suggests checking delivery and first-order offers in the Flipkart app with a 'Shop Now' call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_86"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1123",
       "detail": "ad_85 ran in scope_531 on 2026-09-17 and spent $1033.24."
-    },
-    {
-      "source_id": "ad_86",
-      "detail": "Creative copy/CTA and media for ad_86."
     }
   ],
   "rationale": "Allocate $120 to ad_86 in scope_530 (unallocated: $0) based on confirmed evidence as of 2026-11-21, optimizing cost_per_outcome while keeping first_order_delivery_failure_rate <= 10.0%."

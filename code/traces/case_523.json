@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1440"
       },
-      "allocation_usd": 50
+      "allocation_usd": 35
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_85",
@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_85",
-      "element": "copy and visual hook",
-      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delive",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene shows a male model against a plain white background wearing a black Nike polo shirt. Key details include the visible Nike logo on the chest and promotional text offering a first-order discount for new users in the Flipkart app.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+      "proposed_change": "Incorporate a clear, bolded prompt: 'Enter your PIN code to verify serviceability before ordering.'",
+      "reason": "Directly addressing the PIN-code eligibility verification reduces friction and mismatched clicks for users in non-serviceable areas, aligning with the test hypothesis.",
       "source_id": "ad_85"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Current copy mentioning PIN-code checking generally.",
+        "Treatment: Explicit call-to-action requiring PIN verification to view first-order offers."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "visual_summary",
+        "cta",
+        "budget_allocation"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_order_delivery_failure_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant that yields the lowest cost_per_outcome while maintaining a first_order_delivery_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2448",
       "detail": "ad_86 ran in Pune on 2026-03-26 and spent $591.4."
-    },
-    {
-      "source_id": "ad_85",
-      "detail": "Creative copy/CTA and media for ad_85."
     }
   ],
-  "rationale": "Allocate $70 to ad_85 in scope_1439, $50 to ad_86 in scope_1440 (unallocated: $0) based on confirmed evidence as of 2026-11-17, optimizing cost_per_outcome while keeping first_order_delivery_failure_rate <= 10.0%."
+  "rationale": "Out of the $120 total budget, $105 is currently constrained by the shared cap effective 2026-11-16, leaving $15 in unallocated funds available for rollover to next week. Both ad_85 and ad_86 currently meet the secondary metric limit with delivery failure rates of 7.97% and 7.79% respectively. Testing PIN-code eligibility is feasible by isolating the ad_copy to verify if clearer intent-setting reduces clicks from ineligible users."
 }

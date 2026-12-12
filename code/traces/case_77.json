@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_158",
-      "element": "copy and visual hook",
-      "reference": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See Details' and visual (The opening scene shows a woman with long braided hair examining and interacting with a server rack featuring NVIDIA DGX systems. The visual highlights the enterprise-grade AI infrastructure powered by NVIDIA and Intel technologies, accompanied by the call to action to \"Learn more.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_158"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -93,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed"
+        "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the cha"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-30."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-30."
       ],
       "finding": "arm_01 (ad_46, delivery_584): $720.12 spend, 78 outcomes (CPO $9.23), failed_guide_delivery_rate 7.14% (36/504, PASS); arm_02 (ad_158, delivery_585): $720.12 spend, 162 outcomes (CPO $4.45), failed_guide_delivery_rate 7.14% (48/672, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -149,11 +140,7 @@
     {
       "source_id": "ab-test_77",
       "detail": "Completed comparison ab-test_77 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_158",
-      "detail": "Creative copy/CTA and media for ad_158."
     }
   ],
-  "rationale": "Allocate $120 to ad_158 in scope_167 as of 2026-08-22 based on confirmed first deliveries after eligible ad clicks, leaving $0 unallocated. This optimizes cost_per_outcome while maintaining a failed_guide_delivery_rate of <= 8.0%."
+  "rationale": "Allocate $120 to ad_158 in scope_167 (unallocated: $0) based on confirmed evidence as of 2026-08-22, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
 }

@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_72",
-      "element": "copy and visual hook",
-      "reference": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats availa",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The image features an advertisement for an Amul parlour opening in Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra - 431401, depicting a bright red storefront filled with Amul products and two employees. The graphic includes the headline \"ALL OF AMUL. ALL IN ONE PLACE.\", a location pin icon, and a classic red polka-dot border at the bottom.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_72"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -133,11 +124,7 @@
     {
       "source_id": "delivery_884",
       "detail": "ad_72 ran in scope_375 on 2026-03-21 and spent $733.68."
-    },
-    {
-      "source_id": "ad_72",
-      "detail": "Creative copy/CTA and media for ad_72."
     }
   ],
-  "rationale": "Based on confirmed evidence as of 2026-05-23, allocate $150 to ad_72 in scope_373, leaving $0 unallocated. This decision optimizes cost_per_outcome—counting one receipt-verified eligible paid parlour purchase per campaign code—while keeping invalid_campaign_code_rate <= 10.0%."
+  "rationale": "Allocate $150 to ad_72 in scope_373 (unallocated: $0) based on confirmed evidence as of 2026-05-23, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."
 }

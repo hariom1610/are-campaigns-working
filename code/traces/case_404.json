@@ -106,12 +106,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_67",
-      "element": "copy and visual hook",
-      "reference": "Getting together over the holidays? Look for the featured Red Bull multipack at a particip",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The video opens with an animated holiday scene showing two winged people holding Red Bull cans and dancing beneath Christmas string lights alongside two festive reindeer. A winged reindeer sipping a Red Bull can then pulls a small pink sleigh showcasing cans of Red Bull Zero and Red Bull The Pink Edition Sugarfree (Forest Fruits), accompanied by the on-screen slogan \"Red Bull gives you wiiings.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_67"
+      "ad_variant_id": "ad_68",
+      "element": "visual_sequence",
+      "reference": "The opening illustration of winged people and festive reindeer.",
+      "proposed_change": "Move the retailer availability copy from the intro to follow the festive montage.",
+      "reason": "To empirically validate if shifting the retailer availability notice improves engagement or conversion while maintaining the secondary_metric constraint.",
+      "source_id": "ad_68"
     }
   ],
   "comparisons": [
@@ -119,20 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Control: Retailer availability mentioned in the opening segment.",
+        "Variant: Retailer availability moved to follow the festive holiday montage."
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual and copy sequence"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "featured product showcase",
+        "call to action"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps stock_related_cancellation_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant that maintains a stock_related_cancellation_rate <= 8.0% while achieving the lowest possible cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -191,11 +188,7 @@
     {
       "source_id": "delivery_2434",
       "detail": "ad_68 ran in West Midlands on 2026-12-05 and spent $1137.92."
-    },
-    {
-      "source_id": "ad_67",
-      "detail": "Creative copy/CTA and media for ad_67."
     }
   ],
-  "rationale": "Allocate $87 to ad_67 in scope_1427, $58 to ad_68 in scope_1428 (unallocated: $0) based on confirmed evidence as of 2026-12-16, optimizing cost_per_outcome while keeping stock_related_cancellation_rate <= 8.0%."
+  "rationale": "The current budget of $145 should be allocated as $87 to scope_1427 (ad_67) and $58 to scope_1428 (ad_68), as these variants currently satisfy the secondary metric limit of 8.0%. Ad_70 is excluded from the current spend because its secondary_value of 13.04% exceeds the mandated 8.0% limit. The proposed creative test should not affect today's $145 spend until the test is officially approved, as current allocations are locked based on confirmed performance metrics."
 }

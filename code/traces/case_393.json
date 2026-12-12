@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_144",
-      "element": "copy and visual hook",
-      "reference": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dr",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See Details' and visual (The image opens with a woman standing with crossed arms while holding a cordless drill, as a young child plays with colorful wooden blocks on the floor beside a white dresser topped with a lit lamp. White on-screen text at the top reads \"Anchoring furniture keeps homes safer,\" pairing with IKEA's accompanying offer for a free furniture-anchoring kit (\"Get your free kit Safer homes start here\") and a \"Learn More\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_144"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -149,10 +140,6 @@
     {
       "source_id": "ab-test_393",
       "detail": "Completed comparison ab-test_393 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_144",
-      "detail": "Creative copy/CTA and media for ad_144."
     }
   ],
   "rationale": "Allocate $120 to ad_144 in scope_129 (unallocated: $0) based on confirmed evidence as of 2026-01-30, optimizing cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."

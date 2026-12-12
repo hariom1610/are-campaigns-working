@@ -25,9 +25,11 @@ class ParsedRequest:
 
     # Parsed overrides & flags
     per_ad_contribution_usd: dict[str, float] = field(default_factory=dict)
+    shared_ad_caps: list[tuple[list[str], float]] = field(default_factory=list)
     allow_provisional_snapshot: bool = False
     fixed_cohort_total: int | None = None
     fixed_cohort_adjudicated: int | None = None
+    fixed_cohort_adjudicated_events: int | None = None
     fixed_cohort_unresolved: int | None = None
     require_worst_case: bool = False
     is_full_budget_reservation: bool = False
@@ -42,6 +44,23 @@ class ParsedRequest:
     needs_comparison: bool = False
     needs_timestamp: bool = False
     needs_peer_check: bool = False
+
+
+def _parse_month_day(text: str, as_of: str) -> str | None:
+    """Parse 'Jun 8' / 'October 25' into YYYY-MM-DD relative to as_of."""
+    from datetime import datetime
+
+    year = int(as_of[:4])
+    for fmt in ("%Y %B %d", "%Y %b %d"):
+        try:
+            candidate = datetime.strptime(f"{year} {text.strip().title()}", fmt)
+            as_of_dt = datetime.strptime(as_of, "%Y-%m-%d")
+            if (as_of_dt - candidate).days > 180:
+                candidate = candidate.replace(year=year + 1)
+            return candidate.strftime("%Y-%m-%d")
+        except ValueError:
+            continue
+    return None
 
 
 def _to_float(val: Any) -> float | None:
@@ -89,6 +108,21 @@ def parse_request(row: dict[str, Any]) -> ParsedRequest:
         ):
             req.per_ad_contribution_usd.setdefault(ad_id, float(amt_str))
 
+    # 1b. Question-embedded shared caps:
+    # "The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on YYYY-MM-DD is $110"
+    shared_cover = re.search(r"the shared cap covers\s+(.+?)\s+together", q_low)
+    if shared_cover:
+        covered_ads = sorted(set(re.findall(r"ad_\d+", shared_cover.group(1))))
+        if covered_ads:
+            cap_entries = re.findall(
+                r"the shared cap published and effective on (\d{4}-\d{2}-\d{2})\s+(?:was|is)\s+\$(\d+(?:\.\d+)?)",
+                q_low,
+            )
+            valid_entries = [(d, float(amt)) for d, amt in cap_entries if d <= as_of]
+            if valid_entries:
+                valid_entries.sort(key=lambda x: x[0])
+                req.shared_ad_caps.append((covered_ads, valid_entries[-1][1]))
+
     # 2. Explicit snapshot rule
     if "latest published snapshot" in q_low and "even if reconciliation is pending" in q_low:
         req.allow_provisional_snapshot = True
@@ -100,6 +134,9 @@ def parse_request(row: dict[str, Any]) -> ParsedRequest:
     adj_match = re.search(r"(\d+)\s+(?:have been\s+)?adjudicated", q_low)
     if adj_match:
         req.fixed_cohort_adjudicated = int(adj_match.group(1))
+    adj_ev_match = re.search(r"records\s+(\d+)\s+\w+\s+among\s+the\s+\d+\s+adjudicated", q_low)
+    if adj_ev_match:
+        req.fixed_cohort_adjudicated_events = int(adj_ev_match.group(1))
     unres_match = re.search(r"(\d+|two|one|three|four|five)\s+(?:are\s+)?unresolved", q_low)
     if unres_match:
         word_map = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
@@ -119,39 +156,53 @@ def parse_request(row: dict[str, Any]) -> ParsedRequest:
     fee_match = re.search(r"one-time\s+\$(\d+(?:\.\d+)?)\s*(?:setup\s+)?fee", q_low)
     if fee_match:
         req.test_setup_fee_usd = float(fee_match.group(1))
-    del_days = re.search(r"(\d+)\s+days?\s+(?:for|of)\s+delivery", q_low)
+    del_days = re.search(
+        r"(\d+)\s*[-\s]?days?\s+(?:for|of)\s+delivery|(\d+)-day\s+delivery", q_low
+    )
     if del_days:
-        req.test_delivery_days = int(del_days.group(1))
-    rep_days = re.search(r"(\d+)\s+days?\s+(?:for|of)\s+(?:reporting|settlement|review)", q_low)
+        req.test_delivery_days = int(del_days.group(1) or del_days.group(2))
+    rep_days = re.search(
+        r"(\d+)\s*[-\s]?days?\s+(?:for|of)\s+(?:reporting|settlement|review)|(\d+)-day\s+(?:reporting|settlement|review)",
+        q_low,
+    )
     if rep_days:
-        req.test_reporting_days = int(rep_days.group(1))
-    target_date = re.search(r"(?:by|before|for\s+the)\s+(\d{4}-\d{2}-\d{2})", q_low)
+        req.test_reporting_days = int(rep_days.group(1) or rep_days.group(2))
+    target_date = re.search(r"(?:by|before|on|for\s+the)\s+(\d{4}-\d{2}-\d{2})\b", q_low)
     if target_date:
         req.test_target_date = target_date.group(1)
+    else:
+        md_match = re.search(
+            r"(?:by|before|on|for\s+the|is\s+on)\s+(?:the\s+)?((?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\s+\d{1,2})\b",
+            q_low,
+        )
+        if md_match:
+            req.test_target_date = _parse_month_day(md_match.group(1), as_of)
 
-    # 6. Explicit IDs & qualitative asks
-    req.explicit_delivery_ids = sorted(set(re.findall(r"delivery_\d+", q_low)))
-    req.explicit_ad_ids = sorted(set(re.findall(r"ad_\d+", q_low)))
-    req.needs_creative_rec = any(
-        k in q_low
-        for k in (
-            "propose a",
-            "recommend a",
-            "creative",
-            "opening",
-            "timestamp",
-            "copy",
-            "headline",
-            "image",
-            "video",
-            "brief",
-            "test",
+    # 6. Explicit IDs & qualitative asks (strict word-boundary regexes)
+    req.explicit_delivery_ids = sorted(set(re.findall(r"\bdelivery_\d+\b", q_low)))
+    req.explicit_ad_ids = sorted(set(re.findall(r"\bad_\d+\b", q_low)))
+    req.needs_creative_rec = bool(
+        re.search(
+            r"\b(?:propose|recommend|suggest|draft|write|sketch)\b[^.?!]{0,60}\b(?:creative|opening|timestamp|copy|headline|image|video|sentence|line|hook|edit|test|testable|variant|comparison|follow-up)\b"
+            r"|\b(?:specify|design)\s+(?:a|the)?\s*(?:follow-up|controlled\s+test|a/b\s+test|opening\s+edit)\b"
+            r"|\b(?:a/b|ab|creative|copy|opening|follow-up|controlled)\s+(?:tests?|experiments?)\b"
+            r"|\btest\s+(?:the\s+second\s+variant|slot|later)\b"
+            r"|\bcite\s+the\s+specific\s+timestamp\b",
+            q_low,
         )
     )
-    req.needs_comparison = any(
-        k in q_low for k in ("comparison", "a/b", "ab test", "propose", "test", "arm")
+    req.needs_comparison = bool(
+        re.search(
+            r"\b(?:a/b|ab|controlled|follow-up|creative|copy|opening|two-arm)\s+(?:tests?|experiments?)\b"
+            r"|\b(?:propose|recommend|specify|draft|design|sketch)\b[^.?!]{0,60}\b(?:comparison|a/b|ab\s+test|follow-up|test|experiment)\b"
+            r"|\btestable\s+sentence\b"
+            r"|\btest\s+(?:the\s+second\s+variant|slot|later)\b"
+            r"|\b(?:per\s+arm|for\s+each\s+arm)\b"
+            r"|\bhow\s+would\s+you\s+(?:test|evaluate)\b",
+            q_low,
+        )
     )
-    req.needs_timestamp = "timestamp" in q_low or "opening" in q_low or "segment" in q_low
-    req.needs_peer_check = any(k in q_low for k in ("peer", "competitor", "similar company"))
+    req.needs_timestamp = bool(re.search(r"\b(?:timestamp|opening|segment)\b", q_low))
+    req.needs_peer_check = bool(re.search(r"\b(?:peers?|competitors?|similar\s+compan(?:y|ies))\b", q_low))
 
     return req

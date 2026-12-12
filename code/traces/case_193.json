@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_102",
-      "element": "copy and visual hook",
-      "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (The opening scene presents a stylized advertisement for CHAGEE's Tiramisu milk tea, featuring two polaroid-style photos set against a light background with handwritten notes describing its ingredients. The key visual highlights a cup of Da Hong Pao tea with a silky cap, cocoa dusting, and a tiramisu base, complemented by text at the bottom that reads \"tearamisu Da Hong Pao Milk tea with Cap.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_102"
+      "element": "visual_summary",
+      "reference": "two polaroid-style photos set against a light background with handwritten notes",
+      "proposed_change": "Incorporate the 'earthy, creamy, and indulgent' descriptive text style from ad_101 into the polaroid handwritten notes of ad_102.",
+      "reason": "ad_101's focus on flavor profile descriptions provides depth that complements the aesthetic visual of ad_102, likely improving engagement for the featured drink.",
+      "source_id": "ad_101"
     }
   ],
   "comparisons": [
@@ -89,20 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_102 current visual layout (polaroid style)",
+        "ad_102 with added flavor profile descriptive text"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_summary_text_overlay"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "cta",
+        "budget_usd"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps paid_pickup_cancellation_rate <= 8.0% after both arms settle."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a paid_pickup_cancellation_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +151,7 @@
     {
       "source_id": "delivery_2077",
       "detail": "ad_101 ran in scope_1165 on 2026-06-17 and spent $702.32."
-    },
-    {
-      "source_id": "ad_102",
-      "detail": "Creative copy/CTA and media for ad_102."
     }
   ],
-  "rationale": "Allocate $135 to ad_102 in scope_1164 (unallocated: $0) based on confirmed evidence as of 2026-07-26, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."
+  "rationale": "Gong cha Vietnam cannot be used as an engagement target because all current data is specific to CHAGEE, which demonstrated superior performance with ad_102 at a primary_value of 3.92 compared to 4.97 for ad_101. Given ad_102 meets the secondary limit with a cancellation rate of 4.35%, it is efficient to maintain the $135.0 budget allocation for this variant. Fulfilled paid orders for featured tiramisu drinks remain cost-effective under this current scope."
 }

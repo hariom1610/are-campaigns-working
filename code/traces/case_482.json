@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_101",
-      "element": "copy and visual hook",
-      "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (This promotional ad from CHAGEE introduces two variations of its new tiramisu tea series, specifically featuring the \"tea'ramisu Matcha Latte\" both with and without a silky cap. The image provides a detailed breakdown of the drink's layers, pointing out the matcha tea base and tiramisu base, alongside descriptive text highlighting their earthy, creamy, and indulgent flavor profiles.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_101"
+      "ad_variant_id": "ad_102",
+      "element": "cta",
+      "reference": "cta: null",
+      "proposed_change": "Add a specific direct-response CTA such as 'Order Now for Pickup' to the visual layout.",
+      "reason": "The ad currently lacks a CTA, which likely contributes to the zero qualifying outcomes despite the spend of $454.72.",
+      "source_id": "ad_102"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Original ad_102 with static polaroid visual",
+        "Modified ad_102 including an explicit 'Order Now' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "visual_summary"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps paid_pickup_cancellation_rate <= 8.0% after both arms settle."
+      "decision_rule": "Prioritize the arm with the lowest cost_per_outcome provided the paid_pickup_cancellation_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_1189",
       "detail": "ad_102 ran in scope_575 on 2026-06-28 and spent $227.36."
-    },
-    {
-      "source_id": "ad_101",
-      "detail": "Creative copy/CTA and media for ad_101."
     }
   ],
-  "rationale": "Allocate $67 to ad_101 in scope_574 (unallocated: $68) based on confirmed evidence as of 2026-07-22, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."
+  "rationale": "As of 2026-07-22, ad_102 has recorded zero qualifying outcomes, meeting the specific account note criterion to initiate a follow-up creative test. While ad_101 achieved a confirmed cost_per_outcome of 11.25, ad_102 requires a structural change to its CTA to address the lack of conversion performance. Both variants satisfy the secondary metric limit of a paid_pickup_cancellation_rate <= 8.0%, with ad_102 currently at 5.56%."
 }

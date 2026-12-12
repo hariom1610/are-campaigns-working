@@ -161,6 +161,29 @@ class UsageTracker:
         st.input_tokens += int(input_tokens)
         st.output_tokens += int(output_tokens)
 
+    def to_dict(self) -> dict[str, dict[str, Any]]:
+        return {
+            m: {
+                "provider": st.provider,
+                "model": st.model,
+                "calls": st.calls,
+                "input_tokens": st.input_tokens,
+                "output_tokens": st.output_tokens,
+                "total_tokens": st.total_tokens,
+                "estimated_cost_usd": round(st.estimated_cost_usd, 6),
+            }
+            for m, st in sorted(self.by_model.items())
+        }
+
+    def merge(self, other: "UsageTracker") -> None:
+        for m, st in other.by_model.items():
+            if m not in self.by_model:
+                self.by_model[m] = ModelStats(provider=st.provider, model=st.model)
+            dst = self.by_model[m]
+            dst.calls += st.calls
+            dst.input_tokens += st.input_tokens
+            dst.output_tokens += st.output_tokens
+
     def render_markdown(self, num_requests: int) -> str:
         lines = [
             "# Token Usage and Cost Analysis",
@@ -248,6 +271,7 @@ class BoundedLLMClient:
         use_strong: bool = False,
         media_bytes: bytes | None = None,
         mime_type: str | None = None,
+        response_mime_type: str | None = None,
     ) -> str | None:
         if not self._client:
             return None
@@ -266,14 +290,21 @@ class BoundedLLMClient:
                     break
                 try:
                     contents: Any = prompt
-                    if media_bytes and mime_type:
-                        from google.genai import types  # type: ignore
+                    from google.genai import types  # type: ignore
 
+                    if media_bytes and mime_type:
                         contents = [
                             types.Part.from_bytes(data=media_bytes, mime_type=mime_type),
                             prompt,
                         ]
-                    resp = self._client.models.generate_content(model=model_name, contents=contents)
+                    config = (
+                        types.GenerateContentConfig(response_mime_type=response_mime_type)
+                        if response_mime_type
+                        else None
+                    )
+                    resp = self._client.models.generate_content(
+                        model=model_name, contents=contents, config=config
+                    )
                     usage = getattr(resp, "usage_metadata", None)
                     in_tok = getattr(usage, "prompt_token_count", 0) or 0
                     out_tok = getattr(usage, "candidates_token_count", 0) or 0

@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_76",
-      "element": "copy and visual hook",
-      "reference": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault d",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Book Now' and visual (The opening scene shows a white Renault Kangoo E-Tech Electric van parked outside a blue and green building against a clear blue sky. On-screen text introduces the vehicle as the \"Renault Kangoo E-Tech Electric\" alongside the Renault diamond logo and the promotional offer to book a test drive.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_76"
+      "ad_variant_id": "ad_75",
+      "element": "cta",
+      "reference": "Learn More",
+      "proposed_change": "Update CTA to 'Book Test Drive' to align with the direct-action intent of the Kangoo E-Tech campaign.",
+      "reason": "The current CTA is too passive for a test drive campaign, and ad_75 lacks qualifying outcomes compared to the successful ad_76.",
+      "source_id": "ad_75"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_75 (revised CTA)",
+        "ad_76 (existing high-intent CTA)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "cta"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "budget_usd",
+        "scope_id"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps dealer_no_show_rate <= 18.0% after both arms settle."
+      "decision_rule": "The test should proceed if the primary metric (cost_per_outcome) is minimized while maintaining a dealer_no_show_rate <= 18.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_857",
       "detail": "ad_75 ran in scope_357 on 2026-03-31 and spent $321.96."
-    },
-    {
-      "source_id": "ad_76",
-      "detail": "Creative copy/CTA and media for ad_76."
     }
   ],
-  "rationale": "Allocate $77 to ad_76 in scope_356 (unallocated: $78) based on confirmed evidence as of 2026-04-22, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%. Recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero, counting one attended Kangoo E-Tech test drive in the featured trim per eligible business."
+  "rationale": "As of 2026-04-22, ad_75 has zero qualifying outcomes, satisfying the criteria for a follow-up creative test. While ad_76 has achieved 66 qualifying outcomes at a cost of 11.59 per outcome, ad_75 must be revised to improve its performance. Both ads currently meet the secondary metric limit, with ad_75 showing a dealer_no_show_rate of 15.57% and ad_76 at 15.93%."
 }

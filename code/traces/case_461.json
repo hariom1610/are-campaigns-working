@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_97",
-      "element": "copy and visual hook",
-      "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The ad opens with a retro-themed scene featuring two models wearing Puma apparel and sneakers in a room with vintage decor, a boombox, and art prints. The overlay text reads: 'Early Access and much more are waiting for you on the PUMA App PUMA APP' accompanied by an 'Install Now' call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_97"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -129,10 +120,6 @@
     {
       "source_id": "delivery_1168",
       "detail": "ad_97 ran in scope_561 on 2026-06-11 and spent $969.2."
-    },
-    {
-      "source_id": "ad_97",
-      "detail": "Creative copy/CTA and media for ad_97."
     }
   ],
   "rationale": "Allocate $130 to ad_97 in scope_560 (unallocated: $0) based on confirmed evidence as of 2026-10-18, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."

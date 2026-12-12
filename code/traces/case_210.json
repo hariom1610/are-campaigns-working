@@ -76,12 +76,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_136",
-      "element": "copy and visual hook",
-      "reference": "Try Cursor on the starter repository. Check that the assigned change passes the exercise t",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (The video opens with a software developer talking about the benefits of multi-agent development. Later, the Cursor logo is shown, followed by the requested ad copy and CTA.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_136"
+      "ad_variant_id": "ad_135",
+      "element": "cta",
+      "reference": "Open the starter exercise",
+      "proposed_change": "Change CTA to 'Sign Up' to match the successful conversion flow seen in ad_136.",
+      "reason": "ad_135 currently has pending primary outcomes and zero qualifying outcomes, suggesting the current CTA is not driving completion compared to the sign-up flow.",
+      "source_id": "ad_135"
     }
   ],
   "comparisons": [
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_135 with updated 'Sign Up' CTA",
+        "ad_136 with current 'Sign Up' CTA"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "ad_copy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "cta",
+        "scope_id"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided that the first_exercise_test_failure_rate remains <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_966",
       "detail": "ad_135 ran in scope_428 on 2026-09-15 and spent $293.9."
-    },
-    {
-      "source_id": "ad_136",
-      "detail": "Creative copy/CTA and media for ad_136."
     }
   ],
-  "rationale": "Allocate $62 to ad_136 in scope_427 (unallocated: $63) based on confirmed evidence as of 2026-10-06, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
+  "rationale": "Ad_135 currently has a settled count of zero qualifying outcomes, meeting the account note criteria for a follow-up creative test. While ad_136 has confirmed 55 qualifying outcomes with a secondary failure rate of 10.47%, ad_135 remains pending with a secondary failure rate of 10.16%, both of which are within the 12.0% limit."
 }

@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_97",
-      "element": "copy and visual hook",
-      "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The ad opens with a retro-themed scene featuring two models wearing Puma apparel and sneakers in a room with vintage decor, a boombox, and art prints. The overlay text reads: 'Early Access and much more are waiting for you on the PUMA App PUMA APP' accompanied by an 'Install Now' call-to-action button.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_97"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_526",
@@ -191,10 +162,6 @@
     {
       "source_id": "delivery_1823",
       "detail": "ad_98 ran in Texas on 2026-09-17 and spent $960.41."
-    },
-    {
-      "source_id": "ad_97",
-      "detail": "Creative copy/CTA and media for ad_97."
     }
   ],
   "rationale": "Allocate $65 to ad_97 in scope_990, $35 to ad_98 in scope_991 (unallocated: $30) based on confirmed evidence as of 2026-10-15, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."

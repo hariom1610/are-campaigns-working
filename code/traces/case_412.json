@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_146",
-      "element": "copy and visual hook",
-      "reference": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_146"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [
     {
       "status": "analyzed",
@@ -99,25 +90,6 @@
         "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
       ],
       "finding": "arm_01 (ad_13, delivery_535): $880.16 spend, 104 outcomes (CPO $8.46), seven_day_uninstall_rate 8.73% (88/1008, PASS); arm_02 (ad_146, delivery_536+delivery_537): $880.16 spend, 192 outcomes (CPO $4.58), seven_day_uninstall_rate 8.89% (64/720, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
-    },
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
     }
   ],
   "evidence_refs": [
@@ -180,11 +152,7 @@
     {
       "source_id": "ab-test_412",
       "detail": "Completed comparison ab-test_412 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_146",
-      "detail": "Creative copy/CTA and media for ad_146."
     }
   ],
-  "rationale": "Allocate $130 to ad_146 in scope_135 (unallocated: $0) as of 2026-06-05, based on confirmed evidence. This optimization targets cost_per_outcome while maintaining a seven_day_uninstall_rate of <= 10.0%."
+  "rationale": "Allocate $130 to ad_146 in scope_135 (unallocated: $0) based on confirmed evidence as of 2026-06-05, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
 }

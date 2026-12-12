@@ -104,37 +104,8 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_50",
-      "element": "copy and visual hook",
-      "reference": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and che",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (The video's opening scene shows several Calico Critters standing in front of a dollhouse, with the Calico Critters logo above them. The on-screen text identifies the product as the Red Roof Cozy Cottage Starter House.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_50"
-    }
-  ],
-  "comparisons": [
-    {
-      "status": "proposed",
-      "comparison_id": null,
-      "arms": [
-        "current control",
-        "isolated creative/copy variant"
-      ],
-      "varied": [
-        "single isolated creative/copy element"
-      ],
-      "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
-      ],
-      "decision_rule": "Switch only if the variant improves net_value and keeps late_gift_delivery_rate <= 8.0% after both arms settle."
-    }
-  ],
+  "creative_recommendations": [],
+  "comparisons": [],
   "evidence_refs": [
     {
       "source_id": "case_150",
@@ -191,11 +162,7 @@
     {
       "source_id": "delivery_1416",
       "detail": "ad_51 ran in Midwest on 2026-11-27 and spent $626.0."
-    },
-    {
-      "source_id": "ad_50",
-      "detail": "Creative copy/CTA and media for ad_50."
     }
   ],
-  "rationale": "Allocate $62 to ad_50 in scope_723 and $35 to ad_51 in scope_724 (leaving $28 unallocated) based on 2026-12-17 data, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%. This funding utilizes available room in approved markets where delivery-level results support paid, fulfilled orders for eligible playsets kept through the return window."
+  "rationale": "Allocate $62 to ad_50 in scope_723, $35 to ad_51 in scope_724 (unallocated: $28) based on confirmed evidence as of 2026-12-17, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."
 }

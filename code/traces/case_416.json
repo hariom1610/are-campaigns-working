@@ -29,10 +29,10 @@
       "scope": {
         "scope_id": "scope_1430"
       },
-      "allocation_usd": 60
+      "allocation_usd": 45
     }
   ],
-  "unallocated_budget_usd": 0,
+  "unallocated_budget_usd": 15,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_107",
@@ -84,10 +84,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_107",
-      "element": "copy and visual hook",
-      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and co",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (The opening scene of the Stripe ad video features a man wearing glasses and a cap, speaking about payment systems and introducing the Stripe payment link workflow. The video showcases the Stripe interface, demonstrating how easy it is to create payment links, embed them in various channels, and manage transactions in real-time, with on-screen text reinforcing key steps and features like \"Create a checkout page,\" \"Buy button,\" and \"Payment Links.\").",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "ad_copy",
+      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+      "proposed_change": "Explicitly prompt the user to trigger the test mode payment interaction prior to the first full checkout.",
+      "reason": "Directly addresses the draft creative question regarding whether test mode should be highlighted before the initial payment interaction to improve conversion intent.",
       "source_id": "ad_107"
     }
   ],
@@ -96,20 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "Test mode interaction prompt before first payment",
+        "Standard Payment Link workflow (control)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "Copy sequence regarding test mode placement"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "CTA (Sign Up)",
+        "Target audience",
+        "Landing page destination"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
+      "decision_rule": "Prioritize the variant that achieves the lowest cost_per_outcome while maintaining a live_mode_misrouting_rate <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -156,11 +154,7 @@
     {
       "source_id": "delivery_2437",
       "detail": "ad_108 ran in US Pacific on 2026-07-10 and spent $361.72."
-    },
-    {
-      "source_id": "ad_107",
-      "detail": "Creative copy/CTA and media for ad_107."
     }
   ],
-  "rationale": "The remaining $140 is allocated as $80 to ad_107 in scope_1429 and $60 to ad_108 in scope_1430, leaving $0 unallocated. This distribution is based on confirmed evidence as of 2026-10-21, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+  "rationale": "Out of the total $140 budget, $15 is currently unallocated and can be rolled into next week's budget to support first completed assigned test-mode checkouts. The shared cap effective 2026-10-20 is $125, while the current locked allocations for ad_107 and ad_108 total $125. To test the second variant, you should utilize the remaining budget headroom to isolate the impact of showing test mode flows before the first payment interaction."
 }

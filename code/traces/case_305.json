@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_213",
-      "element": "copy and visual hook",
-      "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The image opens with a woman standing with crossed arms while holding a cordless drill, as a young child plays with colorful wooden blocks on the floor beside a white dresser topped with a lit lamp. White on-screen text at the top reads \"Anchoring furniture keeps homes safer,\" pairing with IKEA's accompanying offer for a free furniture-anchoring kit (\"Get your free kit Safer homes start here\") and a \"Learn More\" call to action.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_213"
+      "element": "on-screen text",
+      "reference": "Anchoring furniture keeps homes safer",
+      "proposed_change": "Update the on-screen text to feature the direct CTA 'Get your free kit' prominently at the start of the video segment.",
+      "reason": "ad_213 outperformed ad_212 with a lower CPO of $14.07 vs $19.15; prioritizing the CTA text reinforces the offer intent to potentially drive higher conversion volume.",
+      "source_id": "ab-test_305"
     }
   ],
   "comparisons": [
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_213 (Current visual: woman with drill/child)",
+        "ad_213 (Modified visual: woman with drill/child + prioritized 'Get your free kit' overlay)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "On-screen text hierarchy"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "CTA"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps kit_eligibility_rejection_rate <= 12.0% after both arms settle."
+      "decision_rule": "Select variant with lowest cost_per_outcome provided kit_eligibility_rejection_rate is <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -176,11 +176,7 @@
     {
       "source_id": "ab-test_305",
       "detail": "Completed comparison ab-test_305 across arm_01,arm_02."
-    },
-    {
-      "source_id": "ad_213",
-      "detail": "Creative copy/CTA and media for ad_213."
     }
   ],
-  "rationale": "Allocate $120 to ad_213 in scope_1229 (unallocated: $0) based on confirmed evidence as of 2026-01-29, optimizing cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."
+  "rationale": "As of 2026-01-29, ad_213 is the optimal choice for the New York wall-anchoring placement, delivering a CPO of $14.07 and a kit_eligibility_rejection_rate of 8.82%, which complies with the 12.0% secondary limit. Previous testing (ab-test_305) confirms ad_213 outperformed ad_212 by generating 49 qualifying outcomes compared to 36 outcomes at the same $689.43 spend level. The $120 budget is allocated to ad_213, which is ready to go live today while maintaining the existing creative cue and audience."
 }

@@ -92,6 +92,18 @@ def verify_and_lock_row(
             },
         )
 
+    # 3. Validate creative_recommendations source_ids against as_of
+    locked_creative_recs: list[dict[str, Any]] = []
+    for cr in creative_recs:
+        if not isinstance(cr, dict):
+            continue
+        cr_copy = dict(cr)
+        sid = str(cr_copy.get("source_id") or "")
+        if not _is_valid_source_id(store, req, sid):
+            ad_vid = str(cr_copy.get("ad_variant_id") or "")
+            cr_copy["source_id"] = ad_vid if _is_valid_source_id(store, req, ad_vid) else req.case_id
+        locked_creative_recs.append(cr_copy)
+
     dec_metrics = build_decision_metrics_json(candidates)
 
     return {
@@ -104,7 +116,7 @@ def verify_and_lock_row(
         ),
         "decision_metrics_json": json.dumps(dec_metrics, separators=(",", ":"), ensure_ascii=False),
         "creative_recommendations_json": json.dumps(
-            creative_recs, separators=(",", ":"), ensure_ascii=False
+            locked_creative_recs, separators=(",", ":"), ensure_ascii=False
         ),
         "comparisons_json": json.dumps(comparisons, separators=(",", ":"), ensure_ascii=False),
         "evidence_refs_json": json.dumps(valid_refs, separators=(",", ":"), ensure_ascii=False),

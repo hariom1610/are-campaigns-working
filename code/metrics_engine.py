@@ -203,6 +203,24 @@ def evaluate_candidates(
                 s_val: float | None = None
                 s_status = "unavailable"
                 meets: bool | None = None
+            elif (
+                sec_pending
+                and req.fixed_cohort_total
+                and req.fixed_cohort_unresolved is not None
+                and req.fixed_cohort_adjudicated_events is not None
+                and req.require_worst_case
+                and any(r.get("denominator") == req.fixed_cohort_total for r in sec_reports)
+            ):
+                adj_events = req.fixed_cohort_adjudicated_events
+                total = req.fixed_cohort_total
+                unresolved = req.fixed_cohort_unresolved
+                best_case_pct = round((adj_events / total) * 100.0, 2)
+                worst_case_pct = round(((adj_events + unresolved) / total) * 100.0, 2)
+                s_val = worst_case_pct
+                s_status = "confirmed"
+                meets = check_operator(worst_case_pct, req.secondary_operator, req.secondary_limit_pct)
+                max_allowed_events = math.floor((req.secondary_limit_pct / 100.0) * total)
+                max_tolerable = max(0, max_allowed_events - adj_events)
             elif sec_pending:
                 s_val = None
                 s_status = "pending"

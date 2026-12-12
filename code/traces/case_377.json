@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_13",
-      "element": "copy and visual hook",
-      "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating s",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "element": "video_segments",
+      "reference": "The video opens with a woman smiling and holding a green iced beverage.",
+      "proposed_change": "Incorporate a frame explicitly showcasing the Starbucks app interface menu selection to mimic Dunkin’'s engagement-focused UI walkthroughs.",
+      "reason": "Currently, ad_13 focuses on the lifestyle benefit, but adding an engagement-centric visual path could improve the primary_value, which is currently 4.42.",
       "source_id": "ad_13"
     }
   ],
@@ -89,20 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "current control",
-        "isolated creative/copy variant"
+        "ad_13 (Control: lifestyle-focused)",
+        "ad_14 (Test: UI-engagement-focused menu walkthrough)"
       ],
       "varied": [
-        "single isolated creative/copy element"
+        "visual_segments"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "CTA",
-        "spend per arm"
+        "ad_copy",
+        "cta"
       ],
-      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a seven_day_uninstall_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,11 +150,7 @@
     {
       "source_id": "delivery_2218",
       "detail": "Referenced delivery delivery_2218 (ad_17) on 2026-05-26, spend $555.2, 37016 impressions, 808 clicks."
-    },
-    {
-      "source_id": "ad_13",
-      "detail": "Creative copy/CTA and media for ad_13."
     }
   ],
-  "rationale": "Allocate $130 to ad_13 in scope_1266 (unallocated: $0) based on confirmed evidence as of 2026-06-06, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+  "rationale": "Dunkin’ can serve as an engagement target benchmark because ad_13 currently achieves 320 qualifying outcomes with a primary_value of 4.42, outperforming ad_12 which has 256 outcomes and a 5.53 value. First fulfilled order spend remains viable for ad_13 as it meets the secondary_metric limit with a seven_day_uninstall_rate of 6.52%, well within the 10.0% requirement. As of 2026-06-06, ad_13 is the optimal candidate for continued investment under the current scope_1266 allocation."
 }

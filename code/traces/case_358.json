@@ -74,16 +74,7 @@
       }
     }
   ],
-  "creative_recommendations": [
-    {
-      "ad_variant_id": "ad_140",
-      "element": "copy and visual hook",
-      "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, ",
-      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (Certainly! Here’s a description of the GitHub ad: \n\nThe ad opens with a dynamic demonstration of GitHub Copilot’s cross-repository capabilities, showcasing how a single prompt can automate changes in multiple codebases. On-screen text emphasizes this streamlined workflow, reading: 'A single change, scaled across the stack.').",
-      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
-      "source_id": "ad_140"
-    }
-  ],
+  "creative_recommendations": [],
   "comparisons": [],
   "evidence_refs": [
     {
@@ -125,10 +116,6 @@
     {
       "source_id": "delivery_1091",
       "detail": "ad_139 ran in scope_510 on 2026-10-29 and spent $496.0."
-    },
-    {
-      "source_id": "ad_140",
-      "detail": "Creative copy/CTA and media for ad_140."
     }
   ],
   "rationale": "Allocate $130 to ad_140 in scope_509 (unallocated: $0) based on confirmed evidence as of 2026-11-13, optimizing cost_per_outcome while keeping correct_practice_org_share_of_workflow_starts >= 82.0%."
