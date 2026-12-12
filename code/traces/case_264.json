@@ -85,9 +85,9 @@
     {
       "ad_variant_id": "ad_25",
       "element": "ad_copy",
-      "reference": "Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
-      "proposed_change": "Incorporate specific financial compliance terminology (e.g., 'ISO 20022' or 'regulatory reporting') into the benefit statement.",
-      "reason": "The objective is to test if finance-specific examples make the guide easier to recognize; sharpening the niche context will clarify the utility for the target audience.",
+      "reference": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+      "proposed_change": "Introduce specific financial compliance nomenclature, such as 'regulatory audit trails' or 'automated compliance mapping', into the copy to emphasize the finance-specific utility.",
+      "reason": "Aligning the copy with the draft research question helps validate if finance-specific examples increase recognition and relevance for the FinServ edition.",
       "source_id": "ad_25"
     }
   ],
@@ -96,17 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Existing general FinServ ad copy (ad_25)",
-        "New FinServ variant with explicit finance-specific compliance use-case examples"
+        "Existing FinServ copy (ad_25)",
+        "Finance-specific example focused copy (new variant)"
       ],
       "varied": [
-        "ad_copy"
+        "Ad copy content"
       ],
       "held_fixed": [
-        "cta",
-        "visual_summary"
+        "Visual design (orange-gradient background)",
+        "CTA (Read the guide)",
+        "Target audience scope (scope_1401)"
       ],
-      "decision_rule": "Select the variant that achieves lower cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
+      "decision_rule": "Select the variant with the lower cost_per_outcome, provided the failed_guide_delivery_rate remains below the 8.0% secondary limit."
     }
   ],
   "evidence_refs": [
@@ -155,5 +156,5 @@
       "detail": "ad_25 ran in Canada on 2025-09-06 and spent $336.12."
     }
   ],
-  "rationale": "As of 2026-02-17, the shared cap is $140, meaning $0 remains available for next week's budget because the current $140 budget is fully allocated to ad_24 ($80) and ad_25 ($60). The current rollout utilizes 57% of funds for ad_24 and 43% for ad_25, both of which currently meet the 8.0% secondary limit with secondary values of 4.6% and 5.68% respectively."
+  "rationale": "With the current shared budget cap effective 2026-02-17 set at $140, there are zero dollars remaining to carry into next week's budget because the current $140 allocation is fully exhausted across ad_24 ($80) and ad_25 ($60). The current rollout allocation is 57% to ad_24 and 43% to ad_25, supporting the objective of minimizing cost_per_outcome while maintaining a failed_guide_delivery_rate well below the 8.0% threshold (4.6% for ad_24 and 5.68% for ad_25)."
 }

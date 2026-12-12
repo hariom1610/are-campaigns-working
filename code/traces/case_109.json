@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_58",
       "element": "ad_copy",
       "reference": "Schedule a test post / Open on the calendar",
-      "proposed_change": "Expand copy to include feature benefits found in ad_61, specifically referencing 'Scheduling checklist' and 'preview' functionality.",
-      "reason": "The current ad_58 copy is too sparse compared to ad_61, which has generated 44 qualifying outcomes, potentially limiting conversion potential.",
+      "proposed_change": "Expand the ad_copy to include 'Scheduling checklist' and 'Open on the scheduled post preview' consistent with ad_61.",
+      "reason": "ad_58 failed to generate qualifying outcomes (0) despite $271.52 spend, suggesting the limited copy provides insufficient guidance for the two-channel cross-post workflow.",
       "source_id": "ad_58"
     }
   ],
@@ -89,17 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_58 (original sparse copy)",
-        "ad_58-B (revised copy featuring checklist and preview functionality)"
+        "Original ad_58 copy (limited text)",
+        "Revised ad_58 copy (expanded feature list)"
       ],
       "varied": [
         "ad_copy"
       ],
       "held_fixed": [
-        "visual_summary",
-        "cta"
+        "CTA",
+        "creative asset",
+        "target audience"
       ],
-      "decision_rule": "Proceed with testing for ad_58 because the current cohort has a settled count of zero qualifying outcomes, while maintaining secondary_metric failure rate below 12.0%."
+      "decision_rule": "Commit to a follow-up test for ad_58 because the current cohort has a settled count of zero qualifying outcomes, while maintaining the secondary_metric failure rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +153,5 @@
       "detail": "ad_58 ran in scope_367 on 2026-03-15 and spent $135.76."
     }
   ],
-  "rationale": "Ad_58 currently shows zero qualifying outcomes with 271.52 USD spent, making a creative revision necessary for this cohort. Ad_61 remains the clear performer with 44 outcomes at a primary value of 7.33, while both ads maintain a secondary metric failure rate below the 12.0% limit (10.32% and 10.11% respectively)."
+  "rationale": "Ad_58 has reached a settled count of zero qualifying outcomes after $271.52 of spend, triggering the account note requirement to test a revision. Ad_61 serves as the benchmark with 44 qualifying outcomes and a 10.11% secondary failure rate, which remains within the 12.0% limit. We commit to a new A/B test for ad_58 while continuing to monitor the primary cost-per-outcome objective."
 }

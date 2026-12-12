@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_201",
       "element": "video_segment",
       "reference": "00:31-00:33",
-      "proposed_change": "Extend the duration of the 00:31-00:33 segment by 1 second to emphasize the workout gear product placement.",
-      "reason": "The 00:31-00:33 segment in ad_201 had higher playback volume (14913) but experienced significant drop-offs compared to the opening segment of ad_200, suggesting an opportunity to improve retention via visual emphasis.",
+      "proposed_change": "Extend the duration of the 00:31–00:33 segment by 1 second to emphasize the ear-fit close-up.",
+      "reason": "This segment is part of the winning ad_201 which achieved a superior CPO of $9.94 compared to $13.45 for ad_200, and increasing exposure to the product fit may further improve conversion.",
       "source_id": "ad_201"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_201 with standard 00:31-00:33 segment",
-        "ad_201 with extended 00:31-00:33 segment focus"
+        "Control: ad_201 with original 00:31–00:33 segment timing.",
+        "Treatment: ad_201 with the 00:31–00:33 segment extended by 1 second."
       ],
       "varied": [
-        "video_segment timing"
+        "Video segment playback duration"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "destination",
-        "cta"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "CTA"
       ],
-      "decision_rule": "Minimize cost_per_outcome while maintaining eligible_soundgear_clips_return_rate <= 10.0%."
+      "decision_rule": "Prioritize the creative that maintains an eligible_soundgear_clips_return_rate <= 10.0% while achieving the lowest possible cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:01–00:03 had 82 CTA clicks."
     }
   ],
-  "rationale": "The completed trial established that ad_201 is the superior version, achieving a CPO of $9.94 compared to $13.45 for ad_200, while maintaining a healthy return rate of 6.35%. Ad_201 is cleared for rollout because both arms met the secondary limit of <= 10.0%. A follow-up test will isolate the impact of segment timing within ad_201 to further optimize the performance observed during the initial trial."
+  "rationale": "Ad_201 is the optimal version to deploy today as it established a confirmed CPO of $9.94 and a secondary return rate of 6.35%, both of which outperformed ad_200 (CPO $13.45; return rate 6.67%). The completed trial (ab-test_71) confirms that ad_201 successfully meets the 10.0% return rate limit while driving higher volume. The follow-up test focuses on isolating the impact of the visual segment at 00:31–00:33 to optimize the high-performing ad_201 further."
 }

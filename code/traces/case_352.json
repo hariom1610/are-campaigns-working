@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_28",
       "element": "ad_copy",
       "reference": "Bring four eligible phones",
-      "proposed_change": "Update to 'Bring your eligible phones and discover the unlimited plan options for your household size.'",
-      "reason": "The current copy explicitly requires four phones, which alienates smaller households; removing the specific 'four' count can qualify households earlier by focusing on eligibility verification.",
+      "proposed_change": "Update to 'Bring your eligible phones and discover the minimum number required for your household to qualify for our unlimited plan.'",
+      "reason": "The current copy explicitly mandates four phones, which discourages households with fewer lines from engaging; softening the language tests if they qualify with a lower count.",
       "source_id": "ad_28"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Standard ad copy requiring four phones",
-        "Experimental copy emphasizing household-level eligibility for fewer than four phones"
+        "Arm A: Original copy mandating four phones",
+        "Arm B: Revised copy encouraging engagement for households with fewer phones"
       ],
       "varied": [
         "ad_copy"
       ],
       "held_fixed": [
-        "visual_summary",
         "cta",
-        "target location (Dallas–Fort Worth)"
+        "visual_summary",
+        "spend_per_arm"
       ],
-      "decision_rule": "Switch to the variant with the lower cost_per_outcome, provided the number_transfer_failure_rate remains below 10.0%.",
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a number_transfer_failure_rate <= 10.0%.",
       "estimated_cost_usd": 64,
       "available_for_test_usd": 71,
       "fits_budget": true
@@ -190,5 +190,5 @@
       "detail": "ad_29 ran in Houston on 2026-02-27 and spent $93.0."
     }
   ],
-  "rationale": "The total budget of $215.00 supports the $144.00 required for the Dallas–Fort Worth and Houston rollouts, leaving $71.00 available for the $64.00 test in Dallas–Fort Worth. This allocation satisfies the $32 minimum per arm requirement and complies with the secondary metric, as ad_28 meets the 10.0% failure rate limit with a 7.55% rate compared to ad_29's 13.11% failure rate in scope 299."
+  "rationale": "With a total budget of $215.00, the allocation of $144.00 to confirmed rollout placements leaves $71.00, which supports the $64.00 test cost while satisfying the $32.00 minimum per arm. The proposed test is financially supported as the available $71.00 for testing fits within the total budget and meets the secondary constraint requirement of $32.00 per arm for a valid comparison. This approach allows for a test in Dallas–Fort Worth while adhering to the primary objective of optimizing cost_per_outcome."
 }

@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the cha"
+        "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “Learn more”. Added an opening line to the existing ad copy."
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-28."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-28."
       ],
       "finding": "arm_01 (ad_46, delivery_581): $544.24 spend, 52 outcomes (CPO $10.47), failed_guide_delivery_rate 7.14% (24/336, PASS); arm_02 (ad_157, delivery_582): $544.24 spend, 108 outcomes (CPO $5.04), failed_guide_delivery_rate 7.07% (28/396, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

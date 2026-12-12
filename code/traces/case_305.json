@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_213",
-      "element": "on-screen text",
-      "reference": "Anchoring furniture keeps homes safer",
-      "proposed_change": "Update the on-screen text to feature the direct CTA 'Get your free kit' prominently at the start of the video segment.",
-      "reason": "ad_213 outperformed ad_212 with a lower CPO of $14.07 vs $19.15; prioritizing the CTA text reinforces the offer intent to potentially drive higher conversion volume.",
-      "source_id": "ab-test_305"
+      "element": "visual_summary",
+      "reference": "woman standing with crossed arms while holding a cordless drill",
+      "proposed_change": "Replace the woman holding a drill with a close-up demonstration of the furniture-anchoring hardware being attached to the wall.",
+      "reason": "The current visual emphasizes the person rather than the installation process; shifting to the hardware may increase clarity on kit utility and drive conversion efficiency.",
+      "source_id": "ad_213"
     }
   ],
   "comparisons": [
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_213 (Current visual: woman with drill/child)",
-        "ad_213 (Modified visual: woman with drill/child + prioritized 'Get your free kit' overlay)"
+        "ad_213 (current version with drill imagery)",
+        "ad_213-v2 (new version with hardware installation detail)"
       ],
       "varied": [
-        "On-screen text hierarchy"
+        "visual_summary"
       ],
       "held_fixed": [
-        "Audience",
-        "Placement",
-        "Offer",
-        "Destination",
+        "ad_copy",
+        "audience",
+        "placement",
+        "offer",
+        "destination",
         "CTA"
       ],
-      "decision_rule": "Select variant with lowest cost_per_outcome provided kit_eligibility_rejection_rate is <= 12.0%."
+      "decision_rule": "Select the creative variant with the lowest cost_per_outcome that maintains a kit_eligibility_rejection_rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -178,5 +179,5 @@
       "detail": "Completed comparison ab-test_305 across arm_01,arm_02."
     }
   ],
-  "rationale": "As of 2026-01-29, ad_213 is the optimal choice for the New York wall-anchoring placement, delivering a CPO of $14.07 and a kit_eligibility_rejection_rate of 8.82%, which complies with the 12.0% secondary limit. Previous testing (ab-test_305) confirms ad_213 outperformed ad_212 by generating 49 qualifying outcomes compared to 36 outcomes at the same $689.43 spend level. The $120 budget is allocated to ad_213, which is ready to go live today while maintaining the existing creative cue and audience."
+  "rationale": "The completed arm test confirms ad_213 performed best with a $14.07 CPO and 8.82% rejection rate, outperforming ad_212's $19.15 CPO and 9.8% rejection rate. Both variants meet the secondary metric limit of 12.0%. Ad_213 is cleared to go live today based on the analysis of ab-test_305 data as of 2026-01-29."
 }

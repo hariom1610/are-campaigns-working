@@ -85,9 +85,9 @@
     {
       "ad_variant_id": "ad_72",
       "element": "ad_copy",
-      "reference": "Near a participating Amul parlour in Parbhani?",
-      "proposed_change": "Relocate the parlour name 'Vidya Nagar' from the visual_summary to the primary ad_copy headline.",
-      "reason": "Directly addresses the draft creative hypothesis that surfacing the parlour name first reduces location errors, potentially lowering the secondary metric of 8.0%.",
+      "reference": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+      "proposed_change": "Move the specific parlour name and street address (Vidya Nagar, Nandkheda Road) to the beginning of the ad copy string.",
+      "reason": "Prioritizing the parlour name helps users instantly verify local relevance, potentially reducing location-based errors.",
       "source_id": "ad_72"
     }
   ],
@@ -96,18 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Copy surfacing the specific parlour name (e.g., Vidya Nagar) as the first readable text",
-        "Control copy (e.g., Near a participating Amul parlour in Parbhani?)"
+        "Ad copy with current parlour name position (end)",
+        "Ad copy with parlour name prioritized at the start"
       ],
       "varied": [
-        "Ad copy headline positioning of location identifiers"
+        "ad_copy location emphasis"
       ],
       "held_fixed": [
-        "Visual storefront imagery",
-        "CTA ('Learn more')",
-        "Targeting parameters"
+        "visual_summary",
+        "cta",
+        "target location parameters"
       ],
-      "decision_rule": "Select the variant with the lower invalid_campaign_code_rate (subject to the 10.0% cap) while minimizing cost_per_outcome."
+      "decision_rule": "Select the variant that maintains a secondary_metric (invalid_campaign_code_rate) <= 10.0% while achieving the lowest cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -156,5 +156,5 @@
       "detail": "ad_71 ran in Nashik on 2026-05-05 and spent $531.88."
     }
   ],
-  "rationale": "As of 2026-05-18, the shared budget cap is $150, meaning $0 from the current budget can be rolled into next week. Current performance shows ad_72 at a $5.11 cost per outcome with an 8.0% invalid code rate, while ad_71 is at $6.65 with a 9.09% rate, both successfully meeting the 10.0% secondary limit. Testing the parlour name prominence is feasible given both variants currently remain under the 10.0% invalid rate threshold."
+  "rationale": "The total budget available for next week is $150, as defined by the shared cap effective on 2026-05-18. Currently, $85 is allocated to ad_72 and $65 to ad_71, leaving $0 in unallocated funds within the $150 limit. To test the parlour name placement, we will compare the current copy structure against a new variant prioritizing the specific location name while monitoring the secondary metric of invalid_campaign_code_rate, which currently sits at 8.0% for ad_72 and 9.09% for ad_71."
 }

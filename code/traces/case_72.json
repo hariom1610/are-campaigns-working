@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_85",
       "element": "visual_summary",
       "reference": "male model against a plain white background wearing a black Nike polo shirt",
-      "proposed_change": "Introduce a lifestyle setting featuring the product in a home gym or casual environment instead of the plain white background.",
-      "reason": "Peer creative ad_86 achieves higher engagement through specific utility items (fitness waist disc), suggesting that contextualizing the product increases conversion relevance.",
+      "proposed_change": "Introduce lifestyle imagery demonstrating the 'home' utility context seen in ad_86 while retaining the primary user discount messaging.",
+      "reason": "ad_86 targets home goods categories which may provide higher engagement potential for first-time app users than standard apparel.",
       "source_id": "ad_86"
     }
   ],
@@ -89,18 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_85 (Current: Apparel focus)",
-        "ad_86 (Current: Home/Fitness focus)"
+        "ad_85: Lifestyle-focused apparel creative",
+        "ad_86: Utility/Home fitness product creative"
       ],
       "varied": [
-        "visual_content_category"
+        "visual_content",
+        "ad_copy_theme"
       ],
       "held_fixed": [
-        "CTA text",
-        "offer messaging",
-        "platform objective"
+        "cta",
+        "target_audience",
+        "landing_page_offer"
       ],
-      "decision_rule": "Optimize for lowest cost_per_outcome provided the first_order_delivery_failure_rate remains below the 10.0% threshold."
+      "decision_rule": "Select variant with lowest cost_per_outcome provided first_order_delivery_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +154,5 @@
       "detail": "Referenced delivery delivery_1984 (ad_91) on 2026-11-10, spend $1387.82, 312970 impressions, 7098 clicks."
     }
   ],
-  "rationale": "Meesho engagement targets are not directly actionable as current data confirms ad_85 and ad_86 already meet the 10.0% delivery failure limit with values of 6.25% and 6.9% respectively. Total spend of 120 USD is viable for these variants, given ad_85 currently demonstrates a lower cost_per_outcome of 5.23 compared to ad_86 at 6.46. All analysis utilizes delivery_1984 as the primary reference point for performance and compliance."
+  "rationale": "Meesho can be used for engagement targets to benchmark against Flipkart's current CPO of 5.23 for ad_85 and 6.46 for ad_86. Both variants currently meet the delivery failure rate limit of 10.0%, with ad_85 exhibiting a 6.25% rate and ad_86 at 6.90%. With 120 USD remaining for spend, ad_85 remains the more cost-efficient choice for first paid delivered eligible app orders based on the outcome data in scope_1097."
 }

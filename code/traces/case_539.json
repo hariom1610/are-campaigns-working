@@ -87,7 +87,7 @@
         "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains th"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA treatment ran on Instagram feed in New York City on 2025-12-"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06"
       ],
       "finding": "arm_01 (ad_01, delivery_523): $668.01 spend, 84 outcomes (CPO $7.95), kit_eligibility_rejection_rate 10.71% (63/588, PASS); arm_02 (ad_143, delivery_524): $668.01 spend, 182 outcomes (CPO $3.67), kit_eligibility_rejection_rate 11.02% (78/708, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

@@ -80,7 +80,7 @@
       "element": "cta",
       "reference": "Learn more",
       "proposed_change": "Update CTA from 'Learn more' to 'Download'",
-      "reason": "The current CTA lacks alignment with the primary objective of confirmed AI factory guide downloads, whereas the variant 'ad_47' using 'Download' successfully converted 36 qualifying outcomes.",
+      "reason": "Aligns the call-to-action with the specific goal of securing a confirmed AI factory guide download, matching the high-performing 'Download' CTA used in ad_47.",
       "source_id": "ad_46"
     }
   ],
@@ -90,17 +90,16 @@
       "comparison_id": null,
       "arms": [
         "ad_46 with 'Download' CTA",
-        "ad_47 with 'Download' CTA"
+        "ad_46 with 'Learn more' CTA"
       ],
       "varied": [
-        "CTA text",
-        "Creative visual focus"
+        "CTA text"
       ],
       "held_fixed": [
-        "Brand messaging",
-        "Target audience scope_457"
+        "ad_copy",
+        "visual_summary"
       ],
-      "decision_rule": "Select the variant that minimizes cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
+      "decision_rule": "Prioritize arm with lowest cost_per_outcome while maintaining failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +152,5 @@
       "detail": "ad_46 ran in scope_458 on 2026-07-28 and spent $80.16."
     }
   ],
-  "rationale": "As of 2026-08-19, ad_46 has zero qualifying outcomes despite $160.35 in spend, while ad_47 has achieved 36 outcomes at a cost of $5.29 per unit. Because ad_46 meets the secondary limit with a failed_guide_delivery_rate of 5.52% but lacks conversion volume, a follow-up test is recommended to align its CTA with the performance-proven 'Download' format used in ad_47."
+  "rationale": "As of 2026-08-19, ad_46 has spent 160.35 USD with zero qualifying outcomes, while ad_47 has achieved 36 outcomes at a primary_value of 5.29. Per the account note, we can commit to a follow-up test for ad_46 because the current cohort has a settled qualifying_outcomes count of zero. The current secondary_value for ad_46 is 5.52, which satisfies the failed_guide_delivery_rate limit of 8.0%."
 }

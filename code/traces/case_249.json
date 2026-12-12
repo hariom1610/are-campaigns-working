@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_193",
       "element": "cta",
       "reference": "Install Now",
-      "proposed_change": "Update CTA to 'Schedule Pickup' to align with the specific regional reopening messaging.",
-      "reason": "The existing 'Install Now' CTA generated 38 qualifying outcomes but remains generic; a specific call to action leverages the current Seattle pickup reopening context.",
+      "proposed_change": "Update CTA to 'Get Started' to test if frictionless language improves conversion volume over the aggressive 'Install Now'.",
+      "reason": "The 'Install Now' CTA in ad_193 outperformed ad_192's 'Learn More' in CPO, but further optimization of the call-to-action may drive additional outcomes while remaining under the 10.0% uninstall rate ceiling.",
       "source_id": "ad_193"
     }
   ],
@@ -104,8 +104,8 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_193 (current baseline)",
-        "ad_193 variant with 'Schedule Pickup' CTA"
+        "ad_193 (CTA: Install Now)",
+        "ad_193 (CTA: Get Started)"
       ],
       "varied": [
         "cta"
@@ -113,10 +113,11 @@
       "held_fixed": [
         "ad_copy",
         "visual_summary",
-        "audience",
-        "placement"
+        "eligible_audience",
+        "placement",
+        "destination"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome provided seven_day_uninstall_rate <= 10.0%."
+      "decision_rule": "Select the creative variant that achieves the lowest cost_per_outcome while maintaining a seven_day_uninstall_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -221,5 +222,5 @@
       "detail": "Video segment 00:03–00:07 had 78 CTA clicks."
     }
   ],
-  "rationale": "The completed test (ab-test_249) identifies ad_193 as the superior performer with a CPO of $15.62 and a 6.54% uninstall rate, comfortably below the 10.0% limit. Ad_193 is selected for the Seattle rollout because it outperformed ad_192's $21.19 CPO across an identical $593.44 spend."
+  "rationale": "Ad_193 is the recommended cut to run, as it achieved a superior CPO of $15.62 compared to $21.19 for ad_192, while maintaining a safe 6.54% seven_day_uninstall_rate. The previous A/B test (ab-test_249) confirmed that ad_193 effectively drove 38 qualifying outcomes against the $593.44 spend, satisfying the secondary metric limit of 10.0%."
 }

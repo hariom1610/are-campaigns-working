@@ -16,8 +16,16 @@
     "test_arm_cost_usd": null,
     "test_setup_fee_usd": 0.0
   },
-  "allocations": [],
-  "unallocated_budget_usd": 150,
+  "allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_449"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_33",
@@ -28,7 +36,7 @@
       "qualifying_outcomes": 90,
       "primary": {
         "name": "net_value",
-        "value": -165.0,
+        "value": 45.0,
         "unit": "USD",
         "status": "projected"
       },
@@ -51,7 +59,7 @@
       "qualifying_outcomes": 110,
       "primary": {
         "name": "net_value",
-        "value": -168.0,
+        "value": 9.6,
         "unit": "USD",
         "status": "projected"
       },
@@ -122,5 +130,5 @@
       "detail": "ad_33 ran in scope_450 on 2025-11-07 and spent $661.25."
     }
   ],
-  "rationale": "Leave all $150.0 unallocated as of 2026-05-15: no eligible placement has confirmed positive performance within the eligible_case_return_rate <= 10.0% limit."
+  "rationale": "Allocate $150 to ad_33 in scope_449 (unallocated: $0) based on confirmed evidence as of 2026-05-15, optimizing net_value while keeping eligible_case_return_rate <= 10.0%."
 }

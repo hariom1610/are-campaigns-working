@@ -86,8 +86,8 @@
       "ad_variant_id": "ad_140",
       "element": "ad_copy",
       "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
-      "proposed_change": "Incorporate a specific verification cue such as 'Check the green checkmark indicator' to replace the generic 'verify its output' directive.",
-      "reason": "This tests the hypothesis that a result verification cue improves completed practice runs, directly addressing the draft creative question.",
+      "proposed_change": "Incorporate a result verification cue by explicitly stating 'check the green verified badge to confirm your output accuracy'.",
+      "reason": "Directly addresses the draft creative question to see if a verification cue improves completed practice runs.",
       "source_id": "ad_140"
     }
   ],
@@ -96,18 +96,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_139 (Current workflow focus)",
-        "ad_140 (Modified with result verification cue)"
+        "Original ad_140 copy",
+        "Modified ad_140 with explicit result verification cue"
       ],
       "varied": [
-        "ad_copy verification instruction"
+        "ad_copy"
       ],
       "held_fixed": [
-        "CTA (Download)",
-        "Targeting scope",
-        "Budget allocation strategy"
+        "CTA",
+        "visual_summary"
       ],
-      "decision_rule": "Select the variant that maximizes qualifying outcomes while maintaining a workflow_verification_failure_rate <= 12.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome, provided the workflow_verification_failure_rate remains <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -156,5 +155,5 @@
       "detail": "ad_140 ran in West Coast on 2026-10-26 and spent $875.84."
     }
   ],
-  "rationale": "With the current shared cap of $130 effective as of 2026-11-10, there are 0 dollars unallocated for next week's budget. To test the second variant, the current allocation of $130 (split $75 to ad_139 and $55 to ad_140) should be rebalanced or the cap expanded to support statistical significance. The test aims to confirm if adding a verification cue improves performance against the 12.0% failure rate limit."
+  "rationale": "The client has $0 remaining for next week's budget because the current shared cap of $130, effective 2026-11-10, is fully utilized by the current $130 allocation ($75 for ad_139 and $55 for ad_140). The second variant should be tested by deploying the proposed verification cue in a controlled split test once the cap is increased to allow for additional spend."
 }

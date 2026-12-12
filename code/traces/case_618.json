@@ -108,9 +108,9 @@
     {
       "ad_variant_id": "ad_42",
       "element": "visual_summary",
-      "reference": "The video opens with a man complaining that he can't share photos easily with friends who have different phones.",
-      "proposed_change": "Introduce a clear, visual walkthrough of the Quick Share workflow within the first 3 seconds of the ad.",
-      "reason": "Moving the workflow demonstration to the start addresses the hypothesis that showing the process earlier increases qualified order volume by reducing ambiguity.",
+      "reference": "The video opens with a man complaining that he can't share photos easily",
+      "proposed_change": "Incorporate a screen recording of the Quick Share workflow as the opening visual.",
+      "reason": "This directly tests the question of whether showing the exact workflow earlier improves conversion efficiency for Fold8 switchers.",
       "source_id": "ad_42"
     }
   ],
@@ -119,18 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Current ad_42 visual structure showing complaint first",
-        "Test: Adjusted ad_42 showing Quick Share workflow sequence immediately"
+        "Standard intro featuring user complaining about sharing difficulty",
+        "Modified intro featuring screen recording of the Quick Share workflow"
       ],
       "varied": [
-        "Sequence of workflow demonstration"
+        "Initial visual segment"
       ],
       "held_fixed": [
-        "ad_copy",
-        "cta",
-        "brand"
+        "CTA (Learn More)",
+        "Core messaging regarding Quick Share/AirDrop compatibility"
       ],
-      "decision_rule": "Select the variant with lower cost_per_outcome that maintains an eligible_fold8_return_rate <= 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an eligible_fold8_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +190,5 @@
       "detail": "ad_42 ran in Texas on 2026-03-13 and spent $1671.74."
     }
   ],
-  "rationale": "The current allocation is $95 for scope_1447 (ad_41) and $65 for scope_1448 (ad_42), totaling $160 as requested. ad_42 is currently performing better with a primary_value of 7.96 compared to ad_41's 5.43, and both remain within the 10.0% secondary_metric limit. The proposed creative test should not affect today's $160 spend as the test is currently awaiting approval."
+  "rationale": "The current $160 budget is allocated as $95 to scope_1447 (ad_41) and $65 to scope_1448 (ad_42). Ad_41 has a primary value of 5.43 and a secondary return rate of 5.56%, while ad_42 has a primary value of 7.96 and a secondary return rate of 6.67%, both meeting the 10.0% secondary limit. The proposed creative test should not affect today's spend as it is awaiting approval, but future allocation should prioritize the variant that best reduces the cost per outcome while keeping the return rate under the 10.0% threshold."
 }

@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_11",
       "element": "visual_summary",
-      "reference": "multiple pairs of the headphones nested inside one another in various pastel colors",
-      "proposed_change": "Introduce a lifestyle-focused frame showing the product in use, inspired by the heart rate sensing feature demonstration in ad_09.",
-      "reason": "The peer creative ad_09 highlights product utility (heart rate sensing) while ad_11 focuses on static aesthetics; adding utility context could improve engagement.",
+      "reference": "multiple pairs of the headphones nested inside one another",
+      "proposed_change": "Introduce a singular hero product shot with a clear color contrast, inspired by the dual-angle focus of ad_09.",
+      "reason": "The peer creative (ad_09) uses a focused dual-angle visual which yields higher confirmed outcomes (200 vs 160), suggesting that a clearer product view improves user engagement.",
       "source_id": "ad_09"
     }
   ],
@@ -89,18 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: ad_09 focusing on Apple Watch Series 12 utility",
-        "Test: ad_11 utilizing the new lifestyle-context visual segment"
+        "Ad_09 (Apple Watch) with Target Circle value proposition",
+        "Ad_11 (AirPods Max 2) with Target Circle value proposition"
       ],
       "varied": [
-        "Visual content strategy"
+        "Product category",
+        "Visual layout"
       ],
       "held_fixed": [
         "Target Circle Card 5% offer",
         "CTA: Shop Now",
-        "Budget allocation of 125 USD"
+        "Brand: Target"
       ],
-      "decision_rule": "Select the arm that maximizes confirmed outcomes while maintaining a late_gift_fulfillment_rate <= 6.0%."
+      "decision_rule": "Select the variant that yields the highest confirmed outcomes while maintaining a late_gift_fulfillment_rate <= 6.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +154,5 @@
       "detail": "Referenced delivery delivery_2024 (ad_10) on 2026-12-09, spend $618.31, 39837 impressions, 1792 clicks."
     }
   ],
-  "rationale": "As of 2026-12-20, ad_09 delivered 200 confirmed outcomes with a 2.7% fulfillment rate, outperforming ad_11 which yielded 160 outcomes at a 4.0% rate. Both variants currently meet the 6.0% fulfillment limit, confirming that Target spend is viable for net fulfilled Apple units under these metrics. Future tests should use the 200-outcome performance of ad_09 as the engagement benchmark."
+  "rationale": "Ad_09 currently delivers 200 confirmed units at a 2.7% fulfillment rate, outperforming Ad_11 which delivers 160 units at a 4.0% rate. Both variants meet the 6.0% secondary metric limit, making Ad_09 the optimal target for future engagement benchmarks. Total spend for these candidates is 815.2 USD, and given the current budget of 125.0 USD, focusing spend on Ad_09 maximizes the net fulfilled featured units."
 }

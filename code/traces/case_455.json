@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_216",
       "element": "ad_copy",
       "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
-      "proposed_change": "Introduce a localized incentive-based headline variant in English that explicitly calls out the ₹100 discount value used in ad_90.",
-      "reason": "ad_216 is the clear performance leader with a CPO of $5.47 compared to $7.38 for ad_217; adding specific offer value could further optimize conversion.",
+      "proposed_change": "Introduce a localized variant of the English copy that explicitly incorporates the 'Must-Haves from ₹199' value proposition found in ad_90.",
+      "reason": "Ad_216 is the winning variant with a CPO of $5.47 compared to $7.38 for ad_217; adding specific offer incentives can further optimize conversion efficiency.",
       "source_id": "ad_216"
     }
   ],
@@ -105,19 +105,19 @@
       "comparison_id": null,
       "arms": [
         "ad_216 (English copy)",
-        "ad_216_variant (English copy with explicit ₹100 discount mention)"
+        "ad_216_variant (English copy with ₹199 offer highlight)"
       ],
       "varied": [
         "ad_copy value proposition"
       ],
       "held_fixed": [
-        "visual_summary",
-        "cta",
-        "placement",
-        "audience",
-        "destination"
+        "Audience",
+        "Placement",
+        "Visual assets",
+        "CTA",
+        "Offer destination"
       ],
-      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a first_order_delivery_failure_rate <= 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the first_order_delivery_failure_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -178,5 +178,5 @@
       "detail": "Completed comparison ab-test_455 across arm_01,arm_02."
     }
   ],
-  "rationale": "Ad_216 outperformed ad_217 with a CPO of $5.47 vs $7.38, while both met the secondary metric threshold of <= 10.0% failure rate (7.46% and 7.81% respectively). Budget is approved for ad_216 as the rollout-ready creative since it effectively converts within the defined objective constraints. The follow-up test isolates the copy's offer clarity to determine if explicit pricing increases conversion efficiency."
+  "rationale": "Ad_216 outperformed ad_217 with a CPO of $5.47 versus $7.38, both remaining safely below the 10.0% delivery failure threshold. The Hyderabad test confirms that the English variant (ad_216) yields 93 outcomes compared to 69 for the Telugu variant (ad_217) under identical $509.04 spend. Budget is approved for ad_216 to go live today, with a follow-up test recommended to isolate the impact of adding specific price-point incentives to the top-performing creative."
 }

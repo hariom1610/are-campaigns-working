@@ -6,503 +6,503 @@
 
 | case_id | campaign_id | Verdict | Notes |
 | --- | --- | --- | --- |
-| case_36 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_37 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_38 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_41 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_43 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_44 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_46 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_47 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_48 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_49 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_50 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_52 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_54 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_55 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_57 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_58 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_59 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_60 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_61 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_62 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_63 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_64 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_65 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_67 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_68 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_70 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_71 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_72 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_73 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_74 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_75 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_76 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_77 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_78 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_80 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_81 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_82 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_83 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_85 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_86 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_87 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_88 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_89 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_90 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_91 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_93 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_94 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_99 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_100 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_101 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_102 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_103 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_106 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_107 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_109 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_111 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_112 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_113 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_114 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_115 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_116 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_117 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_118 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_119 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_121 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_122 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_123 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_124 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_126 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_127 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_128 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_129 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_131 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_132 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_133 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_134 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_135 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_138 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_139 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_140 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_141 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_142 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_143 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_145 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_147 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_148 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_149 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_150 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_151 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_152 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_153 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_155 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_156 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_157 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_158 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_160 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_161 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_162 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_164 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_165 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_166 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_168 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_169 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_170 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_171 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_172 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_173 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_175 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_176 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_177 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_178 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_179 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_180 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_182 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_183 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_184 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_188 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_189 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_190 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_191 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_192 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_193 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_195 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_196 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_197 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_198 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_199 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_200 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_201 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_202 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_205 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_207 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_208 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_209 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_210 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_211 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_212 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_213 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_214 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_215 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_216 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_217 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_218 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_219 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_221 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_222 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_224 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_225 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_226 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_227 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_228 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_229 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_231 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_232 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_233 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_234 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_235 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_236 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_237 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_238 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_240 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_241 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_242 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_243 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_244 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_245 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_246 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_247 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_249 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_250 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_251 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_253 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_254 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_255 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_256 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_257 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_258 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_260 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_261 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_263 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_264 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_265 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_266 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_267 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_268 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_270 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_272 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_273 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_274 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_275 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_276 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_277 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_281 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_282 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_283 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_285 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_287 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_288 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_289 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_290 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_291 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_293 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_294 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_295 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_296 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_297 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_298 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_299 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_300 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_302 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_303 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_304 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_305 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_306 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_307 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_308 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_309 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_311 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_312 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_313 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_314 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_315 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_316 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_317 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_318 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_319 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_320 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_322 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_323 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_325 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_326 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_327 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_328 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_329 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_330 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_331 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_332 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_333 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_334 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_335 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_336 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_337 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_339 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_340 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_342 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_343 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_346 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_347 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_348 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_349 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_350 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_351 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_352 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_353 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_354 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_355 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_358 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_359 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_360 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_361 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_362 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_364 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_365 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_366 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_367 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_370 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_371 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_372 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_374 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_375 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_376 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_377 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_378 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_379 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_380 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_382 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_383 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_384 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_385 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_386 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_387 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_388 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_389 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_390 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_391 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_392 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_393 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_394 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_395 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_396 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_397 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_398 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_399 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_400 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_401 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_402 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_404 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_406 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_407 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_408 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_409 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_411 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_412 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_413 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_414 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_415 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_416 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_417 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_418 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_419 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_421 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_422 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_423 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_424 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_425 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_426 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_427 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_429 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_430 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_431 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_432 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_433 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_434 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_435 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_436 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_437 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_438 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_440 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_441 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_442 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_443 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_444 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_446 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_447 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_448 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_449 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_450 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_451 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_452 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_453 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_454 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_455 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_456 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_457 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_458 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_459 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_460 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_461 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_462 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_463 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_464 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_465 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_466 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_467 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_468 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_469 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_470 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_471 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_472 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_473 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_474 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_477 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_479 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_480 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_481 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_482 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_483 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_484 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_485 | campaign_10 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_486 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_487 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_488 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_490 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_491 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_492 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_494 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_495 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_497 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_498 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_499 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_500 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_501 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_502 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_503 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_505 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_507 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_510 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_512 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_513 | campaign_22 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_514 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_515 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_516 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_517 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_518 | campaign_27 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_519 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_520 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_521 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_522 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_523 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_525 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_526 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_528 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_529 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_531 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_532 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_533 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_534 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_535 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_536 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_537 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_538 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_539 | campaign_01 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_541 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_542 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_543 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_544 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_545 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_546 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_547 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_548 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_550 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_551 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_552 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_553 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_554 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_555 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_556 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_557 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_559 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_561 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_562 | campaign_12 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_565 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_567 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_568 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_569 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_570 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_571 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_572 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_573 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_574 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_575 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_576 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_577 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_578 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_579 | campaign_05 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_580 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_581 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_582 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_584 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_585 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_586 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_587 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_588 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_589 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_590 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_591 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_592 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_593 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_595 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_596 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_597 | campaign_02 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_598 | campaign_07 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_599 | campaign_13 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_600 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_601 | campaign_03 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_602 | campaign_28 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_603 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_604 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_605 | campaign_15 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_606 | campaign_11 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_607 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_608 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_609 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_610 | campaign_26 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_611 | campaign_29 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_612 | campaign_06 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_613 | campaign_24 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_614 | campaign_04 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_617 | campaign_20 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_618 | campaign_09 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_619 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_620 | campaign_14 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_621 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_622 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_624 | campaign_25 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_625 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_626 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_627 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_628 | campaign_18 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_629 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_631 | campaign_21 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_632 | campaign_17 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_634 | campaign_08 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_635 | campaign_30 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_638 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_639 | campaign_16 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_640 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_641 | campaign_19 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_642 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
-| case_643 | campaign_23 | PASS | All Evidence, Reasoning, and Decision checks passed. |
+| case_36 | campaign_02 | PASS | Evidence: 8 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_37 | campaign_21 | PASS | Evidence: 14 valid refs <= 2026-10-15; Reasoning: 3 metrics & 0 comparisons verified; Decision: $100 allocated, $30 unallocated. |
+| case_38 | campaign_15 | PASS | Evidence: 11 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_41 | campaign_04 | PASS | Evidence: 12 valid refs <= 2026-12-12; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_43 | campaign_09 | PASS | Evidence: 9 valid refs <= 2026-03-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_44 | campaign_11 | PASS | Evidence: 8 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_46 | campaign_13 | PASS | Evidence: 12 valid refs <= 2026-04-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_47 | campaign_13 | PASS | Evidence: 12 valid refs <= 2026-04-10; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_48 | campaign_12 | PASS | Evidence: 12 valid refs <= 2026-01-16; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_49 | campaign_16 | PASS | Evidence: 15 valid refs <= 2026-05-22; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_50 | campaign_01 | PASS | Evidence: 13 valid refs <= 2026-01-27; Reasoning: 3 metrics & 0 comparisons verified; Decision: $115 allocated, $51 unallocated. |
+| case_52 | campaign_16 | PASS | Evidence: 17 valid refs <= 2026-05-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_54 | campaign_09 | PASS | Evidence: 13 valid refs <= 2026-03-26; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_55 | campaign_10 | PASS | Evidence: 12 valid refs <= 2026-08-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $60 allocated, $60 unallocated. |
+| case_57 | campaign_06 | PASS | Evidence: 12 valid refs <= 2026-03-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_58 | campaign_28 | PASS | Evidence: 15 valid refs <= 2026-08-28; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_59 | campaign_22 | PASS | Evidence: 13 valid refs <= 2026-07-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_60 | campaign_16 | PASS | Evidence: 12 valid refs <= 2026-05-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_61 | campaign_14 | PASS | Evidence: 11 valid refs <= 2026-09-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_62 | campaign_29 | PASS | Evidence: 11 valid refs <= 2026-10-07; Reasoning: 2 metrics & 0 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_63 | campaign_06 | PASS | Evidence: 13 valid refs <= 2026-03-13; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_64 | campaign_28 | PASS | Evidence: 11 valid refs <= 2026-08-27; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_65 | campaign_13 | PASS | Evidence: 11 valid refs <= 2026-04-09; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_67 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_68 | campaign_20 | PASS | Evidence: 12 valid refs <= 2026-09-27; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_70 | campaign_20 | PASS | Evidence: 9 valid refs <= 2026-09-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_71 | campaign_25 | PASS | Evidence: 15 valid refs <= 2026-07-16; Reasoning: 2 metrics & 2 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_72 | campaign_19 | PASS | Evidence: 12 valid refs <= 2026-11-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_73 | campaign_29 | PASS | Evidence: 12 valid refs <= 2026-10-10; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_74 | campaign_27 | PASS | Evidence: 9 valid refs <= 2026-05-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_75 | campaign_12 | PASS | Evidence: 13 valid refs <= 2026-01-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_76 | campaign_04 | PASS | Evidence: 10 valid refs <= 2026-12-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_77 | campaign_10 | PASS | Evidence: 12 valid refs <= 2026-08-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_78 | campaign_20 | PASS | Evidence: 14 valid refs <= 2026-09-25; Reasoning: 2 metrics & 2 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_80 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-24; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_81 | campaign_26 | PASS | Evidence: 9 valid refs <= 2026-06-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_82 | campaign_29 | PASS | Evidence: 11 valid refs <= 2026-10-06; Reasoning: 2 metrics & 1 comparisons verified; Decision: $110 allocated, $15 unallocated. |
+| case_83 | campaign_17 | PASS | Evidence: 12 valid refs <= 2026-04-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $77 allocated, $78 unallocated. |
+| case_85 | campaign_21 | PASS | Evidence: 12 valid refs <= 2026-10-17; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_86 | campaign_27 | PASS | Evidence: 16 valid refs <= 2026-05-07; Reasoning: 2 metrics & 2 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_87 | campaign_03 | PASS | Evidence: 9 valid refs <= 2026-06-02; Reasoning: 2 metrics & 0 comparisons verified; Decision: $65 allocated, $65 unallocated. |
+| case_88 | campaign_01 | PASS | Evidence: 13 valid refs <= 2026-01-27; Reasoning: 3 metrics & 1 comparisons verified; Decision: $149 allocated, $17 unallocated. |
+| case_89 | campaign_07 | PASS | Evidence: 12 valid refs <= 2026-05-16; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_90 | campaign_02 | PASS | Evidence: 20 valid refs <= 2026-12-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_91 | campaign_13 | PASS | Evidence: 13 valid refs <= 2026-04-07; Reasoning: 3 metrics & 1 comparisons verified; Decision: $147 allocated, $27 unallocated. |
+| case_93 | campaign_08 | PASS | Evidence: 14 valid refs <= 2026-11-06; Reasoning: 2 metrics & 2 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_94 | campaign_16 | PASS | Evidence: 15 valid refs <= 2026-05-22; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_99 | campaign_15 | PASS | Evidence: 12 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_100 | campaign_27 | PASS | Evidence: 14 valid refs <= 2026-05-05; Reasoning: 3 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_101 | campaign_22 | PASS | Evidence: 13 valid refs <= 2026-07-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_102 | campaign_03 | PASS | Evidence: 9 valid refs <= 2026-06-02; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_103 | campaign_12 | PASS | Evidence: 13 valid refs <= 2026-01-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_106 | campaign_25 | PASS | Evidence: 12 valid refs <= 2026-07-18; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_107 | campaign_09 | PASS | Evidence: 15 valid refs <= 2026-03-27; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_109 | campaign_13 | PASS | Evidence: 12 valid refs <= 2026-04-07; Reasoning: 2 metrics & 1 comparisons verified; Decision: $67 allocated, $68 unallocated. |
+| case_111 | campaign_30 | PASS | Evidence: 11 valid refs <= 2026-11-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_112 | campaign_19 | PASS | Evidence: 12 valid refs <= 2026-11-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_113 | campaign_13 | PASS | Evidence: 13 valid refs <= 2026-04-07; Reasoning: 3 metrics & 1 comparisons verified; Decision: $109 allocated, $65 unallocated. |
+| case_114 | campaign_18 | PASS | Evidence: 9 valid refs <= 2026-07-01; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_115 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_116 | campaign_16 | PASS | Evidence: 12 valid refs <= 2026-05-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_117 | campaign_04 | PASS | Evidence: 21 valid refs <= 2026-12-12; Reasoning: 4 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_118 | campaign_08 | PASS | Evidence: 9 valid refs <= 2026-11-04; Reasoning: 2 metrics & 0 comparisons verified; Decision: $77 allocated, $78 unallocated. |
+| case_119 | campaign_12 | PASS | Evidence: 12 valid refs <= 2026-01-13; Reasoning: 2 metrics & 1 comparisons verified; Decision: $65 allocated, $65 unallocated. |
+| case_121 | campaign_20 | PASS | Evidence: 13 valid refs <= 2026-09-23; Reasoning: 3 metrics & 1 comparisons verified; Decision: $122 allocated, $62 unallocated. |
+| case_122 | campaign_22 | PASS | Evidence: 13 valid refs <= 2026-07-22; Reasoning: 3 metrics & 1 comparisons verified; Decision: $139 allocated, $37 unallocated. |
+| case_123 | campaign_22 | PASS | Evidence: 12 valid refs <= 2026-07-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_124 | campaign_24 | PASS | Evidence: 12 valid refs <= 2026-02-04; Reasoning: 2 metrics & 1 comparisons verified; Decision: $72 allocated, $73 unallocated. |
+| case_126 | campaign_24 | PASS | Evidence: 15 valid refs <= 2026-02-06; Reasoning: 2 metrics & 2 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_127 | campaign_06 | PASS | Evidence: 16 valid refs <= 2026-03-13; Reasoning: 2 metrics & 2 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_128 | campaign_02 | PASS | Evidence: 12 valid refs <= 2026-12-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_129 | campaign_05 | PASS | Evidence: 9 valid refs <= 2026-02-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $70 allocated, $70 unallocated. |
+| case_131 | campaign_02 | PASS | Evidence: 12 valid refs <= 2026-12-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_132 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_133 | campaign_12 | PASS | Evidence: 12 valid refs <= 2026-01-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_134 | campaign_04 | PASS | Evidence: 12 valid refs <= 2026-12-12; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_135 | campaign_13 | PASS | Evidence: 11 valid refs <= 2026-04-09; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_138 | campaign_04 | PASS | Evidence: 13 valid refs <= 2026-12-09; Reasoning: 3 metrics & 0 comparisons verified; Decision: $135 allocated, $46 unallocated. |
+| case_139 | campaign_09 | PASS | Evidence: 9 valid refs <= 2026-03-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $80 allocated, $80 unallocated. |
+| case_140 | campaign_24 | PASS | Evidence: 12 valid refs <= 2026-02-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_141 | campaign_22 | PASS | Evidence: 11 valid refs <= 2026-07-26; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_142 | campaign_27 | PASS | Evidence: 12 valid refs <= 2026-05-09; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_143 | campaign_24 | PASS | Evidence: 11 valid refs <= 2026-02-04; Reasoning: 2 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_145 | campaign_20 | PASS | Evidence: 13 valid refs <= 2026-09-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_147 | campaign_12 | PASS | Evidence: 11 valid refs <= 2026-01-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_148 | campaign_10 | PASS | Evidence: 11 valid refs <= 2026-08-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $60 allocated, $60 unallocated. |
+| case_149 | campaign_28 | PASS | Evidence: 9 valid refs <= 2026-08-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_150 | campaign_11 | PASS | Evidence: 14 valid refs <= 2026-12-17; Reasoning: 3 metrics & 0 comparisons verified; Decision: $97 allocated, $28 unallocated. |
+| case_151 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_152 | campaign_07 | PASS | Evidence: 12 valid refs <= 2026-05-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_153 | campaign_12 | PASS | Evidence: 13 valid refs <= 2026-01-13; Reasoning: 3 metrics & 1 comparisons verified; Decision: $153 allocated, $43 unallocated. |
+| case_155 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_156 | campaign_02 | PASS | Evidence: 14 valid refs <= 2026-12-17; Reasoning: 3 metrics & 0 comparisons verified; Decision: $97 allocated, $28 unallocated. |
+| case_157 | campaign_21 | PASS | Evidence: 11 valid refs <= 2026-10-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_158 | campaign_26 | PASS | Evidence: 8 valid refs <= 2026-06-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_160 | campaign_04 | PASS | Evidence: 12 valid refs <= 2026-12-13; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_161 | campaign_20 | PASS | Evidence: 15 valid refs <= 2026-09-26; Reasoning: 2 metrics & 2 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_162 | campaign_17 | PASS | Evidence: 13 valid refs <= 2026-04-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_164 | campaign_01 | PASS | Evidence: 11 valid refs <= 2026-01-29; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_165 | campaign_29 | PASS | Evidence: 11 valid refs <= 2026-10-06; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_166 | campaign_24 | PASS | Evidence: 12 valid refs <= 2026-02-07; Reasoning: 2 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_168 | campaign_06 | PASS | Evidence: 12 valid refs <= 2026-03-11; Reasoning: 2 metrics & 1 comparisons verified; Decision: $72 allocated, $73 unallocated. |
+| case_169 | campaign_10 | PASS | Evidence: 21 valid refs <= 2026-08-22; Reasoning: 4 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_170 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_171 | campaign_15 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_172 | campaign_17 | PASS | Evidence: 12 valid refs <= 2026-04-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $77 allocated, $78 unallocated. |
+| case_173 | campaign_15 | PASS | Evidence: 20 valid refs <= 2026-12-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_175 | campaign_30 | PASS | Evidence: 20 valid refs <= 2026-11-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_176 | campaign_09 | PASS | Evidence: 12 valid refs <= 2026-03-28; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_177 | campaign_11 | PASS | Evidence: 9 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_178 | campaign_10 | PASS | Evidence: 21 valid refs <= 2026-08-22; Reasoning: 4 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_179 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_180 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_182 | campaign_12 | PASS | Evidence: 13 valid refs <= 2026-01-13; Reasoning: 3 metrics & 1 comparisons verified; Decision: $133 allocated, $63 unallocated. |
+| case_183 | campaign_11 | PASS | Evidence: 21 valid refs <= 2026-12-19; Reasoning: 4 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_184 | campaign_17 | PASS | Evidence: 12 valid refs <= 2026-04-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_188 | campaign_07 | PASS | Evidence: 13 valid refs <= 2026-05-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_189 | campaign_30 | PASS | Evidence: 10 valid refs <= 2026-11-13; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_190 | campaign_22 | PASS | Evidence: 12 valid refs <= 2026-07-26; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_191 | campaign_25 | PASS | Evidence: 11 valid refs <= 2026-07-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $75 allocated, $75 unallocated. |
+| case_192 | campaign_25 | PASS | Evidence: 15 valid refs <= 2026-07-16; Reasoning: 2 metrics & 2 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_193 | campaign_22 | PASS | Evidence: 12 valid refs <= 2026-07-26; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_195 | campaign_27 | PASS | Evidence: 14 valid refs <= 2026-05-05; Reasoning: 3 metrics & 1 comparisons verified; Decision: $150 allocated, $10 unallocated. |
+| case_196 | campaign_18 | PASS | Evidence: 12 valid refs <= 2026-07-04; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_197 | campaign_17 | PASS | Evidence: 13 valid refs <= 2026-04-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_198 | campaign_18 | PASS | Evidence: 12 valid refs <= 2026-07-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_199 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_200 | campaign_18 | PASS | Evidence: 12 valid refs <= 2026-07-04; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_201 | campaign_09 | PASS | Evidence: 14 valid refs <= 2026-03-25; Reasoning: 3 metrics & 0 comparisons verified; Decision: $115 allocated, $45 unallocated. |
+| case_202 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_205 | campaign_14 | PASS | Evidence: 14 valid refs <= 2026-09-15; Reasoning: 3 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_207 | campaign_28 | PASS | Evidence: 11 valid refs <= 2026-08-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $105 allocated, $15 unallocated. |
+| case_208 | campaign_06 | PASS | Evidence: 21 valid refs <= 2026-03-14; Reasoning: 4 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_209 | campaign_12 | PASS | Evidence: 10 valid refs <= 2026-01-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_210 | campaign_29 | PASS | Evidence: 12 valid refs <= 2026-10-06; Reasoning: 2 metrics & 1 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_211 | campaign_11 | PASS | Evidence: 21 valid refs <= 2026-12-19; Reasoning: 4 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_212 | campaign_26 | PASS | Evidence: 14 valid refs <= 2026-06-18; Reasoning: 3 metrics & 0 comparisons verified; Decision: $112 allocated, $43 unallocated. |
+| case_213 | campaign_13 | PASS | Evidence: 20 valid refs <= 2026-04-10; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_214 | campaign_19 | PASS | Evidence: 20 valid refs <= 2026-11-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_215 | campaign_18 | PASS | Evidence: 20 valid refs <= 2026-07-04; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_216 | campaign_09 | PASS | Evidence: 15 valid refs <= 2026-03-26; Reasoning: 2 metrics & 2 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_217 | campaign_28 | PASS | Evidence: 12 valid refs <= 2026-08-29; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_218 | campaign_18 | PASS | Evidence: 11 valid refs <= 2026-07-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_219 | campaign_03 | PASS | Evidence: 15 valid refs <= 2026-06-05; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_221 | campaign_30 | PASS | Evidence: 11 valid refs <= 2026-11-11; Reasoning: 2 metrics & 1 comparisons verified; Decision: $115 allocated, $15 unallocated. |
+| case_222 | campaign_11 | PASS | Evidence: 12 valid refs <= 2026-12-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_224 | campaign_21 | PASS | Evidence: 14 valid refs <= 2026-10-14; Reasoning: 3 metrics & 1 comparisons verified; Decision: $120 allocated, $10 unallocated. |
+| case_225 | campaign_16 | PASS | Evidence: 10 valid refs <= 2026-05-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $75 allocated, $75 unallocated. |
+| case_226 | campaign_17 | PASS | Evidence: 11 valid refs <= 2026-04-26; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_227 | campaign_26 | PASS | Evidence: 9 valid refs <= 2026-06-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $77 allocated, $78 unallocated. |
+| case_228 | campaign_24 | PASS | Evidence: 15 valid refs <= 2026-02-06; Reasoning: 2 metrics & 2 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_229 | campaign_04 | PASS | Evidence: 12 valid refs <= 2026-12-13; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_231 | campaign_05 | PASS | Evidence: 11 valid refs <= 2026-02-22; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_232 | campaign_22 | PASS | Evidence: 12 valid refs <= 2026-07-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $67 allocated, $68 unallocated. |
+| case_233 | campaign_06 | PASS | Evidence: 13 valid refs <= 2026-03-11; Reasoning: 3 metrics & 1 comparisons verified; Decision: $171 allocated, $44 unallocated. |
+| case_234 | campaign_24 | PASS | Evidence: 21 valid refs <= 2026-02-07; Reasoning: 4 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_235 | campaign_12 | PASS | Evidence: 12 valid refs <= 2026-01-13; Reasoning: 2 metrics & 1 comparisons verified; Decision: $65 allocated, $65 unallocated. |
+| case_236 | campaign_03 | PASS | Evidence: 14 valid refs <= 2026-06-04; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_237 | campaign_04 | PASS | Evidence: 13 valid refs <= 2026-12-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_238 | campaign_21 | PASS | Evidence: 9 valid refs <= 2026-10-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_240 | campaign_29 | PASS | Evidence: 12 valid refs <= 2026-10-10; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_241 | campaign_05 | PASS | Evidence: 14 valid refs <= 2026-02-20; Reasoning: 2 metrics & 2 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_242 | campaign_21 | PASS | Evidence: 11 valid refs <= 2026-10-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_243 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_244 | campaign_05 | PASS | Evidence: 12 valid refs <= 2026-02-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_245 | campaign_07 | PASS | Evidence: 13 valid refs <= 2026-05-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_246 | campaign_29 | PASS | Evidence: 16 valid refs <= 2026-10-08; Reasoning: 2 metrics & 2 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_247 | campaign_28 | PASS | Evidence: 13 valid refs <= 2026-08-27; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_249 | campaign_03 | PASS | Evidence: 25 valid refs <= 2026-06-05; Reasoning: 2 metrics & 2 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_250 | campaign_12 | PASS | Evidence: 12 valid refs <= 2026-01-16; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_251 | campaign_27 | PASS | Evidence: 12 valid refs <= 2026-05-08; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_253 | campaign_15 | PASS | Evidence: 9 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_254 | campaign_27 | PASS | Evidence: 9 valid refs <= 2026-05-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $80 allocated, $80 unallocated. |
+| case_255 | campaign_13 | PASS | Evidence: 20 valid refs <= 2026-04-10; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_256 | campaign_19 | PASS | Evidence: 14 valid refs <= 2026-11-18; Reasoning: 3 metrics & 0 comparisons verified; Decision: $95 allocated, $25 unallocated. |
+| case_257 | campaign_14 | PASS | Evidence: 11 valid refs <= 2026-09-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_258 | campaign_23 | PASS | Evidence: 14 valid refs <= 2026-10-22; Reasoning: 3 metrics & 0 comparisons verified; Decision: $105 allocated, $35 unallocated. |
+| case_260 | campaign_10 | PASS | Evidence: 12 valid refs <= 2026-08-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $60 allocated, $60 unallocated. |
+| case_261 | campaign_01 | PASS | Evidence: 14 valid refs <= 2026-01-28; Reasoning: 3 metrics & 0 comparisons verified; Decision: $95 allocated, $25 unallocated. |
+| case_263 | campaign_13 | PASS | Evidence: 12 valid refs <= 2026-04-07; Reasoning: 2 metrics & 1 comparisons verified; Decision: $67 allocated, $68 unallocated. |
+| case_264 | campaign_05 | PASS | Evidence: 11 valid refs <= 2026-02-18; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_265 | campaign_07 | PASS | Evidence: 14 valid refs <= 2026-05-14; Reasoning: 3 metrics & 0 comparisons verified; Decision: $110 allocated, $40 unallocated. |
+| case_266 | campaign_12 | PASS | Evidence: 14 valid refs <= 2026-01-14; Reasoning: 3 metrics & 0 comparisons verified; Decision: $100 allocated, $30 unallocated. |
+| case_267 | campaign_10 | PASS | Evidence: 11 valid refs <= 2026-08-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_268 | campaign_30 | PASS | Evidence: 16 valid refs <= 2026-11-13; Reasoning: 2 metrics & 2 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_270 | campaign_22 | PASS | Evidence: 21 valid refs <= 2026-07-25; Reasoning: 4 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_272 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_273 | campaign_11 | PASS | Evidence: 12 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_274 | campaign_01 | PASS | Evidence: 12 valid refs <= 2026-01-31; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_275 | campaign_17 | PASS | Evidence: 11 valid refs <= 2026-04-26; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $25 unallocated. |
+| case_276 | campaign_10 | PASS | Evidence: 11 valid refs <= 2026-08-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_277 | campaign_30 | PASS | Evidence: 12 valid refs <= 2026-11-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_281 | campaign_29 | PASS | Evidence: 12 valid refs <= 2026-10-06; Reasoning: 2 metrics & 1 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_282 | campaign_07 | PASS | Evidence: 13 valid refs <= 2026-05-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_283 | campaign_09 | PASS | Evidence: 12 valid refs <= 2026-03-28; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_285 | campaign_26 | PASS | Evidence: 12 valid refs <= 2026-06-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_287 | campaign_16 | PASS | Evidence: 13 valid refs <= 2026-05-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_288 | campaign_06 | PASS | Evidence: 12 valid refs <= 2026-03-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_289 | campaign_29 | PASS | Evidence: 21 valid refs <= 2026-10-09; Reasoning: 4 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_290 | campaign_27 | PASS | Evidence: 11 valid refs <= 2026-05-06; Reasoning: 2 metrics & 0 comparisons verified; Decision: $80 allocated, $80 unallocated. |
+| case_291 | campaign_27 | PASS | Evidence: 13 valid refs <= 2026-05-07; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_293 | campaign_03 | PASS | Evidence: 13 valid refs <= 2026-06-02; Reasoning: 3 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_294 | campaign_06 | PASS | Evidence: 12 valid refs <= 2026-03-14; Reasoning: 2 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_295 | campaign_01 | PASS | Evidence: 20 valid refs <= 2026-01-30; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_296 | campaign_26 | PASS | Evidence: 8 valid refs <= 2026-06-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_297 | campaign_27 | PASS | Evidence: 21 valid refs <= 2026-05-08; Reasoning: 4 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_298 | campaign_07 | PASS | Evidence: 9 valid refs <= 2026-05-13; Reasoning: 2 metrics & 0 comparisons verified; Decision: $75 allocated, $75 unallocated. |
+| case_299 | campaign_29 | PASS | Evidence: 11 valid refs <= 2026-10-10; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_300 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_302 | campaign_25 | PASS | Evidence: 12 valid refs <= 2026-07-17; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_303 | campaign_07 | PASS | Evidence: 13 valid refs <= 2026-05-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_304 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_305 | campaign_01 | PASS | Evidence: 14 valid refs <= 2026-01-29; Reasoning: 2 metrics & 2 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_306 | campaign_14 | PASS | Evidence: 12 valid refs <= 2026-09-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_307 | campaign_09 | PASS | Evidence: 13 valid refs <= 2026-03-26; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_308 | campaign_28 | PASS | Evidence: 13 valid refs <= 2026-08-27; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_309 | campaign_08 | PASS | Evidence: 11 valid refs <= 2026-11-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_311 | campaign_28 | PASS | Evidence: 9 valid refs <= 2026-08-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $60 allocated, $60 unallocated. |
+| case_312 | campaign_15 | PASS | Evidence: 11 valid refs <= 2026-12-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_313 | campaign_18 | PASS | Evidence: 14 valid refs <= 2026-07-01; Reasoning: 3 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_314 | campaign_30 | PASS | Evidence: 12 valid refs <= 2026-11-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_315 | campaign_25 | PASS | Evidence: 9 valid refs <= 2026-07-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_316 | campaign_05 | PASS | Evidence: 16 valid refs <= 2026-02-21; Reasoning: 3 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_317 | campaign_06 | PASS | Evidence: 12 valid refs <= 2026-03-14; Reasoning: 2 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_318 | campaign_08 | PASS | Evidence: 12 valid refs <= 2026-11-07; Reasoning: 2 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_319 | campaign_08 | PASS | Evidence: 14 valid refs <= 2026-11-04; Reasoning: 3 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_320 | campaign_25 | PASS | Evidence: 14 valid refs <= 2026-07-14; Reasoning: 3 metrics & 1 comparisons verified; Decision: $140 allocated, $10 unallocated. |
+| case_322 | campaign_22 | PASS | Evidence: 11 valid refs <= 2026-07-26; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_323 | campaign_01 | PASS | Evidence: 11 valid refs <= 2026-01-29; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_325 | campaign_10 | PASS | Evidence: 12 valid refs <= 2026-08-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_326 | campaign_13 | PASS | Evidence: 11 valid refs <= 2026-04-09; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_327 | campaign_19 | PASS | Evidence: 9 valid refs <= 2026-11-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $60 allocated, $60 unallocated. |
+| case_328 | campaign_25 | PASS | Evidence: 14 valid refs <= 2026-07-14; Reasoning: 3 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_329 | campaign_16 | PASS | Evidence: 12 valid refs <= 2026-05-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_330 | campaign_04 | PASS | Evidence: 14 valid refs <= 2026-12-10; Reasoning: 3 metrics & 0 comparisons verified; Decision: $102 allocated, $33 unallocated. |
+| case_331 | campaign_19 | PASS | Evidence: 12 valid refs <= 2026-11-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_332 | campaign_10 | PASS | Evidence: 11 valid refs <= 2026-08-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $105 allocated, $15 unallocated. |
+| case_333 | campaign_16 | PASS | Evidence: 11 valid refs <= 2026-05-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $15 unallocated. |
+| case_334 | campaign_04 | PASS | Evidence: 14 valid refs <= 2026-12-10; Reasoning: 3 metrics & 0 comparisons verified; Decision: $102 allocated, $33 unallocated. |
+| case_335 | campaign_07 | PASS | Evidence: 11 valid refs <= 2026-05-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $75 allocated, $75 unallocated. |
+| case_336 | campaign_14 | PASS | Evidence: 12 valid refs <= 2026-09-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_337 | campaign_05 | PASS | Evidence: 12 valid refs <= 2026-02-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_339 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_340 | campaign_24 | PASS | Evidence: 21 valid refs <= 2026-02-07; Reasoning: 4 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_342 | campaign_22 | PASS | Evidence: 21 valid refs <= 2026-07-25; Reasoning: 4 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_343 | campaign_18 | PASS | Evidence: 13 valid refs <= 2026-07-03; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_346 | campaign_20 | PASS | Evidence: 13 valid refs <= 2026-09-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_347 | campaign_08 | PASS | Evidence: 12 valid refs <= 2026-11-07; Reasoning: 2 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_348 | campaign_07 | PASS | Evidence: 9 valid refs <= 2026-05-13; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_349 | campaign_05 | PASS | Evidence: 10 valid refs <= 2026-02-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_350 | campaign_18 | PASS | Evidence: 12 valid refs <= 2026-07-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_351 | campaign_08 | PASS | Evidence: 20 valid refs <= 2026-11-07; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_352 | campaign_06 | PASS | Evidence: 13 valid refs <= 2026-03-11; Reasoning: 3 metrics & 1 comparisons verified; Decision: $144 allocated, $71 unallocated. |
+| case_353 | campaign_23 | PASS | Evidence: 14 valid refs <= 2026-10-22; Reasoning: 3 metrics & 0 comparisons verified; Decision: $105 allocated, $35 unallocated. |
+| case_354 | campaign_12 | PASS | Evidence: 12 valid refs <= 2026-01-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_355 | campaign_30 | PASS | Evidence: 15 valid refs <= 2026-11-14; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_358 | campaign_30 | PASS | Evidence: 10 valid refs <= 2026-11-13; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_359 | campaign_25 | PASS | Evidence: 12 valid refs <= 2026-07-18; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_360 | campaign_15 | PASS | Evidence: 11 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_361 | campaign_19 | PASS | Evidence: 11 valid refs <= 2026-11-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_362 | campaign_08 | PASS | Evidence: 20 valid refs <= 2026-11-07; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_364 | campaign_26 | PASS | Evidence: 12 valid refs <= 2026-06-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_365 | campaign_27 | PASS | Evidence: 11 valid refs <= 2026-05-06; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_366 | campaign_06 | PASS | Evidence: 12 valid refs <= 2026-03-11; Reasoning: 2 metrics & 1 comparisons verified; Decision: $72 allocated, $73 unallocated. |
+| case_367 | campaign_03 | PASS | Evidence: 11 valid refs <= 2026-06-03; Reasoning: 2 metrics & 0 comparisons verified; Decision: $65 allocated, $65 unallocated. |
+| case_370 | campaign_09 | PASS | Evidence: 11 valid refs <= 2026-03-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $80 allocated, $80 unallocated. |
+| case_371 | campaign_17 | PASS | Evidence: 12 valid refs <= 2026-04-26; Reasoning: 2 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_372 | campaign_25 | PASS | Evidence: 20 valid refs <= 2026-07-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_374 | campaign_07 | PASS | Evidence: 13 valid refs <= 2026-05-13; Reasoning: 3 metrics & 1 comparisons verified; Decision: $170 allocated, $37 unallocated. |
+| case_375 | campaign_24 | PASS | Evidence: 11 valid refs <= 2026-02-04; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $15 unallocated. |
+| case_376 | campaign_23 | PASS | Evidence: 15 valid refs <= 2026-10-23; Reasoning: 2 metrics & 2 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_377 | campaign_03 | PASS | Evidence: 12 valid refs <= 2026-06-06; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_378 | campaign_22 | PASS | Evidence: 12 valid refs <= 2026-07-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_379 | campaign_29 | PASS | Evidence: 16 valid refs <= 2026-10-08; Reasoning: 2 metrics & 2 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_380 | campaign_04 | PASS | Evidence: 10 valid refs <= 2026-12-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_382 | campaign_23 | PASS | Evidence: 10 valid refs <= 2026-10-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_383 | campaign_19 | PASS | Evidence: 11 valid refs <= 2026-11-17; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_384 | campaign_20 | PASS | Evidence: 12 valid refs <= 2026-09-27; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_385 | campaign_21 | PASS | Evidence: 11 valid refs <= 2026-10-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $65 allocated, $65 unallocated. |
+| case_386 | campaign_23 | PASS | Evidence: 11 valid refs <= 2026-10-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_387 | campaign_18 | PASS | Evidence: 20 valid refs <= 2026-07-04; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_388 | campaign_19 | PASS | Evidence: 14 valid refs <= 2026-11-19; Reasoning: 2 metrics & 2 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_389 | campaign_12 | PASS | Evidence: 10 valid refs <= 2026-01-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_390 | campaign_25 | PASS | Evidence: 9 valid refs <= 2026-07-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $75 allocated, $75 unallocated. |
+| case_391 | campaign_18 | PASS | Evidence: 15 valid refs <= 2026-07-03; Reasoning: 2 metrics & 2 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_392 | campaign_05 | PASS | Evidence: 11 valid refs <= 2026-02-18; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $15 unallocated. |
+| case_393 | campaign_01 | PASS | Evidence: 12 valid refs <= 2026-01-30; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_394 | campaign_03 | PASS | Evidence: 25 valid refs <= 2026-06-05; Reasoning: 2 metrics & 2 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_395 | campaign_19 | PASS | Evidence: 11 valid refs <= 2026-11-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_396 | campaign_10 | PASS | Evidence: 14 valid refs <= 2026-08-20; Reasoning: 3 metrics & 0 comparisons verified; Decision: $95 allocated, $25 unallocated. |
+| case_397 | campaign_27 | PASS | Evidence: 16 valid refs <= 2026-05-07; Reasoning: 2 metrics & 2 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_398 | campaign_29 | PASS | Evidence: 11 valid refs <= 2026-10-07; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_399 | campaign_26 | PASS | Evidence: 12 valid refs <= 2026-06-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_400 | campaign_10 | PASS | Evidence: 11 valid refs <= 2026-08-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_401 | campaign_10 | PASS | Evidence: 11 valid refs <= 2026-08-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_402 | campaign_15 | PASS | Evidence: 14 valid refs <= 2026-12-16; Reasoning: 3 metrics & 1 comparisons verified; Decision: $135 allocated, $10 unallocated. |
+| case_404 | campaign_15 | PASS | Evidence: 14 valid refs <= 2026-12-16; Reasoning: 3 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_406 | campaign_24 | PASS | Evidence: 12 valid refs <= 2026-02-04; Reasoning: 2 metrics & 1 comparisons verified; Decision: $72 allocated, $73 unallocated. |
+| case_407 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_408 | campaign_24 | PASS | Evidence: 11 valid refs <= 2026-02-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_409 | campaign_01 | PASS | Evidence: 14 valid refs <= 2026-01-29; Reasoning: 2 metrics & 2 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_411 | campaign_19 | PASS | Evidence: 12 valid refs <= 2026-11-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_412 | campaign_03 | PASS | Evidence: 15 valid refs <= 2026-06-05; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_413 | campaign_27 | PASS | Evidence: 12 valid refs <= 2026-05-09; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_414 | campaign_20 | PASS | Evidence: 13 valid refs <= 2026-09-23; Reasoning: 3 metrics & 1 comparisons verified; Decision: $143 allocated, $41 unallocated. |
+| case_415 | campaign_15 | PASS | Evidence: 12 valid refs <= 2026-12-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_416 | campaign_23 | PASS | Evidence: 11 valid refs <= 2026-10-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $15 unallocated. |
+| case_417 | campaign_05 | PASS | Evidence: 11 valid refs <= 2026-02-22; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_418 | campaign_16 | PASS | Evidence: 10 valid refs <= 2026-05-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_419 | campaign_01 | PASS | Evidence: 14 valid refs <= 2026-01-28; Reasoning: 3 metrics & 0 comparisons verified; Decision: $95 allocated, $25 unallocated. |
+| case_421 | campaign_05 | PASS | Evidence: 9 valid refs <= 2026-02-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_422 | campaign_01 | PASS | Evidence: 9 valid refs <= 2026-01-27; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_423 | campaign_14 | PASS | Evidence: 11 valid refs <= 2026-09-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $70 allocated, $70 unallocated. |
+| case_424 | campaign_10 | PASS | Evidence: 12 valid refs <= 2026-08-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_425 | campaign_21 | PASS | Evidence: 12 valid refs <= 2026-10-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_426 | campaign_04 | PASS | Evidence: 13 valid refs <= 2026-12-09; Reasoning: 3 metrics & 0 comparisons verified; Decision: $135 allocated, $46 unallocated. |
+| case_427 | campaign_29 | PASS | Evidence: 12 valid refs <= 2026-10-09; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_429 | campaign_23 | PASS | Evidence: 10 valid refs <= 2026-10-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $0 allocated, $140 unallocated. |
+| case_430 | campaign_15 | PASS | Evidence: 14 valid refs <= 2026-12-17; Reasoning: 3 metrics & 0 comparisons verified; Decision: $107 allocated, $38 unallocated. |
+| case_431 | campaign_05 | PASS | Evidence: 10 valid refs <= 2026-02-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_432 | campaign_04 | PASS | Evidence: 12 valid refs <= 2026-12-09; Reasoning: 2 metrics & 1 comparisons verified; Decision: $67 allocated, $68 unallocated. |
+| case_433 | campaign_05 | PASS | Evidence: 13 valid refs <= 2026-02-22; Reasoning: 1 metrics & 0 comparisons verified; Decision: $110 allocated, $30 unallocated. |
+| case_434 | campaign_14 | PASS | Evidence: 15 valid refs <= 2026-09-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_435 | campaign_18 | PASS | Evidence: 15 valid refs <= 2026-07-03; Reasoning: 2 metrics & 2 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_436 | campaign_15 | PASS | Evidence: 11 valid refs <= 2026-12-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $72 allocated, $73 unallocated. |
+| case_437 | campaign_27 | PASS | Evidence: 12 valid refs <= 2026-05-08; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_438 | campaign_13 | PASS | Evidence: 12 valid refs <= 2026-04-10; Reasoning: 2 metrics & 1 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_440 | campaign_06 | PASS | Evidence: 13 valid refs <= 2026-03-13; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_441 | campaign_10 | PASS | Evidence: 14 valid refs <= 2026-08-20; Reasoning: 3 metrics & 0 comparisons verified; Decision: $95 allocated, $25 unallocated. |
+| case_442 | campaign_03 | PASS | Evidence: 13 valid refs <= 2026-06-02; Reasoning: 3 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_443 | campaign_14 | PASS | Evidence: 11 valid refs <= 2026-09-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_444 | campaign_19 | PASS | Evidence: 14 valid refs <= 2026-11-18; Reasoning: 3 metrics & 0 comparisons verified; Decision: $95 allocated, $25 unallocated. |
+| case_446 | campaign_22 | PASS | Evidence: 13 valid refs <= 2026-07-22; Reasoning: 3 metrics & 1 comparisons verified; Decision: $122 allocated, $54 unallocated. |
+| case_447 | campaign_01 | PASS | Evidence: 20 valid refs <= 2026-01-30; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_448 | campaign_21 | PASS | Evidence: 12 valid refs <= 2026-10-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_449 | campaign_20 | PASS | Evidence: 15 valid refs <= 2026-09-26; Reasoning: 2 metrics & 2 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_450 | campaign_27 | PASS | Evidence: 21 valid refs <= 2026-05-08; Reasoning: 4 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_451 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_452 | campaign_16 | PASS | Evidence: 12 valid refs <= 2026-05-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_453 | campaign_21 | PASS | Evidence: 11 valid refs <= 2026-10-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_454 | campaign_08 | PASS | Evidence: 14 valid refs <= 2026-11-06; Reasoning: 2 metrics & 2 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_455 | campaign_19 | PASS | Evidence: 14 valid refs <= 2026-11-19; Reasoning: 2 metrics & 2 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_456 | campaign_09 | PASS | Evidence: 15 valid refs <= 2026-03-26; Reasoning: 2 metrics & 2 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_457 | campaign_16 | PASS | Evidence: 17 valid refs <= 2026-05-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_458 | campaign_11 | PASS | Evidence: 12 valid refs <= 2026-12-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_459 | campaign_05 | PASS | Evidence: 13 valid refs <= 2026-02-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $110 allocated, $30 unallocated. |
+| case_460 | campaign_26 | PASS | Evidence: 21 valid refs <= 2026-06-20; Reasoning: 4 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_461 | campaign_21 | PASS | Evidence: 11 valid refs <= 2026-10-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_462 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_463 | campaign_20 | PASS | Evidence: 14 valid refs <= 2026-09-24; Reasoning: 3 metrics & 0 comparisons verified; Decision: $97 allocated, $28 unallocated. |
+| case_464 | campaign_02 | PASS | Evidence: 20 valid refs <= 2026-12-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_465 | campaign_08 | PASS | Evidence: 14 valid refs <= 2026-11-04; Reasoning: 3 metrics & 1 comparisons verified; Decision: $145 allocated, $10 unallocated. |
+| case_466 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_467 | campaign_03 | PASS | Evidence: 11 valid refs <= 2026-06-03; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_468 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_469 | campaign_08 | PASS | Evidence: 12 valid refs <= 2026-11-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_470 | campaign_22 | PASS | Evidence: 13 valid refs <= 2026-07-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $0 allocated, $135 unallocated. |
+| case_471 | campaign_07 | PASS | Evidence: 12 valid refs <= 2026-05-16; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_472 | campaign_11 | PASS | Evidence: 14 valid refs <= 2026-12-17; Reasoning: 3 metrics & 0 comparisons verified; Decision: $97 allocated, $28 unallocated. |
+| case_473 | campaign_08 | PASS | Evidence: 11 valid refs <= 2026-11-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $77 allocated, $78 unallocated. |
+| case_474 | campaign_26 | PASS | Evidence: 12 valid refs <= 2026-06-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_477 | campaign_03 | PASS | Evidence: 13 valid refs <= 2026-06-04; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_479 | campaign_25 | PASS | Evidence: 12 valid refs <= 2026-07-17; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_480 | campaign_13 | PASS | Evidence: 11 valid refs <= 2026-04-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_481 | campaign_23 | PASS | Evidence: 11 valid refs <= 2026-10-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_482 | campaign_22 | PASS | Evidence: 12 valid refs <= 2026-07-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $67 allocated, $68 unallocated. |
+| case_483 | campaign_15 | PASS | Evidence: 12 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_484 | campaign_14 | PASS | Evidence: 15 valid refs <= 2026-09-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_485 | campaign_10 | PASS | Evidence: 12 valid refs <= 2026-08-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_486 | campaign_14 | PASS | Evidence: 12 valid refs <= 2026-09-18; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_487 | campaign_01 | PASS | Evidence: 9 valid refs <= 2026-01-27; Reasoning: 2 metrics & 0 comparisons verified; Decision: $60 allocated, $60 unallocated. |
+| case_488 | campaign_17 | PASS | Evidence: 11 valid refs <= 2026-04-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_490 | campaign_17 | PASS | Evidence: 13 valid refs <= 2026-04-22; Reasoning: 3 metrics & 1 comparisons verified; Decision: $163 allocated, $41 unallocated. |
+| case_491 | campaign_28 | PASS | Evidence: 20 valid refs <= 2026-08-28; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_492 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $77 allocated, $78 unallocated. |
+| case_494 | campaign_02 | PASS | Evidence: 12 valid refs <= 2026-12-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_495 | campaign_28 | PASS | Evidence: 11 valid refs <= 2026-08-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_497 | campaign_24 | PASS | Evidence: 11 valid refs <= 2026-02-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_498 | campaign_15 | PASS | Evidence: 9 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $72 allocated, $73 unallocated. |
+| case_499 | campaign_09 | PASS | Evidence: 11 valid refs <= 2026-03-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_500 | campaign_30 | PASS | Evidence: 11 valid refs <= 2026-11-11; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_501 | campaign_14 | PASS | Evidence: 12 valid refs <= 2026-09-18; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_502 | campaign_01 | PASS | Evidence: 12 valid refs <= 2026-01-31; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_503 | campaign_29 | PASS | Evidence: 12 valid refs <= 2026-10-09; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_505 | campaign_25 | PASS | Evidence: 14 valid refs <= 2026-07-15; Reasoning: 3 metrics & 0 comparisons verified; Decision: $110 allocated, $40 unallocated. |
+| case_507 | campaign_08 | PASS | Evidence: 11 valid refs <= 2026-11-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_510 | campaign_28 | PASS | Evidence: 11 valid refs <= 2026-08-29; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_512 | campaign_02 | PASS | Evidence: 14 valid refs <= 2026-12-17; Reasoning: 3 metrics & 0 comparisons verified; Decision: $97 allocated, $28 unallocated. |
+| case_513 | campaign_22 | PASS | Evidence: 13 valid refs <= 2026-07-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_514 | campaign_20 | PASS | Evidence: 11 valid refs <= 2026-09-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_515 | campaign_16 | PASS | Evidence: 11 valid refs <= 2026-05-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_516 | campaign_02 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_517 | campaign_07 | PASS | Evidence: 12 valid refs <= 2026-05-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_518 | campaign_27 | PASS | Evidence: 13 valid refs <= 2026-05-07; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_519 | campaign_05 | PASS | Evidence: 16 valid refs <= 2026-02-21; Reasoning: 3 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_520 | campaign_03 | PASS | Evidence: 13 valid refs <= 2026-06-04; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_521 | campaign_17 | PASS | Evidence: 11 valid refs <= 2026-04-26; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_522 | campaign_20 | PASS | Evidence: 9 valid refs <= 2026-09-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_523 | campaign_19 | PASS | Evidence: 11 valid refs <= 2026-11-17; Reasoning: 2 metrics & 1 comparisons verified; Decision: $105 allocated, $15 unallocated. |
+| case_525 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $70 allocated, $70 unallocated. |
+| case_526 | campaign_21 | PASS | Evidence: 14 valid refs <= 2026-10-15; Reasoning: 3 metrics & 0 comparisons verified; Decision: $100 allocated, $30 unallocated. |
+| case_528 | campaign_21 | PASS | Evidence: 12 valid refs <= 2026-10-17; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_529 | campaign_20 | PASS | Evidence: 14 valid refs <= 2026-09-24; Reasoning: 3 metrics & 0 comparisons verified; Decision: $97 allocated, $28 unallocated. |
+| case_531 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-24; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_532 | campaign_02 | PASS | Evidence: 8 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_533 | campaign_09 | PASS | Evidence: 14 valid refs <= 2026-03-24; Reasoning: 3 metrics & 1 comparisons verified; Decision: $150 allocated, $10 unallocated. |
+| case_534 | campaign_28 | PASS | Evidence: 12 valid refs <= 2026-08-29; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_535 | campaign_14 | PASS | Evidence: 9 valid refs <= 2026-09-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_536 | campaign_23 | PASS | Evidence: 15 valid refs <= 2026-10-23; Reasoning: 2 metrics & 2 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_537 | campaign_12 | PASS | Evidence: 14 valid refs <= 2026-01-14; Reasoning: 3 metrics & 0 comparisons verified; Decision: $100 allocated, $30 unallocated. |
+| case_538 | campaign_04 | PASS | Evidence: 21 valid refs <= 2026-12-12; Reasoning: 4 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_539 | campaign_01 | PASS | Evidence: 12 valid refs <= 2026-01-30; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_541 | campaign_30 | PASS | Evidence: 15 valid refs <= 2026-11-14; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_542 | campaign_23 | PASS | Evidence: 11 valid refs <= 2026-10-25; Reasoning: 2 metrics & 0 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_543 | campaign_19 | PASS | Evidence: 20 valid refs <= 2026-11-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_544 | campaign_25 | PASS | Evidence: 11 valid refs <= 2026-07-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_545 | campaign_21 | PASS | Evidence: 9 valid refs <= 2026-10-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $65 allocated, $65 unallocated. |
+| case_546 | campaign_06 | PASS | Evidence: 14 valid refs <= 2026-03-12; Reasoning: 3 metrics & 0 comparisons verified; Decision: $107 allocated, $38 unallocated. |
+| case_547 | campaign_26 | PASS | Evidence: 21 valid refs <= 2026-06-20; Reasoning: 4 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_548 | campaign_24 | PASS | Evidence: 11 valid refs <= 2026-02-06; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_550 | campaign_02 | PASS | Evidence: 12 valid refs <= 2026-12-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_551 | campaign_29 | PASS | Evidence: 11 valid refs <= 2026-10-10; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_552 | campaign_14 | PASS | Evidence: 14 valid refs <= 2026-09-16; Reasoning: 3 metrics & 0 comparisons verified; Decision: $105 allocated, $35 unallocated. |
+| case_553 | campaign_30 | PASS | Evidence: 11 valid refs <= 2026-11-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_554 | campaign_24 | PASS | Evidence: 11 valid refs <= 2026-02-06; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_555 | campaign_14 | PASS | Evidence: 9 valid refs <= 2026-09-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $70 allocated, $70 unallocated. |
+| case_556 | campaign_06 | PASS | Evidence: 14 valid refs <= 2026-03-12; Reasoning: 3 metrics & 0 comparisons verified; Decision: $107 allocated, $38 unallocated. |
+| case_557 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_559 | campaign_11 | PASS | Evidence: 9 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_561 | campaign_15 | PASS | Evidence: 12 valid refs <= 2026-12-19; Reasoning: 2 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_562 | campaign_12 | PASS | Evidence: 11 valid refs <= 2026-01-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_565 | campaign_28 | PASS | Evidence: 15 valid refs <= 2026-08-28; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_567 | campaign_08 | PASS | Evidence: 11 valid refs <= 2026-11-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_568 | campaign_02 | PASS | Evidence: 9 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_569 | campaign_11 | PASS | Evidence: 8 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_570 | campaign_03 | PASS | Evidence: 14 valid refs <= 2026-06-04; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_571 | campaign_04 | PASS | Evidence: 12 valid refs <= 2026-12-09; Reasoning: 2 metrics & 1 comparisons verified; Decision: $67 allocated, $68 unallocated. |
+| case_572 | campaign_28 | PASS | Evidence: 11 valid refs <= 2026-08-27; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_573 | campaign_24 | PASS | Evidence: 12 valid refs <= 2026-02-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_574 | campaign_07 | PASS | Evidence: 11 valid refs <= 2026-05-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_575 | campaign_07 | PASS | Evidence: 14 valid refs <= 2026-05-14; Reasoning: 3 metrics & 0 comparisons verified; Decision: $110 allocated, $40 unallocated. |
+| case_576 | campaign_13 | PASS | Evidence: 11 valid refs <= 2026-04-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $67 allocated, $68 unallocated. |
+| case_577 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_578 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-21; Reasoning: 2 metrics & 1 comparisons verified; Decision: $70 allocated, $70 unallocated. |
+| case_579 | campaign_05 | PASS | Evidence: 14 valid refs <= 2026-02-20; Reasoning: 2 metrics & 2 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_580 | campaign_18 | PASS | Evidence: 11 valid refs <= 2026-07-05; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_581 | campaign_15 | PASS | Evidence: 11 valid refs <= 2026-12-18; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_582 | campaign_16 | PASS | Evidence: 13 valid refs <= 2026-05-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_584 | campaign_09 | PASS | Evidence: 14 valid refs <= 2026-03-25; Reasoning: 3 metrics & 0 comparisons verified; Decision: $115 allocated, $45 unallocated. |
+| case_585 | campaign_25 | PASS | Evidence: 14 valid refs <= 2026-07-15; Reasoning: 3 metrics & 0 comparisons verified; Decision: $110 allocated, $40 unallocated. |
+| case_586 | campaign_17 | PASS | Evidence: 13 valid refs <= 2026-04-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_587 | campaign_13 | PASS | Evidence: 12 valid refs <= 2026-04-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_588 | campaign_20 | PASS | Evidence: 14 valid refs <= 2026-09-25; Reasoning: 2 metrics & 2 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_589 | campaign_11 | PASS | Evidence: 11 valid refs <= 2026-12-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_590 | campaign_28 | PASS | Evidence: 11 valid refs <= 2026-08-29; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_591 | campaign_26 | PASS | Evidence: 14 valid refs <= 2026-06-18; Reasoning: 3 metrics & 0 comparisons verified; Decision: $112 allocated, $43 unallocated. |
+| case_592 | campaign_17 | PASS | Evidence: 13 valid refs <= 2026-04-22; Reasoning: 3 metrics & 1 comparisons verified; Decision: $147 allocated, $57 unallocated. |
+| case_593 | campaign_30 | PASS | Evidence: 20 valid refs <= 2026-11-14; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_595 | campaign_16 | PASS | Evidence: 12 valid refs <= 2026-05-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_596 | campaign_09 | PASS | Evidence: 15 valid refs <= 2026-03-27; Reasoning: 2 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_597 | campaign_02 | PASS | Evidence: 9 valid refs <= 2026-12-16; Reasoning: 2 metrics & 0 comparisons verified; Decision: $62 allocated, $63 unallocated. |
+| case_598 | campaign_07 | PASS | Evidence: 13 valid refs <= 2026-05-13; Reasoning: 3 metrics & 1 comparisons verified; Decision: $142 allocated, $65 unallocated. |
+| case_599 | campaign_13 | PASS | Evidence: 11 valid refs <= 2026-04-09; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_600 | campaign_14 | PASS | Evidence: 14 valid refs <= 2026-09-15; Reasoning: 3 metrics & 1 comparisons verified; Decision: $130 allocated, $10 unallocated. |
+| case_601 | campaign_03 | PASS | Evidence: 12 valid refs <= 2026-06-06; Reasoning: 2 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_602 | campaign_28 | PASS | Evidence: 20 valid refs <= 2026-08-28; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_603 | campaign_15 | PASS | Evidence: 20 valid refs <= 2026-12-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_604 | campaign_16 | PASS | Evidence: 12 valid refs <= 2026-05-21; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_605 | campaign_15 | PASS | Evidence: 14 valid refs <= 2026-12-17; Reasoning: 3 metrics & 0 comparisons verified; Decision: $107 allocated, $38 unallocated. |
+| case_606 | campaign_11 | PASS | Evidence: 12 valid refs <= 2026-12-20; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_607 | campaign_08 | PASS | Evidence: 12 valid refs <= 2026-11-08; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_608 | campaign_06 | PASS | Evidence: 21 valid refs <= 2026-03-14; Reasoning: 4 metrics & 0 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_609 | campaign_30 | PASS | Evidence: 9 valid refs <= 2026-11-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $65 allocated, $65 unallocated. |
+| case_610 | campaign_26 | PASS | Evidence: 11 valid refs <= 2026-06-19; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_611 | campaign_29 | PASS | Evidence: 21 valid refs <= 2026-10-09; Reasoning: 4 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_612 | campaign_06 | PASS | Evidence: 16 valid refs <= 2026-03-13; Reasoning: 2 metrics & 2 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_613 | campaign_24 | PASS | Evidence: 12 valid refs <= 2026-02-07; Reasoning: 2 metrics & 1 comparisons verified; Decision: $145 allocated, $0 unallocated. |
+| case_614 | campaign_04 | PASS | Evidence: 13 valid refs <= 2026-12-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $135 allocated, $0 unallocated. |
+| case_617 | campaign_20 | PASS | Evidence: 11 valid refs <= 2026-09-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $125 allocated, $0 unallocated. |
+| case_618 | campaign_09 | PASS | Evidence: 14 valid refs <= 2026-03-24; Reasoning: 3 metrics & 1 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_619 | campaign_18 | PASS | Evidence: 9 valid refs <= 2026-07-01; Reasoning: 2 metrics & 0 comparisons verified; Decision: $80 allocated, $80 unallocated. |
+| case_620 | campaign_14 | PASS | Evidence: 14 valid refs <= 2026-09-16; Reasoning: 3 metrics & 0 comparisons verified; Decision: $105 allocated, $35 unallocated. |
+| case_621 | campaign_19 | PASS | Evidence: 9 valid refs <= 2026-11-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_622 | campaign_21 | PASS | Evidence: 11 valid refs <= 2026-10-15; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_624 | campaign_25 | PASS | Evidence: 20 valid refs <= 2026-07-17; Reasoning: 2 metrics & 0 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_625 | campaign_17 | PASS | Evidence: 13 valid refs <= 2026-04-24; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_626 | campaign_18 | PASS | Evidence: 13 valid refs <= 2026-07-03; Reasoning: 2 metrics & 0 comparisons verified; Decision: $160 allocated, $0 unallocated. |
+| case_627 | campaign_30 | PASS | Evidence: 16 valid refs <= 2026-11-13; Reasoning: 2 metrics & 2 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_628 | campaign_18 | PASS | Evidence: 14 valid refs <= 2026-07-01; Reasoning: 3 metrics & 1 comparisons verified; Decision: $150 allocated, $10 unallocated. |
+| case_629 | campaign_17 | PASS | Evidence: 11 valid refs <= 2026-04-23; Reasoning: 2 metrics & 0 comparisons verified; Decision: $77 allocated, $78 unallocated. |
+| case_631 | campaign_21 | PASS | Evidence: 14 valid refs <= 2026-10-14; Reasoning: 3 metrics & 1 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_632 | campaign_17 | PASS | Evidence: 12 valid refs <= 2026-04-25; Reasoning: 2 metrics & 1 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_634 | campaign_08 | PASS | Evidence: 9 valid refs <= 2026-11-04; Reasoning: 2 metrics & 0 comparisons verified; Decision: $155 allocated, $0 unallocated. |
+| case_635 | campaign_30 | PASS | Evidence: 9 valid refs <= 2026-11-11; Reasoning: 2 metrics & 0 comparisons verified; Decision: $130 allocated, $0 unallocated. |
+| case_638 | campaign_16 | PASS | Evidence: 15 valid refs <= 2026-05-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_639 | campaign_16 | PASS | Evidence: 15 valid refs <= 2026-05-22; Reasoning: 2 metrics & 1 comparisons verified; Decision: $150 allocated, $0 unallocated. |
+| case_640 | campaign_19 | PASS | Evidence: 12 valid refs <= 2026-11-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_641 | campaign_19 | PASS | Evidence: 12 valid refs <= 2026-11-20; Reasoning: 2 metrics & 1 comparisons verified; Decision: $120 allocated, $0 unallocated. |
+| case_642 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-24; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |
+| case_643 | campaign_23 | PASS | Evidence: 12 valid refs <= 2026-10-24; Reasoning: 2 metrics & 1 comparisons verified; Decision: $140 allocated, $0 unallocated. |

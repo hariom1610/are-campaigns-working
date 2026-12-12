@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_113",
       "element": "cta",
-      "reference": "null",
-      "proposed_change": "Add an explicit CTA such as 'Verify and Publish Your First Project' to align with the qualification criteria.",
-      "reason": "The current ad lacks a CTA, which likely contributes to the zero qualifying outcomes despite a spend of $383.05.",
+      "reference": "cta: null",
+      "proposed_change": "Add a direct CTA such as 'Build and Publish Your First Project' to clarify the required workflow for the user.",
+      "reason": "ad_113 currently lacks a CTA, which likely contributes to the qualifying_outcomes count remaining at 0 despite $383.05 in spend.",
       "source_id": "ad_113"
     }
   ],
@@ -89,17 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_113 (Updated with explicit CTA)",
-        "ad_113 (Control with no CTA)"
+        "ad_113 (Updated with clear CTA)",
+        "ad_114 (Baseline with existing workflow messaging)"
       ],
       "varied": [
-        "cta"
+        "Call-to-Action implementation"
       ],
       "held_fixed": [
-        "ad_copy",
-        "visual_summary"
+        "Visual summary content",
+        "Targeting scope (scope_381)",
+        "Primary brand messaging"
       ],
-      "decision_rule": "Proceed with the test only if ad_113 maintains a post_publish_verification_failure_rate <= 10.0% while achieving a lower cost_per_outcome than current performance."
+      "decision_rule": "The test proceeds only if the qualifying_outcomes for ad_113 remain zero; the primary objective is to minimize cost_per_outcome while maintaining a post_publish_verification_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +153,5 @@
       "detail": "ad_113 ran in scope_382 on 2026-01-11 and spent $191.55."
     }
   ],
-  "rationale": "Ad_113 currently has zero qualifying outcomes despite $383.05 in spend and a confirmed secondary metric of 7.41%. Because the qualifying project count is zero, a follow-up test for ad_113 is permitted under the account notes. Ad_114 should remain the primary focus as it has achieved 50 qualifying outcomes at a cost_per_outcome of 9.1."
+  "rationale": "Ad_113 has recorded zero qualifying outcomes despite $383.05 in spend, while ad_114 has successfully generated 50 outcomes at a primary_value of 9.1. Since ad_113's secondary_value is 7.41 (well within the 10.0% failure limit), we can commit to a follow-up test for ad_113 provided the project count remains at zero, allowing for a controlled comparison against the high-performing ad_114."
 }

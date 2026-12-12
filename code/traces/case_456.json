@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_195",
       "element": "video_segment",
-      "reference": "00:00–00:01",
-      "proposed_change": "Test a variation of the intro segment (00:00-00:01) against the remainder of the video to isolate the impact of the initial pain-point framing.",
-      "reason": "Ad_195 outperformed ad_194 with a lower CPO ($8.34 vs $11.24) while maintaining a return rate of 6.56%, well below the 10.0% limit; isolating the intro allows for testing if the specific complaint about sharing photos is the primary conversion driver.",
+      "reference": "00:01–00:03 (video-segment_529)",
+      "proposed_change": "Extend the duration of the Quick Share demonstration segment to isolate its impact on conversion lift.",
+      "reason": "ad_195 achieved a superior CPO of $8.34 compared to ad_194's $11.24 while maintaining a return rate of 6.56%, well under the 10.0% limit.",
       "source_id": "ab-test_456"
     }
   ],
@@ -104,21 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Original ad_195 intro (00:00-00:01)",
-        "Variation of intro segment focusing on the social-utility benefit rather than the photo-sharing complaint"
+        "Original ad_195 cut (current version)",
+        "Modified ad_195 with extended Quick Share demonstration segment"
       ],
       "varied": [
-        "Intro segment narrative focus"
+        "Duration of product demonstration segment (video-segment_529)"
       ],
       "held_fixed": [
+        "Approved cue",
         "Audience",
         "Placement",
         "Offer",
         "Destination",
-        "CTA (Learn More)",
-        "Remaining video segments (00:01-00:05)"
+        "CTA"
       ],
-      "decision_rule": "Select the arm with the lowest cost_per_outcome that maintains an eligible_fold8_return_rate <= 10.0%."
+      "decision_rule": "Select variant with lowest cost_per_outcome provided return rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -183,5 +183,5 @@
       "detail": "Video segment 00:09–00:10 had 91 CTA clicks."
     }
   ],
-  "rationale": "Ad_195 is the selected creative for rollout because it achieved 93 outcomes at a $8.34 CPO, significantly outperforming ad_194's $11.24 CPO, while remaining within the secondary 10.0% return rate limit at 6.56%. The team can utilize the observed $2.90 per outcome cost efficiency gap between the two variants. A follow-up test will isolate the opening segment (00:00–00:01) of ad_195 to determine if the specific man-complaining visual is the definitive driver of the observed lift."
+  "rationale": "Ad_195 is the selected creative for rollout because it achieved 93 outcomes at a CPO of $8.34, outperforming ad_194's 69 outcomes at $11.24. Both variants met the 10.0% secondary metric limit, with ad_195 showing a 6.56% return rate and ad_194 showing 7.46%. The team can use the efficiency gain identified in ab-test_456 to justify the continued investment of the $160.00 daily budget into ad_195."
 }

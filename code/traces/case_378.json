@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change"
+        "This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The ad has no CTA label. Added an opening line to the existing ad copy."
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12"
       ],
       "finding": "arm_01 (ad_102, delivery_657): $637.14 spend, 78 outcomes (CPO $8.17), paid_pickup_cancellation_rate 6.6% (35/530, PASS); arm_02 (ad_175, delivery_658): $637.14 spend, 162 outcomes (CPO $3.93), paid_pickup_cancellation_rate 7.41% (40/540, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

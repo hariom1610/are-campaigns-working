@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_28",
       "element": "ad_copy",
       "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan.",
-      "proposed_change": "Update copy to specifically highlight 'Same phones. New plan.' as seen in high-performing ad_29 to improve clarity of the offer.",
-      "reason": "ad_28 currently has zero qualifying outcomes, whereas ad_29 has demonstrated success with 60 outcomes at a $10.26 cost-per-outcome.",
+      "proposed_change": "Update copy to specifically include the $25/mo per line pricing incentive currently missing from ad_28 but present in ad_29.",
+      "reason": "ad_28 has zero qualifying outcomes, whereas ad_29, which features the price point, has achieved 60 qualifying outcomes.",
       "source_id": "ad_28"
     }
   ],
@@ -89,18 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Existing ad_28 messaging",
-        "Modified ad_28 messaging emphasizing 'Same phones. New plan.' and 'Learn More' CTA"
+        "ad_28 with price incentive inclusion",
+        "ad_29 (current best performer)"
       ],
       "varied": [
-        "ad_copy",
-        "cta"
+        "ad_copy pricing details"
       ],
       "held_fixed": [
-        "Targeting scope_517",
-        "Offer price point of $25/mo per line"
+        "cta",
+        "scope_517 targeting",
+        "brand"
       ],
-      "decision_rule": "Prioritize ad_28 revision to reach qualifying outcomes while maintaining the transfer failure rate below the 10.0% threshold."
+      "decision_rule": "Select variant that achieves lower cost_per_outcome while maintaining a transfer failure rate of <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +153,5 @@
       "detail": "ad_28 ran in scope_518 on 2026-02-16 and spent $259.3."
     }
   ],
-  "rationale": "Ad_28 shows zero qualifying outcomes and a secondary metric of 7.87%, which is within the 10.0% failure rate limit. A follow-up test is recommended as the current cohort count for ad_28 is zero, while ad_29 has successfully achieved 60 qualifying outcomes at $10.26 per outcome."
+  "rationale": "Ad_28 currently shows zero qualifying outcomes and a pending primary status, failing to meet the conversion threshold. Since ad_29 has confirmed 60 outcomes with a 7.55% transfer failure rate, we can proceed with a follow-up test for ad_28 only if the settled count remains at zero. The commitment is restricted by the secondary metric limit of 10.0% failure rate, which both ads are currently meeting."
 }

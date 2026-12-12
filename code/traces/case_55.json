@@ -80,7 +80,7 @@
       "element": "cta",
       "reference": "Learn more",
       "proposed_change": "Change CTA from 'Learn more' to 'Download'",
-      "reason": "Current CTA is vague; changing to 'Download' aligns with the primary objective of confirmed AI factory guide downloads as demonstrated by the success of ad_47.",
+      "reason": "The current ad 'ad_46' has zero qualifying outcomes for guide downloads, whereas 'ad_47' using the 'Download' CTA achieved 60 outcomes.",
       "source_id": "ad_46"
     }
   ],
@@ -89,18 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_46 (Revised with 'Download' CTA)",
-        "ad_47 (Current version with 'Download' CTA)"
+        "ad_46 with 'Learn more' CTA",
+        "ad_46 with 'Download' CTA"
       ],
       "varied": [
+        "cta"
+      ],
+      "held_fixed": [
         "ad_copy",
         "visual_summary"
       ],
-      "held_fixed": [
-        "CTA",
-        "scope_id"
-      ],
-      "decision_rule": "Prioritize the creative that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate below or equal to 8.0%."
+      "decision_rule": "The test is recommended because ad_46 has a settled outcome count of zero. We will proceed if the secondary metric failed_guide_delivery_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +152,5 @@
       "detail": "ad_46 ran in scope_339 on 2026-07-28 and spent $133.45."
     }
   ],
-  "rationale": "Ad_46 currently has zero qualifying outcomes despite $266.90 in spend, meeting the requirement to trigger a follow-up test. Ad_47 is confirmed at a cost of 5.28 per outcome with a 5.31% failed delivery rate, validating the feasibility of the campaign objective. We commit to testing a CTA revision on ad_46 to align with the successful conversion path identified in ad_47."
+  "rationale": "Ad_46 currently shows zero qualifying outcomes and an unavailable primary status, meeting the account note condition for a follow-up test. We can commit $60 in unallocated budget to this test while maintaining the current secondary metric of 5.52% for ad_46, which is well within the 8.0% limit."
 }

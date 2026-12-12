@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_75",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Change CTA to 'Book Now' to mirror the high-performing conversion path of ad_76.",
-      "reason": "ad_76 generated more actionable intent for test drives despite a higher cost per outcome, suggesting the direct booking CTA is more effective for this objective.",
+      "proposed_change": "Update CTA from 'Learn More' to 'Book Now'",
+      "reason": "ad_76's 'Book Now' CTA performs better for driving test drives, suggesting a move to transactional language.",
       "source_id": "ad_76"
     }
   ],
@@ -89,19 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Ad copy featuring general product awareness (ad_75)",
-        "Ad copy featuring specific fleet-owner call-to-action (ad_76)"
+        "ad_75 with 'Learn More' CTA",
+        "ad_75 with 'Book Now' CTA"
       ],
       "varied": [
-        "ad_copy",
         "cta"
       ],
       "held_fixed": [
-        "visual_style",
-        "target_audience_segment",
-        "budget"
+        "ad_copy",
+        "visual_summary"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a dealer_no_show_rate <= 18.0%."
+      "decision_rule": "Select variant minimizing cost_per_outcome while maintaining dealer_no_show_rate <= 18.0%."
     }
   ],
   "evidence_refs": [
@@ -154,5 +152,5 @@
       "detail": "Referenced delivery delivery_2211 (ad_78) on 2026-04-15, spend $85.0, 9000 impressions, 270 clicks."
     }
   ],
-  "rationale": "Ford Pro UK cannot be used to set benchmarks here because the eligible candidates are currently Renault Kangoo E-Tech specific with ad_75 at a cost per outcome of 5.01 USD and ad_76 at 6.83 USD. Both variants currently meet the secondary metric limit of <= 18.0% dealer no-show rate, with ad_75 at 14.29% and ad_76 at 14.06%. Future spend should prioritize ad_75 for cost efficiency while utilizing the 'Book Now' CTA learning from ad_76 to drive attended test drive outcomes."
+  "rationale": "Ford Pro UK cannot be used for this target as the current data for Kangoo E-Tech shows ad_75 achieves a cost per outcome of 5.01 USD and ad_76 achieves 6.83 USD, with both maintaining a no-show rate below the 18.0% limit. Based on delivery_2211, spend of 600.88 USD remains feasible as it successfully produced 120 outcomes for ad_75 within scope_1261. The primary focus should remain on the 18.0% secondary limit to ensure efficient test drive conversion."
 }

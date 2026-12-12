@@ -108,9 +108,9 @@
     {
       "ad_variant_id": "ad_42",
       "element": "video_segments",
-      "reference": "visual_summary - man complaining about photo sharing",
-      "proposed_change": "Incorporate a direct demonstration of the Galaxy Z Fold8 workflow at the start of the video, shifting focus from the user's frustration to the technical workflow solution.",
-      "reason": "Testing whether showing the exact workflow earlier changes qualified orders directly addresses the draft creative question while optimizing for the primary cost_per_outcome objective.",
+      "reference": "visual_summary - 'The video opens with a man complaining... Samsung presents the Galaxy Z Fold8 with Quick Share'",
+      "proposed_change": "Insert a 5-second workflow graphic demonstrating the specific RCS/Quick Share message migration process immediately following the initial complaint.",
+      "reason": "The draft question hypothesizes that showing the exact workflow earlier changes qualified orders, which is critical for ad_42 to improve its 6.79 cost_per_outcome.",
       "source_id": "ad_42"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Current ad_42 workflow visual flow",
-        "Test: Accelerated workflow demonstration starting at the video's opening"
+        "Original ad_42 creative showing Quick Share functionality in the second act.",
+        "Modified ad_42 creative showing workflow/migration mechanics in the first act."
       ],
       "varied": [
         "Sequence of workflow demonstration"
       ],
       "held_fixed": [
-        "Ad copy",
+        "Ad copy text",
         "CTA",
-        "Core product messaging"
+        "Targeting scope (scope_1443)"
       ],
-      "decision_rule": "Prioritize the variation that achieves the lowest cost_per_outcome while maintaining an eligible_fold8_return_rate <= 10.0%."
+      "decision_rule": "Select the creative variant that achieves the lowest cost_per_outcome while maintaining an eligible_fold8_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +191,5 @@
       "detail": "ad_42 ran in Texas on 2026-03-13 and spent $1121.01."
     }
   ],
-  "rationale": "The current rollout allocates $60 to scope_1442 and $90 to scope_1443, with $10 unallocated. Ad_41 currently meets performance limits (primary 4.63, secondary 5.56%), whereas ad_45 is excluded due to a failing secondary return rate of 15.0%. The proposed creative test should not affect today's $160 spend as the test is currently awaiting approval."
+  "rationale": "The current budget allocation for March 24, 2026, is $60 for scope_1442 (ad_41) and $90 for scope_1443 (ad_42), leaving $10 unallocated. Ad_42 is currently performing within the secondary metric threshold (6.67% return rate) and has a lower primary value of 6.79 compared to ad_45 (which failed the 10.0% limit at 15.0%). Testing the workflow timing in ad_42 is recommended to optimize the primary cost_per_outcome while safeguarding the return rate."
 }

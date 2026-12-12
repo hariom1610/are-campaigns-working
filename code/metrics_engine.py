@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
@@ -10,6 +11,12 @@ from typing import Any
 
 from data_loader import DatasetStore, is_partial_window_definition
 from request_parser import ParsedRequest
+
+
+_AD_LIMIT_CONTRIB_RE = re.compile(
+    r"contribution\s+(?:is\s+)?\$(\d+(?:\.\d+)?)\s+per\s+qualifying",
+    re.IGNORECASE,
+)
 
 
 def check_operator(value: float, operator: str, limit: float) -> bool:
@@ -138,6 +145,9 @@ def evaluate_candidates(
                 q_outcomes = total_outcomes
                 p_status = "confirmed"
 
+            # Resolve active ad_limits early (reported_on <= as_of AND effective_on <= as_of)
+            ad_lim = store.get_ad_limit(sid, ad_id, req.as_of)
+
             # 2. Compute primary metric
             p_unit = "USD" if req.objective in ("cost_per_outcome", "net_value") else "count"
             p_val: float | None = None
@@ -156,9 +166,19 @@ def evaluate_candidates(
                     if total_spend > 0:
                         eff_score = q_outcomes / total_spend
                 elif req.objective == "net_value":
-                    unit_val = req.per_ad_contribution_usd.get(
-                        ad_id, req.outcome_value_usd if req.outcome_value_usd is not None else 0.0
-                    )
+                    ad_lim_contrib: float | None = None
+                    if ad_lim and ad_lim.get("reason"):
+                        contrib_m = _AD_LIMIT_CONTRIB_RE.search(ad_lim["reason"])
+                        if contrib_m:
+                            ad_lim_contrib = float(contrib_m.group(1))
+                    if ad_id in req.per_ad_contribution_usd:
+                        unit_val = req.per_ad_contribution_usd[ad_id]
+                    elif ad_lim_contrib is not None:
+                        unit_val = ad_lim_contrib
+                    elif req.outcome_value_usd is not None:
+                        unit_val = req.outcome_value_usd
+                    else:
+                        unit_val = 0.0
                     net_unit = unit_val - req.incentive_cost_usd
                     if req.is_full_budget_reservation and total_spend > 0:
                         proj_outcomes = math.floor(req.budget_usd * (q_outcomes / total_spend))
@@ -255,8 +275,7 @@ def evaluate_candidates(
                     s_status = "confirmed"
                     meets = check_operator(raw_pct, req.secondary_operator, req.secondary_limit_pct)
 
-            # 4. Resolve ad_limits (reported_on <= as_of AND effective_on <= as_of)
-            ad_lim = store.get_ad_limit(sid, ad_id, req.as_of)
+            # 4. Resolve ad_limits caps and citations (active limit already fetched above)
             lim_spend = ad_lim["max_spend_usd"] if ad_lim else None
             lim_cap = ad_lim["remaining_capacity"] if ad_lim else None
             if ad_lim:

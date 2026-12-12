@@ -86,8 +86,8 @@
       "ad_variant_id": "ad_85",
       "element": "ad_copy",
       "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
-      "proposed_change": "Explicitly include a 'check your area's PIN-code eligibility before checkout' call-to-action in the copy.",
-      "reason": "Directly addresses the draft question by testing if clarifying PIN-code eligibility before the click reduces delivery mismatches.",
+      "proposed_change": "Update copy to 'Verify your PIN code eligibility before checkout to ensure seamless delivery for your first-order discount.'",
+      "reason": "Explicitly instructing users to verify PIN-code eligibility before clicking may reduce mismatched clicks and improve conversion quality.",
       "source_id": "ad_85"
     }
   ],
@@ -96,18 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Standard first-order offer messaging",
-        "Offer messaging emphasizing upfront PIN-code delivery eligibility verification"
+        "Existing ad copy without explicit PIN-code verification prompt",
+        "Modified ad copy including a direct prompt to verify PIN-code eligibility"
       ],
       "varied": [
         "ad_copy"
       ],
       "held_fixed": [
-        "CTA",
+        "cta",
         "visual_summary",
-        "audience targeting"
+        "target audience"
       ],
-      "decision_rule": "Select the variant with lower first_order_delivery_failure_rate while maintaining a cost_per_outcome below the current average of $2.36."
+      "decision_rule": "Prioritize the variant with the lower cost_per_outcome, provided the first_order_delivery_failure_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -156,5 +156,5 @@
       "detail": "ad_86 ran in Pune on 2026-03-20 and spent $456.88."
     }
   ],
-  "rationale": "The client has $0 remaining for next week's budget because the full $120 shared cap effective on 2026-11-16 is already exhausted by the $70 allocation for ad_85 and $50 for ad_86. To address the PIN-code eligibility question, ad_85 and ad_86 should be compared by modifying the copy to explicitly prompt eligibility checks, ensuring the first_order_delivery_failure_rate remains under the 10.0% threshold."
+  "rationale": "With the shared cap reduced from $128 on 2026-11-10 to $120 on 2026-11-16, there are $0 remaining for next week's budget as the current allocation matches the $120 limit. Both ad_85 and ad_86 are performing well under the 10.0% failure rate limit, with secondary values of 7.97% and 7.79% respectively. The proposed test directly addresses the drafting question regarding PIN-code eligibility to potentially optimize click-to-order conversion quality."
 }

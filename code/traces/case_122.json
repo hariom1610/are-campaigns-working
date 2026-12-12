@@ -108,9 +108,9 @@
     {
       "ad_variant_id": "ad_102",
       "element": "visual_summary",
-      "reference": "stylized advertisement featuring two polaroid-style photos of Tiramisu milk tea",
-      "proposed_change": "Increase the scale of the Da Hong Pao oolong tiramisu drink within the polaroid frame to occupy 70% of the visual field.",
-      "reason": "Testing whether a larger product crop improves pickup conversions while maintaining a cancellation rate below the 8.0% threshold.",
+      "reference": "polaroid-style photos set against a light background with handwritten notes",
+      "proposed_change": "Increase the scale of the Da Hong Pao tea cup within the frame to occupy 60% of the visual space.",
+      "reason": "Testing whether a larger product crop improves the order rate for the Da Hong Pao tiramisu drink compared to current stylization.",
       "source_id": "ad_102"
     }
   ],
@@ -119,19 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Standard crop of Da Hong Pao oolong tiramisu beverage visuals",
-        "Enlarged product crop of Da Hong Pao oolong tiramisu beverage visuals"
+        "Standard crop of Da Hong Pao tiramisu drink",
+        "Larger product crop of Da Hong Pao tiramisu drink"
       ],
       "varied": [
-        "Product visual scale/crop"
+        "Visual product scale"
       ],
       "held_fixed": [
-        "Ad copy",
-        "Call to action",
-        "Brand aesthetic",
-        "Background elements"
+        "Ad copy text",
+        "Targeting scope"
       ],
-      "decision_rule": "Switch to the enlarged crop if primary cost_per_outcome is lower than the standard crop and the paid_pickup_cancellation_rate remains <= 8.0%.",
+      "decision_rule": "Select the variant with the lower cost_per_outcome, provided the paid_pickup_cancellation_rate remains <= 8.0%.",
       "estimated_cost_usd": 54,
       "available_for_test_usd": 37,
       "fits_budget": false
@@ -191,5 +189,5 @@
       "detail": "ad_101 ran in Orange County on 2026-07-11 and spent $106.0."
     }
   ],
-  "rationale": "The total budget of $176.00 is fully committed to locked allocations ($68 + $71) and the remaining $37, which is insufficient for the $54 estimated test cost. While current ad_102 performance shows a 4.17% cancellation rate meeting the limit, the $37 balance is insufficient to meet the $27 per arm ($54 total) requirement for a valid test comparison. Therefore, the budget does not currently support the proposed test."
+  "rationale": "The total budget of $176.0 is fully exhausted by the $139 in rollout allocations ($68 for ad_102, $71 for ad_101) and the $37 unallocated balance. A test requiring $54 is currently unfeasible given the $37 available balance, falling short of the $27 per arm minimum. Deployment for the rollout is supported, but the proposed product crop test requires additional funding beyond the $176 budget limit."
 }

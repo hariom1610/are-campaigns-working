@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_102",
       "element": "visual_summary",
       "reference": "two polaroid-style photos set against a light background with handwritten notes",
-      "proposed_change": "Incorporate the 'earthy, creamy, and indulgent' descriptive text style from ad_101 into the polaroid handwritten notes of ad_102.",
-      "reason": "ad_101's focus on flavor profile descriptions provides depth that complements the aesthetic visual of ad_102, likely improving engagement for the featured drink.",
+      "proposed_change": "Incorporate a cross-sectional layer visualization of the tiramisu drink similar to ad_101",
+      "reason": "Ad_101 outperformed ad_102 in qualifying outcomes (152 vs 120), suggesting the detailed layer breakdown in ad_101's visual is more effective at driving conversions than the polaroid format.",
       "source_id": "ad_101"
     }
   ],
@@ -89,18 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_102 current visual layout (polaroid style)",
-        "ad_102 with added flavor profile descriptive text"
+        "Variation with detailed layer breakdown visualization",
+        "Variation with lifestyle-oriented polaroid photography"
       ],
       "varied": [
-        "visual_summary_text_overlay"
+        "visual_summary_style"
       ],
       "held_fixed": [
         "ad_copy",
-        "cta",
-        "budget_usd"
+        "brand"
       ],
-      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a paid_pickup_cancellation_rate <= 8.0%."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a paid_pickup_cancellation_rate below 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +152,5 @@
       "detail": "ad_101 ran in scope_1165 on 2026-06-17 and spent $702.32."
     }
   ],
-  "rationale": "Gong cha Vietnam cannot be used as an engagement target because all current data is specific to CHAGEE, which demonstrated superior performance with ad_102 at a primary_value of 3.92 compared to 4.97 for ad_101. Given ad_102 meets the secondary limit with a cancellation rate of 4.35%, it is efficient to maintain the $135.0 budget allocation for this variant. Fulfilled paid orders for featured tiramisu drinks remain cost-effective under this current scope."
+  "rationale": "Gong cha Vietnam cannot be used as a direct engagement benchmark because the current campaign is strictly constrained to CHAGEE brand assets. Ad_102 delivered 152 outcomes at a cost of 3.92, whereas ad_101 delivered 120 outcomes at a cost of 4.97, meaning spend is most efficient when directed toward the high-performing ad_102 variant. Both variants currently meet the secondary metric requirement with cancellation rates under the 8.0% threshold."
 }

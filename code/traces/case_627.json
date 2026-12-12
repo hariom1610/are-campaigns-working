@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_203",
-      "element": "video_segments",
-      "reference": "00:09–00:10",
-      "proposed_change": "Extend the duration of the segment showing the 'New automation' button click and form setup by 1 second.",
-      "reason": "Segment 00:09–00:10 in ad_203 generated the highest cta_clicks (50) in the test, suggesting high viewer interest in the setup UI.",
-      "source_id": "ab-test_627"
+      "element": "video_segment_timing",
+      "reference": "00:09–00:10 (segment_report_id: video-segment_577)",
+      "proposed_change": "Extend the duration of the high-performing segment (00:09-00:10) by 0.5 seconds by reducing the subsequent static segment",
+      "reason": "This segment currently yields the highest engagement within ad_203 (50 clicks), and focusing on this visual anchor will likely improve the CPO of $6.55.",
+      "source_id": "video-segment_577"
     }
   ],
   "comparisons": [
@@ -104,20 +104,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_202 featuring initial setup demonstration",
-        "ad_203 featuring extended automation feature showcase"
+        "Original ad_203 creative structure",
+        "ad_203 with extended high-performing 00:09-00:10 visual segment"
       ],
       "varied": [
-        "video_segment_timing"
+        "video_segment_duration"
       ],
       "held_fixed": [
+        "ad_copy",
+        "cta",
         "audience",
-        "placement",
-        "offer",
-        "destination",
-        "CTA"
+        "destination"
       ],
-      "decision_rule": "Select variant with lower CPO provided workflow_verification_failure_rate is <= 12.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the workflow_verification_failure_rate remains below 12.0%."
     }
   ],
   "evidence_refs": [
@@ -186,5 +185,5 @@
       "detail": "Video segment 00:09–00:10 had 50 CTA clicks."
     }
   ],
-  "rationale": "The completed comparison (ab-test_627) identified ad_203 as the superior variant with a CPO of $6.55 versus $8.92 for ad_202, both meeting the secondary requirement of < 12% failure rate. Ad_203 is confirmed as the rollout-ready creative and can be deployed today with its current segments, specifically focusing on the 00:09–00:10 window that drove 50 clicks. The proposed A/B test will isolate segment timing to optimize engagement while keeping all other brand elements fixed."
+  "rationale": "The completed comparison (ab-test_627) identified ad_203 as the superior performer with a CPO of $6.55 compared to $8.92 for ad_202, both meeting the secondary failure rate limit of 12.0%. Ad_203 is finalized for the $130 budget allocation under case_627 to maximize qualifying outcomes. The next test focuses on extending the high-conversion visual window identified in video-segment_577 (00:09–00:10) to further optimize engagement."
 }

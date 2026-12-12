@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_28",
       "element": "ad_copy",
       "reference": "Bring four eligible phones",
-      "proposed_change": "Update to 'Bring two or more eligible phones to see if your household qualifies'",
-      "reason": "Directly addresses interest from households with fewer than four lines to qualify them earlier in the conversion funnel.",
+      "proposed_change": "Update to 'Bring your eligible phones to see if your household qualifies for the AT&T unlimited plan.'",
+      "reason": "Reduces the barrier to entry by removing the 'four' line requirement as an upfront constraint, encouraging households with fewer devices to click through.",
       "source_id": "ad_28"
     }
   ],
@@ -119,17 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Copy highlighting 4-line requirement",
-        "Copy highlighting 2+ line eligibility"
+        "Control: Copy specifying four lines required",
+        "Test: Copy focusing on household eligibility without specifying line count"
       ],
       "varied": [
         "ad_copy"
       ],
       "held_fixed": [
-        "CTA",
-        "Visual theme"
+        "cta",
+        "visual_summary"
       ],
-      "decision_rule": "Select variant with lowest cost_per_outcome provided number_transfer_failure_rate is <= 10.0%.",
+      "decision_rule": "Adopt the test variant if primary cost_per_outcome is lower and secondary number_transfer_failure_rate is <= 10.0%.",
       "estimated_cost_usd": 64,
       "available_for_test_usd": 44,
       "fits_budget": false
@@ -189,5 +189,5 @@
       "detail": "ad_29 ran in Houston on 2026-02-27 and spent $93.0."
     }
   ],
-  "rationale": "The total budget of $215 is fully committed to locked allocations ($171) and a remaining balance of $44, which is insufficient for the $64 estimated test cost. While ad_28 and ad_29 (scope_302) meet the 10% transfer failure rate limit, the current test budget of $44 does not reach the $64 needed for a valid test or the $32 per arm minimum required for statistical comparison. Therefore, no rollout can be supported until the $44 balance is increased or test costs are reduced."
+  "rationale": "The current budget of $215.00 allocates $171.00 to rollouts, leaving $44.00 available, which satisfies the $32.00 minimum per arm requirement for a comparison. However, the estimated test cost of $64.00 exceeds the $44.00 unallocated balance, meaning the test is not feasible under the current budget constraints despite the potential to qualify households earlier."
 }

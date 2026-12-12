@@ -1,3 +1,4 @@
 # Optional for hybrid LLM/multimodal synthesis (deterministic fallback runs with stdlib only)
 google-genai>=1.0.0
 pillow>=11.0.0
+python-dotenv>=1.0.0

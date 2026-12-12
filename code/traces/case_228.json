@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_199",
-      "element": "video_segment",
-      "reference": "00:01–00:03 (video-segment_553)",
-      "proposed_change": "Extend the duration of video-segment_553 by 1 second while maintaining the shift management callout.",
-      "reason": "Segment 553 captured the highest relative engagement for ad_199; extending it allows more time for the CTA/messaging to land.",
+      "element": "video_segment_00:01-00:03",
+      "reference": "00:01–00:03",
+      "proposed_change": "Introduce a direct CTA overlay within the 00:01-00:03 segment to capitalize on the 66 clicks observed.",
+      "reason": "ad_199 outperformed ad_198 with a lower CPO of $15.13 vs $20.56, and segment 00:01-00:03 shows the highest relative engagement for this variant.",
       "source_id": "ad_199"
     }
   ],
@@ -104,21 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_199 (Original segment timing 00:01–00:03)",
-        "ad_199 (Extended segment timing 00:01–00:04)"
+        "ad_199 original cut",
+        "ad_199 with 00:01-00:03 CTA overlay"
       ],
       "varied": [
-        "video_segment_duration"
+        "CTA overlay presence"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "offer",
-        "destination",
-        "cta",
-        "brand_copy"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "Ad copy"
       ],
-      "decision_rule": "Prioritize arm with lowest cost_per_outcome provided post_publish_verification_failure_rate remains <= 10.0%."
+      "decision_rule": "Select the variant with lower CPO provided the post_publish_verification_failure_rate remains below 10.0%."
     }
   ],
   "evidence_refs": [
@@ -183,5 +182,5 @@
       "detail": "Video segment 00:07–00:09 had 112 CTA clicks."
     }
   ],
-  "rationale": "Ad_199 outperformed ad_198 with a $15.13 CPO versus $20.56, while maintaining a safe 6.45% verification failure rate. Based on ab-test_228, ad_199 is the designated rollout-ready creative for today. The proposed test isolates the impact of segment duration to further optimize efficiency."
+  "rationale": "Ad_199 is the superior creative, achieving 53 outcomes at a $15.13 CPO compared to ad_198's 39 outcomes at $20.56. Both ads successfully met the verification failure rate limit of 10.0%, with ad_199 recording 6.45% and ad_198 recording 7.35%. Based on the performance readout, ad_199 is cleared for immediate rollout, with an A/B test proposed to isolate the impact of a CTA overlay in the highest-engagement video segment."
 }

@@ -106,12 +106,12 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_117",
-      "element": "visual",
-      "reference": "The video opens with two sisters dancing in an airport",
-      "proposed_change": "Replace the opening airport dancing sequence with a close-up demonstration of the Soundgear Clips being placed on the ear.",
-      "reason": "This directly addresses the creative research question regarding ear fit while maintaining the 'fun and adventurous' context implied by the use case.",
-      "source_id": "ad_117"
+      "ad_variant_id": "ad_118",
+      "element": "visual_summary",
+      "reference": "The video opens with a cheerful sister in workout gear",
+      "proposed_change": "Modify the opening shot to a close-up profile view focusing specifically on the product placement on the ear, replacing the current intro with the sister in workout gear.",
+      "reason": "Directly addresses the research question 'can the first shot show the ear fit while holding the use case fixed' to improve visual clarity of the product.",
+      "source_id": "ad_118"
     }
   ],
   "comparisons": [
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Arm A: Original creative (airport dancing opening)",
-        "Arm B: Modified creative (ear-fit demonstration opening)"
+        "Original opening shot of the sister in workout gear",
+        "Modified opening shot focusing on a close-up of the ear fit"
       ],
       "varied": [
-        "Initial visual segment"
+        "first_shot_framing"
       ],
       "held_fixed": [
-        "Use case",
-        "Ad copy",
-        "CTA"
+        "use_case",
+        "ad_copy",
+        "cta"
       ],
-      "decision_rule": "Select the creative that minimizes cost per outcome while maintaining a secondary metric of <= 10.0% return rate."
+      "decision_rule": "Select the variant with lower cost_per_outcome that maintains a return rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +191,5 @@
       "detail": "ad_118 ran in Florida on 2026-07-03 and spent $349.35."
     }
   ],
-  "rationale": "The current allocation is $55 for scope_1407 and $85 for scope_1408, with $10 unallocated. Ad_117 and ad_118 meet the secondary limit of 10.0% with return rates of 6.45% and 6.67% respectively, whereas ad_121 fails at 14.94% and should be excluded from future spend. The creative comparison should not affect today's spend because the test is awaiting approval, but future iterations should prioritize ad_117's current efficiency (3.18 cost/outcome) while investigating the visual fit inquiry."
+  "rationale": "The current allocation is $55 for ad_117 and $85 for ad_118, with $10 unallocated. Ad_117 and ad_118 currently meet the return rate limit of 10.0% with secondary values of 6.45% and 6.67% respectively, while ad_121 is disqualified due to a 14.94% return rate. The creative comparison should not affect today's spend until the test is approved, as current ads are performing within defined constraints."
 }

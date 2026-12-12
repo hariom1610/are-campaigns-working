@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_33",
       "element": "ad_copy",
       "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
-      "proposed_change": "Change copy to 'First, select your phone model, then pick your perfect Stack Leatherette colour.'",
-      "reason": "Explicitly instructing the user to select the phone model first prioritizes compatibility to potentially reduce return rates.",
+      "proposed_change": "Change to: \"Check your phone model first, then pick your perfect Stack Leatherette colour.\"",
+      "reason": "Directly addresses the user's intent to test if explicitly guiding the customer to check compatibility first reduces friction and returns.",
       "source_id": "ad_33"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Original ad copy prioritizing brand and product variety.",
-        "Treatment: Variant copy leading with an explicit instruction to check phone model compatibility first."
+        "Standard ad copy: 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'",
+        "Compatibility-led copy: 'Check your phone model first, then pick your perfect Stack Leatherette colour.'"
       ],
       "varied": [
-        "ad_copy sequence"
+        "ad_copy"
       ],
       "held_fixed": [
         "visual_summary",
-        "product category",
-        "target audience"
+        "target audience",
+        "placement"
       ],
-      "decision_rule": "Select the variant with lower cost_per_outcome that maintains eligible_case_return_rate <= 10.0%.",
+      "decision_rule": "Adopt the compatibility-led copy if cost_per_outcome decreases while keeping eligible_case_return_rate <= 10.0%.",
       "estimated_cost_usd": 56,
       "available_for_test_usd": 37,
       "fits_budget": false
@@ -190,5 +190,5 @@
       "detail": "ad_34 ran in Delhi NCR on 2026-05-02 and spent $100.0."
     }
   ],
-  "rationale": "The total budget is $207.00 with $170.00 allocated to approved rollouts, leaving $37.00, which is insufficient for the $56.00 required for a valid test (two $20 arms plus a $16 setup fee). Consequently, the budget and current feasibility assessment do not support the test, as the remaining $37.00 falls below the $56.00 requirement. The primary objective is cost_per_outcome with a secondary limit of 10.0% on eligible case return rates."
+  "rationale": "With a remaining unallocated balance of $37, the proposed A/B test is not currently feasible as it requires $56 ($20 per arm plus $16 setup fee). While ad_33 shows a qualifying cost of $5.00 and a 6.38% return rate, ad_34 in scope_306 shows a 6.82% return rate, confirming these segments meet the secondary metric limit of 10.0%. The existing rollout allocations in scope_305 and scope_306 fully utilize $170 of the $207 budget, leaving only $37 for additional testing."
 }

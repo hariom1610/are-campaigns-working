@@ -76,11 +76,11 @@
   ],
   "creative_recommendations": [
     {
-      "ad_variant_id": "ad_92",
+      "ad_variant_id": "ad_173",
       "element": "ad_copy",
-      "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
-      "proposed_change": "Incorporate the urgency of the size check directly into the headline to mirror the high-performing intent seen in ad_173 while maintaining the return rate threshold.",
-      "reason": "Ad_92 has a compliant return rate of 9.35%, but a higher CPO of $9.83; strengthening the copy can improve conversion efficiency without increasing the 10.0% return limit.",
+      "reference": "Check available Air Monarch IV sizes before ordering.",
+      "proposed_change": "Remove the explicit sizing warning sentence and integrate a size-check prompt into the CTA to reduce perceived return friction.",
+      "reason": "The variation including the sizing warning (ad_173) resulted in a failed return rate of 10.46%, exceeding the 10.0% secondary limit despite superior CPO performance.",
       "source_id": "ab-test_161"
     }
   ],
@@ -104,19 +104,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_92 (current compliant baseline)",
-        "ad_93 (testing size-specific CTA with alternative visual focus)"
+        "ad_173 (copy with explicit size warning)",
+        "ad_173_variant (copy without explicit size warning)"
       ],
       "varied": [
-        "CTA language",
-        "visual product colorway"
+        "Removal of sizing warning sentence"
       ],
       "held_fixed": [
-        "Scope 208",
-        "Budget allocation",
-        "Targeting parameters"
+        "Targeting",
+        "Visual assets",
+        "Campaign objective",
+        "Channel placement"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an eligible_air_monarch_iv_return_rate <= 10.0%."
+      "decision_rule": "Prioritize the arm that achieves a return rate <= 10.0% while maintaining the lowest possible CPO."
     }
   ],
   "evidence_refs": [
@@ -181,5 +181,5 @@
       "detail": "Completed comparison ab-test_161 across arm_01,arm_02."
     }
   ],
-  "rationale": "Ad_92 is the only eligible candidate to go live as it met the return rate limit at 9.35%, whereas ad_173 failed at 10.46%. While ad_173 achieved a better primary metric of $5.65 CPO compared to ad_92's $9.83, it cannot ship due to the secondary limit violation. The test supports the necessity of filtering size messaging, as ad_173's inclusion of size checks drove higher outcomes despite the return rate failure."
+  "rationale": "Ad_92 is the only eligible candidate as it met the return rate limit with a 9.35% return rate versus 10.46% for ad_173. Although ad_173 achieved a lower CPO of $5.65 compared to $9.83 for ad_92, it failed the secondary metric requirement of <= 10.0%. The test supports the current rollout of ad_92 to satisfy the secondary limit while maintaining compliance within the 10.0% threshold."
 }

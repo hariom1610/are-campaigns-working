@@ -86,8 +86,8 @@
       "ad_variant_id": "ad_140",
       "element": "ad_copy",
       "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
-      "proposed_change": "Add a specific visual cue or prompt that explicitly signals the 'verify' action within the practice organization interface.",
-      "reason": "The current copy lacks a direct verification prompt, which is necessary to test if a cue improves completed practice runs for workflow verification.",
+      "proposed_change": "Incorporate a specific 'result verification cue' element, such as an on-screen green checkmark icon when the workflow matches the expected result.",
+      "reason": "The current ad lacks a visual or textual cue for verification, which is needed to test if such cues improve completed practice runs as requested.",
       "source_id": "ad_140"
     }
   ],
@@ -96,19 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_140 without explicit verification UI cue",
-        "ad_140 with explicit verification UI cue added to the workflow demonstration"
+        "ad_140 variant with visual verification cue added",
+        "ad_140 original control variant"
       ],
       "varied": [
-        "visual_cue_presence"
+        "visual verification cue"
       ],
       "held_fixed": [
-        "ad_copy",
+        "ad copy",
         "cta",
-        "target_audience",
-        "landing_page"
+        "target audience"
       ],
-      "decision_rule": "The variant with the lower cost_per_outcome is the winner, provided that the workflow_verification_failure_rate remains <= 12.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome while maintaining a workflow_verification_failure_rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -157,5 +156,5 @@
       "detail": "ad_140 ran in West Coast on 2026-10-26 and spent $717.0."
     }
   ],
-  "rationale": "With a total budget of $130 and a shared cap of $115 effective 2026-11-10, $0 can be allocated to next week's budget as current spending ($75 + $40 = $115) already exhausts the cap. $15 remains unallocated but cannot be deployed under the current $115 limit. To test the second variant, a controlled A/B test should isolate the verification cue variable while maintaining the workflow-based ad objective."
+  "rationale": "The client has $15.00 in unallocated funds remaining from the $130.00 total budget, as $115.00 is already committed to the shared cap effective 2026-11-10. This $15.00 can be moved to next week's budget to support further testing of the 'result verification cue' hypothesis using ad_140. Both ad_139 and ad_140 currently meet the secondary metric limit of 12.0% with failure rates of 9.15% and 8.93% respectively."
 }

@@ -86,8 +86,8 @@
       "ad_variant_id": "ad_131",
       "element": "ad_copy",
       "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
-      "proposed_change": "Reorder the structure to present the high-level benefit (LinkedIn Ads driving revenue) immediately before the draft-to-publish instructional step.",
-      "reason": "Directly addresses the draft creative question to see if benefit-first messaging improves the conversion flow.",
+      "proposed_change": "Place 'Use the sandbox exercise' before 'New to LinkedIn Campaign Manager?'",
+      "reason": "Testing the draft-to-publish benefit before the audience qualification question addresses the draft creative question to see if it improves outcome rates.",
       "source_id": "ad_131"
     }
   ],
@@ -96,18 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Draft-to-publish instructional copy as current",
-        "Variant: Benefit-led copy preceding instructional step"
+        "ad_131 original copy",
+        "ad_131 draft-to-publish benefit first"
       ],
       "varied": [
-        "ad_copy sequence"
+        "ad_copy ordering"
       ],
       "held_fixed": [
-        "CTA",
-        "Visual summary content",
-        "Target audience"
+        "visual_summary",
+        "cta",
+        "budget"
       ],
-      "decision_rule": "Select the variant with lower cost_per_outcome provided the first_sandbox_publish_failure_rate remains <= 10.0%."
+      "decision_rule": "Select the variant with the lower cost_per_outcome, provided the first_sandbox_publish_failure_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -156,5 +156,5 @@
       "detail": "ad_132 ran in New York on 2026-01-22 and spent $733.8."
     }
   ],
-  "rationale": "With a total budget of $120 and $15 currently unallocated, $15 can be rolled into next week’s budget. The shared cap decreased from $128 on 2026-08-18 to $105 on 2026-08-24, indicating constrained capacity for the $105 combined allocation assigned to ad_131 ($70) and ad_132 ($35). Testing the draft-to-publish order versus the high-level benefit helps optimize the primary cost_per_outcome objective while staying within the 10.0% failure rate secondary limit."
+  "rationale": "The total remaining budget is $120, consisting of $105 in current shared cap allocations ($70 for ad_131 and $35 for ad_132) plus $15 in unallocated funds, allowing for $120 to be deployed next week. Current performance meets the secondary limit, with ad_131 at 8.33% and ad_132 at 6.94% failure rates. The $105 cap effective on 2026-08-24 is a decrease from the $128 cap on 2026-08-18."
 }

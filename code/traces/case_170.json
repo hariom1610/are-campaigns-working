@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_107",
       "element": "visual_summary",
       "reference": "man wearing glasses and a cap, speaking about payment systems",
-      "proposed_change": "Introduce a peer-inspired 'Build faster' text overlay at the opening to match the clarity of ad_108.",
-      "reason": "ad_108 explicitly emphasizes speed in its opening text, which could help lower the primary cost per outcome below the current 4.75 observed in ad_107.",
+      "proposed_change": "Introduce a peer-inspired 'Launch sooner' hook from ad_108 at the start of the video to replace the persona-led intro.",
+      "reason": "The peer creative ad_108 effectively emphasizes the speed benefit ('build faster, launch sooner') which aligns with the technical workflow focus of ad_107.",
       "source_id": "ad_108"
     }
   ],
@@ -89,17 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_107: Focus on full workflow steps.",
-        "ad_108: Focus on 'build faster' positioning."
+        "ad_107 with original persona-led intro",
+        "ad_107 modified with 'launch sooner' text-based intro"
       ],
       "varied": [
-        "ad_copy messaging style"
+        "video intro hook"
       ],
       "held_fixed": [
-        "scope_1149",
-        "CTA: Sign Up"
+        "cta",
+        "ad_copy",
+        "target audience"
       ],
-      "decision_rule": "Select variant with lower primary_value (cost_per_outcome) while maintaining live_mode_misrouting_rate <= 2.0%."
+      "decision_rule": "Select the variant that maintains a cost_per_outcome lower than 4.75 while keeping the live_mode_misrouting_rate below or equal to 2.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +153,5 @@
       "detail": "Referenced delivery delivery_2057 (ad_110) on 2026-10-14, spend $675.5, 63960 impressions, 2140 clicks."
     }
   ],
-  "rationale": "Square integration can be used to set engagement targets by monitoring the conversion path from link generation to test checkout. Based on delivery_2057 data, ad_107 is currently spending 427.85 USD with a cost per outcome of 4.75, which outperforms ad_108's 6.11 USD. Both ads meet the secondary limit of 0.0% misrouting, confirming that continuing to fund these tests is viable within the 140.0 USD budget."
+  "rationale": "Square can be used to set engagement targets, provided the spend per completed checkout remains within the historical benchmark of 4.75 for ad_107. Since ad_107 achieved 90 outcomes at 427.85 USD and met the secondary limit of 0.0%, current budget allocation of 140.0 USD is feasible for continued testing. All testing must strictly adhere to the live_mode_misrouting_rate limit of <= 2.0% as defined in case_170."
 }

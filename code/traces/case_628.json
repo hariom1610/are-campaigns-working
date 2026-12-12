@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_81",
       "element": "ad_copy",
       "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
-      "proposed_change": "Reorder the copy to prioritize the ZIP check before the basket building instructions.",
-      "reason": "Testing the order of operations for user qualification as requested by the draft creative question.",
+      "proposed_change": "Reorder the copy to prioritize the ZIP check before the basket building prompt.",
+      "reason": "Testing the order of operations for ZIP availability as requested in the draft creative question while maintaining the existing high-performing conversion framework.",
       "source_id": "ad_81"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ZIP check appearing before basket example",
-        "Basket example appearing before ZIP check"
+        "Control: Basket example followed by ZIP availability check",
+        "Test: ZIP availability check followed by basket example"
       ],
       "varied": [
         "Sequence of ZIP availability check vs basket example"
       ],
       "held_fixed": [
-        "CTA: Shop Now",
-        "Brand: Amazon",
-        "Targeting scope"
+        "CTA (Shop Now)",
+        "Visual content",
+        "Brand messaging"
       ],
-      "decision_rule": "Select the variant that maintains a substitution_rate <= 10.0% while achieving the lowest cost_per_outcome."
+      "decision_rule": "Select the variant that minimizes Cost Per Outcome while ensuring the substitution_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +191,5 @@
       "detail": "ad_82 ran in Chicago on 2026-06-20 and spent $898.9."
     }
   ],
-  "rationale": "The current rollout allocates $60 to scope_1449 and $90 to scope_1450, leaving $10 unallocated. Ad_81 and Ad_82 currently meet the 10.0% substitution rate limit, whereas Ad_84 fails with a 14.95% rate, so the pending test should not affect today's $160 spend distribution until validated for efficacy. The proposed creative comparison should be implemented to address the user qualification sequence question while ensuring secondary metrics remain compliant."
+  "rationale": "The current rollout allocates $60 to ad_81 (scope_1449) and $90 to ad_82 (scope_1450), leaving $10 unallocated from the $160 budget. Ad_81 and Ad_82 are currently the only candidates meeting the secondary metric limit of <= 10.0%, with substitution rates of 6.67% and 7.89% respectively. The proposed creative test should not affect today's spend as it remains awaiting approval and requires validation against the primary cost objective."
 }

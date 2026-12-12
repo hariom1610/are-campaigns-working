@@ -56,6 +56,11 @@ PARTIAL_WINDOW_PHRASES = (
     "final day is a partial",
 )
 
+_AD_LIMIT_CONTRIB_RE = re.compile(
+    r"contribution\s+(?:is\s+)?\$(\d+(?:\.\d+)?)\s+per\s+qualifying",
+    re.IGNORECASE,
+)
+
 
 def _auth_rank(defn: str | None) -> int:
     if not defn:
@@ -261,6 +266,17 @@ def _recompute_candidates_independently(
         for ad_id, ad_dels in by_ad.items():
             total_spend = sum(float(d["spend_usd"]) for d in ad_dels)
 
+            # Dual-date ad_limits (reported_on <= as_of AND effective_on <= as_of)
+            lims = db.query(
+                "ad_limits",
+                "SELECT * FROM ad_limits WHERE scope_id = ? AND ad_id = ? AND reported_on <= ? AND effective_on <= ?",
+                (sid, ad_id, as_of, as_of),
+            )
+            ad_lim = None
+            if lims:
+                lims.sort(key=lambda r: (r["effective_on"], r["reported_on"], r["limit_id"]))
+                ad_lim = lims[-1]
+
             # Outcome reports
             out_reps = []
             out_missing = False
@@ -317,7 +333,19 @@ def _recompute_candidates_independently(
                 elif objective == "max_confirmed_outcomes":
                     p_val = int(q_out)
                 elif objective == "net_value":
-                    u_val = cons["per_ad_contrib"].get(ad_id, outcome_val if outcome_val is not None else 0.0)
+                    ad_lim_contrib = None
+                    if ad_lim and ad_lim.get("reason"):
+                        contrib_m = _AD_LIMIT_CONTRIB_RE.search(ad_lim["reason"])
+                        if contrib_m:
+                            ad_lim_contrib = float(contrib_m.group(1))
+                    if ad_id in cons["per_ad_contrib"]:
+                        u_val = cons["per_ad_contrib"][ad_id]
+                    elif ad_lim_contrib is not None:
+                        u_val = ad_lim_contrib
+                    elif outcome_val is not None:
+                        u_val = outcome_val
+                    else:
+                        u_val = 0.0
                     net_u = u_val - incentive_cost
                     if cons["full_budget_res"] and total_spend > 0:
                         proj_out = math.floor(budget_usd * (q_out / total_spend))
@@ -382,17 +410,7 @@ def _recompute_candidates_independently(
                     s_val = 0.0 if tot_num == 0 else round(raw_pct, 2)
                     meets = _check_op(raw_pct, sec_op, sec_limit)
 
-            # Dual-date ad_limits
-            lims = db.query(
-                "ad_limits",
-                "SELECT * FROM ad_limits WHERE scope_id = ? AND ad_id = ? AND reported_on <= ? AND effective_on <= ?",
-                (sid, ad_id, as_of, as_of),
-            )
-            ad_lim = None
-            if lims:
-                lims.sort(key=lambda r: (r["effective_on"], r["reported_on"], r["limit_id"]))
-                ad_lim = lims[-1]
-
+            # Active ad_limits caps (already queried above)
             cap_parts = []
             if sc["max_spend_usd"] is not None:
                 cap_parts.append(float(sc["max_spend_usd"]))
@@ -417,6 +435,28 @@ def _recompute_candidates_independently(
             }
 
     return result
+
+
+def _fmt_usd(val: float) -> str:
+    return str(int(val)) if float(val).is_integer() else f"{val:.2f}"
+
+
+def _build_case_diagnostics(req_row: dict[str, str], out_row: dict[str, str]) -> str:
+    try:
+        allocs = json.loads(out_row["allocations_json"])
+        unalloc = float(out_row["unallocated_budget_usd"])
+        dec_metrics = json.loads(out_row["decision_metrics_json"])
+        comparisons = json.loads(out_row["comparisons_json"])
+        evidence_refs = json.loads(out_row["evidence_refs_json"])
+        alloc_sum = sum(float(a["allocation_usd"]) for a in allocs)
+        as_of = req_row["as_of"].strip()
+        return (
+            f"Evidence: {len(evidence_refs)} valid refs <= {as_of}; "
+            f"Reasoning: {len(dec_metrics)} metrics & {len(comparisons)} comparisons verified; "
+            f"Decision: ${_fmt_usd(alloc_sum)} allocated, ${_fmt_usd(unalloc)} unallocated."
+        )
+    except Exception:
+        return ""
 
 
 def evaluate_case(
@@ -557,12 +597,13 @@ def run_evaluation(
         for r in reqs:
             cid = r["case_id"]
             verdict, reasons = evaluate_case(db, r, outs[cid])
+            diag = _build_case_diagnostics(r, outs[cid])
             if verdict == "PASS":
                 pass_cnt += 1
-                note = "All Evidence, Reasoning, and Decision checks passed."
+                note = diag or "All Evidence, Reasoning, and Decision checks passed."
             else:
                 fail_cnt += 1
-                note = "; ".join(reasons)
+                note = "; ".join(reasons) + (f" ({diag})" if diag else "")
             rows_md.append(f"| {cid} | {r['campaign_id']} | {verdict} | {note} |")
 
         md = [
@@ -578,7 +619,7 @@ def run_evaluation(
             "",
         ]
         report_path.parent.mkdir(parents=True, exist_ok=True)
-        report_path.write_text("\n".join(md), encoding="utf-8")
+        report_path.write_text("\n".join(md), encoding="utf-8", newline="\n")
         print(f"Evaluation complete: PASS={pass_cnt}, FAIL={fail_cnt} -> {report_path}")
         return pass_cnt, fail_cnt
     finally:

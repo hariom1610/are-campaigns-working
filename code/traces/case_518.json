@@ -16,8 +16,16 @@
     "test_arm_cost_usd": null,
     "test_setup_fee_usd": 0.0
   },
-  "allocations": [],
-  "unallocated_budget_usd": 160,
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_594"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_127",
@@ -28,7 +36,7 @@
       "qualifying_outcomes": 126,
       "primary": {
         "name": "net_value",
-        "value": -181.7,
+        "value": 70.95,
         "unit": "USD",
         "status": "projected"
       },
@@ -51,7 +59,7 @@
       "qualifying_outcomes": 154,
       "primary": {
         "name": "net_value",
-        "value": -187.3,
+        "value": 50.6,
         "unit": "USD",
         "status": "projected"
       },
@@ -122,5 +130,5 @@
       "detail": "ad_127 ran in scope_595 on 2026-04-26 and spent $630.14."
     }
   ],
-  "rationale": "Leave all $160.0 unallocated as of 2026-05-07: no eligible placement has confirmed positive performance within the featured_bar_substitution_rate <= 10.0% limit."
+  "rationale": "Allocate $160 to ad_127 in scope_594 (unallocated: $0) based on confirmed evidence as of 2026-05-07, optimizing net_value while keeping featured_bar_substitution_rate <= 10.0%."
 }

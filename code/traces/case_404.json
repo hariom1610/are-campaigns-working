@@ -108,9 +108,9 @@
     {
       "ad_variant_id": "ad_68",
       "element": "visual_sequence",
-      "reference": "The opening illustration of winged people and festive reindeer.",
-      "proposed_change": "Move the retailer availability copy from the intro to follow the festive montage.",
-      "reason": "To empirically validate if shifting the retailer availability notice improves engagement or conversion while maintaining the secondary_metric constraint.",
+      "reference": "opening animated illustration of dancing winged people vs closing shot of pink sleigh",
+      "proposed_change": "Shift retailer availability messaging to the opening segment before the festive montage.",
+      "reason": "Aligns with the experimental hypothesis to test if early visibility of availability improves intent prior to holiday-themed visuals.",
       "source_id": "ad_68"
     }
   ],
@@ -119,17 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Retailer availability mentioned in the opening segment.",
-        "Variant: Retailer availability moved to follow the festive holiday montage."
+        "Control: Current video sequence with retailer check at the end.",
+        "Variant: Retailer availability messaging presented in the opening sequence before the festive montage."
       ],
       "varied": [
-        "visual and copy sequence"
+        "Placement of retail availability messaging"
       ],
       "held_fixed": [
-        "featured product showcase",
-        "call to action"
+        "Visual assets of holiday characters",
+        "CTA text",
+        "Product showcase"
       ],
-      "decision_rule": "Select the variant that maintains a stock_related_cancellation_rate <= 8.0% while achieving the lowest possible cost_per_outcome."
+      "decision_rule": "The comparison should not affect today's $145 spend allocation because the test is awaiting approval; current spending must prioritize variants meeting the 8.0% secondary metric limit."
     }
   ],
   "evidence_refs": [
@@ -190,5 +191,5 @@
       "detail": "ad_68 ran in West Midlands on 2026-12-05 and spent $1137.92."
     }
   ],
-  "rationale": "The current budget of $145 should be allocated as $87 to scope_1427 (ad_67) and $58 to scope_1428 (ad_68), as these variants currently satisfy the secondary metric limit of 8.0%. Ad_70 is excluded from the current spend because its secondary_value of 13.04% exceeds the mandated 8.0% limit. The proposed creative test should not affect today's $145 spend until the test is officially approved, as current allocations are locked based on confirmed performance metrics."
+  "rationale": "The current budget of $145 should be allocated as $87 to ad_67 and $58 to ad_68, as both variants meet the secondary_metric requirement of <= 8.0% cancellation rate (5.33% and 4.88% respectively). Ad_70 is excluded from current spend due to failing the limit with a 13.04% secondary_value. The proposed creative comparison is currently pending approval and should not influence today's fixed allocations."
 }

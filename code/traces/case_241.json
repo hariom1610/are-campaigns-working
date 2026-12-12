@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_210",
-      "element": "Headline",
-      "reference": "Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
-      "proposed_change": "Update the headline to match the clearer value proposition found in ad_211: 'A faster way to tame API sprawl'.",
-      "reason": "ad_210 outperformed ad_211 in cost per outcome ($6.07 vs $8.21) and needs a more concise headline to maintain engagement while leveraging its superior conversion performance.",
+      "element": "Headline Text",
+      "reference": "A faster way to tame API sprawl",
+      "proposed_change": "Incorporate the headline 'A faster way to tame API sprawl' from ad_211 into the visual layout of ad_210.",
+      "reason": "ad_210 achieved a superior CPO of $6.07 compared to ad_211's $8.21, but ad_211 contains a more direct, benefit-oriented headline that may further optimize conversion.",
       "source_id": "ab-test_241"
     }
   ],
@@ -104,11 +104,11 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_210 (Control): Existing headline + current guide illustration",
-        "ad_210_v2 (Variant): 'A faster way to tame API sprawl' headline + current guide illustration"
+        "Original ad_210 (Financial Services guide)",
+        "Modified ad_210 with headline from ad_211"
       ],
       "varied": [
-        "Headline copy"
+        "Headline text"
       ],
       "held_fixed": [
         "Audience",
@@ -117,7 +117,7 @@
         "Destination",
         "CTA"
       ],
-      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -178,5 +178,5 @@
       "detail": "Completed comparison ab-test_241 across arm_01,arm_02."
     }
   ],
-  "rationale": "The completed test (ab-test_241) confirms ad_210 achieved a superior cost per outcome of $6.07 compared to $8.21 for ad_211, both passing the failed_guide_delivery_rate constraint of <= 8.0% with actual rates of 5.88% and 5.56% respectively. Ad_210 is ready for immediate rollout as the primary driver for the US engineering audience. The proposed A/B test isolates the headline copy to determine if ad_210's performance can be further optimized by adopting the punchier messaging style seen in ad_211."
+  "rationale": "The completed test (ab-test_241) confirms ad_210 as the winner with a $6.07 CPO versus $8.21 for ad_211, both passing the 8.0% secondary metric limit. Ad_210 is ready for rollout today as it successfully met the criteria with 92 qualifying outcomes at a $558.46 spend level. The proposed A/B test isolates the headline to determine if the messaging style in ad_211 can improve the high-performing baseline of ad_210."
 }

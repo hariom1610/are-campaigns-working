@@ -78,10 +78,10 @@
     {
       "ad_variant_id": "ad_117",
       "element": "visual_summary",
-      "reference": "two sisters dancing in an airport, setting a fun and adventurous tone",
-      "proposed_change": "Incorporate a specific on-screen text overlay similar to ad_118 that narrates the sister's motivation for training, bridging the gap between the fun airport scene and the 5K run activity.",
-      "reason": "Peer ad_118 uses narrative text to ground the activity, which could increase engagement beyond the generic lifestyle shots in ad_117.",
-      "source_id": "ad_118"
+      "reference": "The video opens with two sisters dancing in an airport, setting a fun and adventurous tone.",
+      "proposed_change": "Introduce a specific text overlay early in the video comparing the fit to Anker soundcore models to establish competitive context.",
+      "reason": "Direct comparisons assist in setting a clear engagement target by leveraging existing market awareness for Soundgear Clips.",
+      "source_id": "ad_117"
     }
   ],
   "comparisons": [
@@ -89,18 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_117 (lifestyle/adventurous tone)",
-        "ad_118 (narrative/training camp premise)"
+        "ad_117 with feature-focused lifestyle imagery",
+        "ad_118 with text-based narrative training camp context"
       ],
       "varied": [
-        "creative hook and narrative text overlay"
+        "Visual narrative structure",
+        "Ad copy framing"
       ],
       "held_fixed": [
-        "product category",
-        "cta: 'Shop now'",
-        "scope_1118"
+        "Budget allocation of $150",
+        "Objective of cost_per_outcome"
       ],
-      "decision_rule": "Prioritize the ad variant that maintains a cost_per_outcome below the current baseline while ensuring the eligible_soundgear_clips_return_rate remains <= 10.0%."
+      "decision_rule": "Select the variant that minimizes cost_per_outcome while maintaining an eligible_soundgear_clips_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +153,5 @@
       "detail": "Referenced delivery delivery_2014 (ad_122) on 2026-07-07, spend $338.36, 32484 impressions, 1104 clicks."
     }
   ],
-  "rationale": "Anker soundcore data is not present, so we rely on ad_117 which achieved a 5.15 cost per outcome and an 8.33% return rate, comfortably within the 10.0% limit. It is viable to continue spending on Soundgear Clips as both existing variants currently meet the secondary metric criteria for retained orders. Total current performance reflects 195 qualifying outcomes for ad_117 and 143 for ad_118, confirming that both are effective within the 150 USD budget scope."
+  "rationale": "For the reference delivery_2014, ad_117 achieved a primary value of 5.15 and a secondary value of 8.33, while ad_118 yielded 7.02 and 7.14 respectively. Both ads meet the secondary limit of 10.0%, confirming that spend remains viable for current performance levels. Using Anker soundcore as a benchmark is feasible for future tests to optimize engagement metrics based on these existing return rates."
 }

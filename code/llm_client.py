@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import threading
 import time
@@ -11,6 +12,7 @@ from typing import Any, Callable
 
 from config import (
     FALLBACK_STRONG_MODEL,
+    MEDIA_USAGE_STATS_PATH,
     MODEL_PRICING_PER_1M,
     MODEL_RATE_LIMITS,
     PRIMARY_FAST_MODEL,
@@ -227,9 +229,24 @@ class UsageTracker:
                 f"- **Average tokens per request:** {avg_tokens:.2f}",
                 f"- **Estimated total cost (USD):** ${tot_cost:.6f}",
                 f"- **Estimated cost per request (USD):** ${avg_cost:.6f}",
-                "",
             ]
         )
+        if MEDIA_USAGE_STATS_PATH.exists():
+            try:
+                m_stats = json.loads(MEDIA_USAGE_STATS_PATH.read_text(encoding="utf-8"))
+                m_calls = sum(int(v.get("calls", 0)) for v in m_stats.values())
+                m_in = sum(int(v.get("input_tokens", 0)) for v in m_stats.values())
+                m_out = sum(int(v.get("output_tokens", 0)) for v in m_stats.values())
+                m_tok = sum(int(v.get("total_tokens", 0)) for v in m_stats.values())
+                m_cost = sum(float(v.get("estimated_cost_usd", 0.0)) for v in m_stats.values())
+                lines.append(
+                    f"- **Pre-cached media indexing (`cache/media_usage_stats.json`):** "
+                    f"{m_calls} pre-cached media indexing calls ({m_in} input + {m_out} output = "
+                    f"{m_tok} total tokens, ${m_cost:.6f} est. cost)."
+                )
+            except Exception:
+                pass
+        lines.append("")
         return "\n".join(lines)
 
 

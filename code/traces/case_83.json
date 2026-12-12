@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_75",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Update CTA to 'Book Test Drive' to align with the direct-action intent of the Kangoo E-Tech campaign.",
-      "reason": "The current CTA is too passive for a test drive campaign, and ad_75 lacks qualifying outcomes compared to the successful ad_76.",
+      "proposed_change": "Update CTA to 'Book Now' to align with the action-oriented messaging of the outperforming ad_76.",
+      "reason": "ad_75 failed to generate any qualifying outcomes; aligning the CTA may encourage higher intent conversion.",
       "source_id": "ad_75"
     }
   ],
@@ -89,17 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_75 (revised CTA)",
-        "ad_76 (existing high-intent CTA)"
+        "ad_75 with revised 'Book Now' CTA",
+        "ad_76 with existing 'Book Now' CTA"
       ],
       "varied": [
-        "cta"
+        "ad_copy messaging",
+        "visual setting (studio vs. real-world context)"
       ],
       "held_fixed": [
-        "budget_usd",
-        "scope_id"
+        "CTA type",
+        "eligible audience scope (scope_356)",
+        "target metrics"
       ],
-      "decision_rule": "The test should proceed if the primary metric (cost_per_outcome) is minimized while maintaining a dealer_no_show_rate <= 18.0%."
+      "decision_rule": "Select the variant with lower cost_per_outcome while maintaining a dealer_no_show_rate <= 18.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +154,5 @@
       "detail": "ad_75 ran in scope_357 on 2026-03-31 and spent $321.96."
     }
   ],
-  "rationale": "As of 2026-04-22, ad_75 has zero qualifying outcomes, satisfying the criteria for a follow-up creative test. While ad_76 has achieved 66 qualifying outcomes at a cost of 11.59 per outcome, ad_75 must be revised to improve its performance. Both ads currently meet the secondary metric limit, with ad_75 showing a dealer_no_show_rate of 15.57% and ad_76 at 15.93%."
+  "rationale": "As of 2026-04-22, ad_75 has zero qualifying outcomes, while ad_76 has achieved 66 outcomes at a primary value of 11.59. Since ad_75's cohort has a settled count of zero, a follow-up test is recommended to improve performance. Both variants satisfy the secondary metric requirement, as ad_75 (15.57%) and ad_76 (15.93%) are well below the 18.0% dealer no-show limit."
 }

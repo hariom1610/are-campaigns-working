@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 from typing import Any
 
@@ -391,5 +392,44 @@ def synthesize_qualitative_fields(
         }
         prop_comp.update(feas)
         comparisons.append(prop_comp)
+
+    # 5. Deterministic fixed-cohort bounds summary in rationale when applicable
+    cohort_notes: list[str] = []
+    for c in candidates:
+        if c.best_case_pct is not None and c.worst_case_pct is not None:
+            cmp_op = c.secondary_operator if c.meets_limit else (">" if c.secondary_operator == "<=" else "<")
+            total = req.fixed_cohort_total
+            unres = req.fixed_cohort_unresolved
+            adj_ev = req.fixed_cohort_adjudicated_events
+            max_allowed = math.floor((c.secondary_limit / 100.0) * total) if total else None
+            if max_allowed is not None and adj_ev is not None and unres is not None:
+                tol_beyond_worst = max(0, max_allowed - (adj_ev + unres))
+            else:
+                tol_beyond_worst = 0
+            tol_from_adj = c.max_tolerable_additional if c.max_tolerable_additional is not None else 0
+            if c.meets_limit:
+                change_clause = (
+                    f"a settled or revised audit exceeding {c.secondary_limit}% "
+                    f"(>{max_allowed} total events) would change the decision"
+                    if max_allowed is not None
+                    else "a settled audit exceeding the limit would change the decision"
+                )
+            else:
+                unres_str = f"{unres} unresolved checkouts" if unres is not None else "unresolved checkouts"
+                total_str = f"<= {max_allowed} total, " if max_allowed is not None else ""
+                change_clause = (
+                    f"clearing the {unres_str} with <= {tol_from_adj} additional event "
+                    f"({total_str}<= {c.secondary_limit}%) would flip allocation to {c.ad_id}"
+                )
+            cohort_notes.append(
+                f"Fixed-cohort bounds for {c.ad_id}: {c.best_case_pct}% best-case, "
+                f"{c.worst_case_pct}% worst-case {cmp_op} {c.secondary_limit}%, "
+                f"{tol_beyond_worst} additional events tolerable beyond worst-case "
+                f"(at most {tol_from_adj} across unresolved); {change_clause}."
+            )
+    if cohort_notes:
+        extra = " ".join(cohort_notes)
+        if "best-case" not in rationale.lower() or "worst-case" not in rationale.lower():
+            rationale = f"{rationale} {extra}".strip()
 
     return creative_recs, comparisons, evidence_refs, rationale

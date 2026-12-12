@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the JBL treatment in California. Added an opening line to the existing ad copy. The caption opens with “See how the clip sits around your ear before choosing a pair.” The button reads “Shop now”."
+        "This is the JBL control in California. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soun"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL control ran on Instagram feed in California on 2026-05-10."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL treatment ran on Instagram feed in California on 2026-05-10."
       ],
       "finding": "arm_01 (ad_117, delivery_675): $1109.88 spend, 108 outcomes (CPO $10.28), eligible_soundgear_clips_return_rate 9.32% (44/472, PASS); arm_02 (ad_181, delivery_676): $1109.88 spend, 189 outcomes (CPO $5.87), eligible_soundgear_clips_return_rate 8.74% (54/618, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

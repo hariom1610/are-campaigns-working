@@ -92,12 +92,16 @@ def run_pipeline(
             "rationale": verified_row["rationale"],
         }
         (TRACES_DIR / f"{req.case_id}.json").write_text(
-            json.dumps(trace_payload, indent=2, ensure_ascii=False), encoding="utf-8"
+            json.dumps(trace_payload, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+            newline="\n",
         )
 
     write_output_csv(output_rows, output_csv)
     USAGE_REPORT_MD_PATH.write_text(
-        tracker.render_markdown(len(output_rows)), encoding="utf-8"
+        tracker.render_markdown(len(output_rows)),
+        encoding="utf-8",
+        newline="\n",
     )
     print(f"Generated {len(output_rows)} rows -> {output_csv}")
     print(f"Saved {len(output_rows)} traces -> {TRACES_DIR}")

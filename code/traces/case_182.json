@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_54",
       "element": "ad_copy",
       "reference": "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
-      "proposed_change": "Incorporate a specific cost-ownership scenario, such as 'e.g., preventing $10k in untracked monthly LLM overages by department.'",
-      "reason": "The current copy is abstract; adding a concrete example directly addresses the request to test if tangible ownership examples clarify the offer for finance teams.",
+      "proposed_change": "Incorporate a specific, concrete cost-ownership example (e.g., 'Trace $50K Claude spend directly to Marketing team cost centers').",
+      "reason": "The current copy is abstract; adding a specific dollar-and-team example improves clarity for finance personas as requested.",
       "source_id": "ad_54"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Current ad_54 messaging on AI spend ownership.",
-        "Test: ad_54 variant with concrete cost-ownership example."
+        "Original ad_54 copy with generic benefit statement",
+        "Modified ad_54 copy featuring a concrete cost-ownership example"
       ],
       "varied": [
         "Ad copy framing"
       ],
       "held_fixed": [
-        "Placement scope (Northeast)",
-        "CTA (Learn More)",
-        "Visual dashboard elements"
+        "Visual dashboard elements",
+        "CTA 'Learn More'",
+        "Targeting scope_307"
       ],
-      "decision_rule": "Switch if Test arm shows a lower cost_per_outcome while maintaining a qualified_demo_no_show_rate <= 20.0%.",
+      "decision_rule": "Adopt the modified copy if the cost_per_outcome improves significantly while maintaining a qualified_demo_no_show_rate <= 20.0%.",
       "estimated_cost_usd": 60,
       "available_for_test_usd": 63,
       "fits_budget": true
@@ -190,5 +190,5 @@
       "detail": "ad_55 ran in West Coast on 2026-01-02 and spent $102.0."
     }
   ],
-  "rationale": "The total budget of $196.0 combined with $63.0 in unallocated funds fully supports the $60.0 test cost, which exceeds the minimum $48.0 requirement ($24.0 per arm). As of 2026-01-13, ad_54 is meeting the secondary metric limit of 20.0% (actual: 17.31%), while ad_55 in scope_307 is failing (actual: 23.33%). The rollout plan funds scopes 307 and 308 using mature evidence while utilizing the remaining $63.0 to isolate the test slot in the Northeast."
+  "rationale": "The test budget of $60 is feasible within the $63 available unallocated funds, satisfying the $24 per arm and $12 setup fee requirements. Ad_54 in scope_307 currently shows a strong primary value of 4.08 and a secondary value of 17.31%, which sits safely below the 20.0% no-show limit. Rollout allocations for scopes 307 and 308 are fully funded at $60 and $73 respectively, leaving sufficient balance to assess this comparison as of 2026-01-13."
 }

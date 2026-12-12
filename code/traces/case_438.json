@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed "
+        "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed "
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Fanout treatment ran on workspace home prompt in US Eastern on 2025-09-29."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-09-29."
       ],
       "finding": "arm_01 (ad_58, delivery_602): $597.9 spend, 72 outcomes (CPO $8.3), two_channel_publication_failure_rate 11.24% (60/534, PASS); arm_02 (ad_163, delivery_603): $597.9 spend, 156 outcomes (CPO $3.83), two_channel_publication_failure_rate 10.81% (72/666, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

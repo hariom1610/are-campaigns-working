@@ -87,7 +87,7 @@
         "This is the JBL control in California. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” The button reads “Shop now”. Arm B contains the change. Adde"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL treatment ran on Instagram feed in California on 2026-07-03."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL control ran on Instagram feed in California on 2026-07-03."
       ],
       "finding": "arm_01 (ad_117, delivery_678): $896.07 spend, 84 outcomes (CPO $10.67), eligible_soundgear_clips_return_rate 9.32% (55/590, PASS); arm_02 (ad_181, delivery_679): $896.07 spend, 147 outcomes (CPO $6.1), eligible_soundgear_clips_return_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

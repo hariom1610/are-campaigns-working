@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_21",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Change CTA from 'Learn More' to 'Claim Free Gift Now'",
-      "reason": "The current CTA lacks the urgency required to convert the 'pending' qualifying outcomes into confirmed free-gift claims observed in ad_23.",
+      "proposed_change": "Change CTA to 'Send a Free Gift Now' to improve direct response conversion for free-gift claims.",
+      "reason": "The current CTA is passive, potentially contributing to zero qualifying outcomes in the ad_21 cohort.",
       "source_id": "ad_21"
     }
   ],
@@ -89,17 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_21 with modified direct CTA",
-        "ad_21 with original 'Learn More' CTA"
+        "ad_21 current creative with 'Learn More' CTA",
+        "ad_21 variant with 'Send a Free Gift Now' CTA"
       ],
       "varied": [
-        "cta"
+        "CTA copy"
       ],
       "held_fixed": [
-        "visual_summary",
-        "ad_copy"
+        "video visuals",
+        "ad copy",
+        "targeting scope_552"
       ],
-      "decision_rule": "Proceed with testing ad_21 only if the qualifying_outcomes count remains zero, ensuring the secondary metric of rejected_eligible_area_claim_rate stays <= 8.0%."
+      "decision_rule": "Proceed with test only if current ad_21 qualifying outcomes remain at zero and the secondary metric remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +153,5 @@
       "detail": "ad_21 ran in scope_553 on 2026-11-17 and spent $171.2."
     }
   ],
-  "rationale": "Ad_21 currently shows zero qualifying outcomes with a spend of 342.35 USD, while ad_23 has achieved 50 qualifying outcomes at a cost per outcome of 8.13 USD. Since ad_21 meets the secondary metric limit at 5.97% and has a confirmed status for that metric, we can commit to a follow-up test as the settled count of qualifying outcomes is currently null/zero."
+  "rationale": "Ad_21 currently shows zero qualifying outcomes despite a spend of $342.35 and a confirmed secondary claim rate of 5.97%. Because the secondary_value for ad_21 meets the <= 8.0% limit, a follow-up test is feasible under the condition that the settled outcome count is zero."
 }

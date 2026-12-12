@@ -16,8 +16,16 @@
     "test_arm_cost_usd": null,
     "test_setup_fee_usd": 0.0
   },
-  "allocations": [],
-  "unallocated_budget_usd": 160,
+  "allocations": [
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_500"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_81",
@@ -28,7 +36,7 @@
       "qualifying_outcomes": 176,
       "primary": {
         "name": "net_value",
-        "value": -192.8,
+        "value": 57.3,
         "unit": "USD",
         "status": "projected"
       },
@@ -51,7 +59,7 @@
       "qualifying_outcomes": 128,
       "primary": {
         "name": "net_value",
-        "value": -183.2,
+        "value": 89.4,
         "unit": "USD",
         "status": "projected"
       },
@@ -122,5 +130,5 @@
       "detail": "ad_81 ran in scope_501 on 2026-06-20 and spent $683.04."
     }
   ],
-  "rationale": "Leave all $160.0 unallocated as of 2026-07-03: no eligible placement has confirmed positive performance within the substitution_rate <= 10.0% limit."
+  "rationale": "Allocate $160 to ad_82 in scope_500 (unallocated: $0) based on confirmed evidence as of 2026-07-03, optimizing net_value while keeping substitution_rate <= 10.0%."
 }

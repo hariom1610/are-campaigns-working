@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Lovable treatment in Northeast. The caption opens with “Run the required workflow before publishing your first project.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA c"
+        "This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the chan"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-11."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Lovable treatment ran on YouTube in feed in Northeast on 2025-12-11."
       ],
       "finding": "arm_01 (ad_113, delivery_672): $783.37 spend, 77 outcomes (CPO $10.17), post_publish_verification_failure_rate 8.8% (77/875, PASS); arm_02 (ad_180, delivery_673): $783.37 spend, 175 outcomes (CPO $4.48), post_publish_verification_failure_rate 9.38% (84/896, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_216",
       "element": "ad_copy",
       "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
-      "proposed_change": "Introduce a bold, price-specific hook like 'Save extra on your first order' instead of the generic 'Check the first-order offer'.",
-      "reason": "ad_216 achieved a lower CPO of $5.47 compared to ad_217's $7.38, indicating stronger performance for the English creative which can be further optimized by highlighting the value proposition directly.",
+      "proposed_change": "Introduce a bold, localized value proposition focusing on the specific discount percentage (10% off) seen in ad_90.",
+      "reason": "ad_216 is the high-performing asset (CPO $5.47 vs $7.38) and should serve as the control to test if explicit offer details improve conversion further.",
       "source_id": "ad_216"
     }
   ],
@@ -104,21 +104,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_216 (English copy with Nike polo visual)",
-        "ad_216 variant (English copy with a high-value discount callout added)"
+        "ad_216 (English copy with product visual)",
+        "ad_216 variant (English copy with specific 10% discount overlay text)"
       ],
       "varied": [
-        "ad_copy hook"
+        "Copy/Overlay detail regarding discount value"
       ],
       "held_fixed": [
-        "visual_summary",
-        "cta",
-        "placement",
-        "audience",
-        "offer",
-        "destination"
+        "Visual style (male model/white background)",
+        "CTA (Shop Now)",
+        "Targeting audience",
+        "Placement"
       ],
-      "decision_rule": "Select ad_216 for rollout as it achieves a superior CPO of $5.47 vs $7.38 and satisfies the first_order_delivery_failure_rate limit of <= 10.0% at 7.46%."
+      "decision_rule": "Select the variant achieving the lowest CPO while maintaining a first_order_delivery_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -179,5 +177,5 @@
       "detail": "Completed comparison ab-test_388 across arm_01,arm_02."
     }
   ],
-  "rationale": "Ad_216 is approved for full budget allocation ($120.00) because it significantly outperformed ad_217 in CPO ($5.47 vs $7.38) while maintaining a safe delivery failure rate of 7.46%, well under the 10.0% threshold. The comparison of the existing arms confirmed that ad_216's English messaging is more effective in the Hyderabad scope. Moving forward, a follow-up test will isolate the impact of copy hooks while holding the successful English creative's visual assets constant."
+  "rationale": "Ad_216 is the superior creative, achieving 93 outcomes at a $5.47 CPO compared to ad_217's 69 outcomes at $7.38. Both assets currently meet the secondary delivery failure threshold of 7.46% and 7.81% respectively, comfortably below the 10.0% limit. The rollout will prioritize ad_216 to capitalize on its proven efficiency while the recommended follow-up test isolates the impact of explicit discount copy."
 }

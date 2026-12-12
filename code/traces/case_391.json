@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_220",
       "element": "video_segment",
       "reference": "00:06–00:08",
-      "proposed_change": "Test an alternative segment emphasizing product close-ups instead of the existing 83-click segment at 00:06-00:08.",
-      "reason": "This segment drove the highest engagement (83 clicks) in ad_220; testing a variation here isolates the impact of product-specific messaging on first-basket conversion.",
+      "proposed_change": "Extend the duration of the 00:06–00:08 segment to capture the peak engagement observed (83 clicks) compared to the 00:08–00:10 segment.",
+      "reason": "This segment outperformed the trailing window and the corresponding segment in the underperforming ad_221, driving the highest click volume during the trial.",
       "source_id": "ad_220"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Current ad_220 with existing video segments.",
-        "Variant: ad_220 with modified 00:06–00:08 segment highlighting fresh grocery variety."
+        "ad_220 with current 00:06-00:08 sequence",
+        "ad_220 with extended 00:06-00:08 sequence to 4 seconds"
       ],
       "varied": [
-        "00:06–00:08 visual segment content"
+        "video_segment_timing"
       ],
       "held_fixed": [
-        "Audience",
-        "Placement",
-        "Offer",
-        "Destination",
-        "CTA"
+        "audience",
+        "placement",
+        "offer",
+        "destination",
+        "cta"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the substitution_rate remains <= 10.0%."
+      "decision_rule": "Select the variant with the lower CPO while maintaining a substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:06–00:08 had 83 CTA clicks."
     }
   ],
-  "rationale": "Ad_220 is ready for rollout having achieved a primary value of $6.04 CPO with a compliant 7.41% substitution rate, outperforming ad_221's $8.10 CPO. The completed ab-test_391 confirmed both creatives passed the 10.0% substitution threshold, but ad_220 generated 110 outcomes against 82 for ad_221 with identical $664.08 spend. Consequently, ad_220 is selected for the Atlanta account to maximize first-basket fulfillment."
+  "rationale": "The trial compared ad_220 and ad_221 with an equal spend of $664.08 each. Ad_220 is approved for rollout as it achieved a superior CPO of $6.04 versus $8.10 for ad_221, both passing the substitution rate limit of 10.0%. The test successfully measured performance across video segments, with ad_220 demonstrating higher engagement metrics in the 00:06-00:08 timestamp window."
 }

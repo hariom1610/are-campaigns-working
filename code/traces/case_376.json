@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_205",
       "element": "CTA",
       "reference": "Sign Up",
-      "proposed_change": "Change CTA from 'Sign Up' to 'Learn More' to test if informational friction impacts checkout conversion rates for Stripe Payment Links.",
-      "reason": "The winning variant ad_205 currently uses 'Sign Up', while the runner-up used 'Learn More'; isolating the CTA allows us to determine if the superior CPO of $7.87 is driven by the CTA or the video visual content.",
+      "proposed_change": "Change CTA from 'Sign Up' to 'Learn More' to isolate if the conversion delta is driven by the CTA versus the visual persona-based content.",
+      "reason": "Ad_205 (Sign Up) outperformed Ad_204 (Learn More) with a CPO of $7.87 vs $10.65; this follow-up isolates the CTA influence while keeping visual assets constant.",
       "source_id": "ab-test_376"
     }
   ],
@@ -104,8 +104,8 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_205 with original 'Sign Up' CTA",
-        "ad_205 with new 'Learn More' CTA"
+        "Ad_205 with 'Sign Up' CTA",
+        "Ad_205 with 'Learn More' CTA"
       ],
       "varied": [
         "CTA"
@@ -113,11 +113,12 @@
       "held_fixed": [
         "Audience",
         "Placement",
+        "Visual content",
+        "Ad copy",
         "Offer",
-        "Destination",
-        "Video content"
+        "Destination"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a live_mode_misrouting_rate <= 2.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the live_mode_misrouting_rate remains <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +183,5 @@
       "detail": "Video segment 00:21–00:23 had 26 CTA clicks."
     }
   ],
-  "rationale": "Ad_205 is the winning variant with a cost_per_outcome of $7.87 compared to $10.65 for ad_204, both meeting the secondary metric limit of 0.0% misrouting. As of 2026-10-23, ad_205 is approved for rollout as it successfully processed 46 qualifying outcomes against a $362.2 spend in ab-test_376. The follow-up test will isolate the CTA influence while keeping all other variables constant to refine performance."
+  "rationale": "Ad_205 is approved for rollout because it achieved 46 outcomes at a lower CPO of $7.87 compared to Ad_204's 34 outcomes at $10.65. Both variants maintained a 0.0% live_mode_misrouting_rate, well within the 2.0% secondary limit. The A/B test results from ab-test_376 confirmed that ad_205 is the superior creative performer."
 }

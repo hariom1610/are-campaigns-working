@@ -108,9 +108,9 @@
     {
       "ad_variant_id": "ad_127",
       "element": "visual_summary",
-      "reference": "young woman eating a Hershey's bar on a crowded train",
-      "proposed_change": "Introduce an isolated, high-definition 0.5-second macro shot of the Affogato flavor bar packaging before the montage begins.",
-      "reason": "Testing whether isolated flavor focus improves qualified orders addresses the draft creative question while maintaining the existing train setting.",
+      "reference": "The video starts with a young woman eating a Hershey's bar on a crowded train",
+      "proposed_change": "Introduce an isolated close-up shot of the Affogato flavor in the opening 0-2 seconds before the montage.",
+      "reason": "Isolating a single flavor shot tests the hypothesis that early product focus increases qualified orders, addressing the objective of lowering cost_per_outcome.",
       "source_id": "ad_127"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Standard montage showing multiple bars",
-        "Isolated flavor-first shot focusing on Affogato"
+        "Standard montage opening",
+        "Isolated Affogato first-flavor shot opening"
       ],
       "varied": [
-        "Opening visual frame composition"
+        "Initial visual segment focus"
       ],
       "held_fixed": [
-        "CTA 'Shop Now'",
-        "Train setting background",
-        "Brand messaging"
+        "CTA",
+        "Ad copy",
+        "Targeting scope"
       ],
-      "decision_rule": "Prioritize lower cost_per_outcome while maintaining a featured_bar_substitution_rate <= 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome, provided it maintains a featured_bar_substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +191,5 @@
       "detail": "ad_128 ran in Midwest on 2026-04-24 and spent $1593.44."
     }
   ],
-  "rationale": "The current $160 budget is allocated with $60 to ad_127 and $90 to ad_128, leaving $10 unallocated. Ad_127 provides a lower cost per outcome ($4.98) than ad_128 ($7.66), and both meet the required substitution rate limit of 10.0%, whereas ad_129 exceeds it with a 15.38% substitution value. The proposed creative test should not affect today’s spend until the test is officially approved for deployment."
+  "rationale": "The current $160 budget is split $60 to ad_127 and $90 to ad_128, with $10 unallocated. Ad 127 is more cost-efficient ($3.56 primary value vs $7.66 for ad 128) but currently fails the secondary limit (15.38% substitution rate), while ad 128 and ad 127 (original) meet the 10.0% substitution limit. The proposed creative test should not affect today’s spend until it is officially approved, as the current allocations are locked for the $160 budget."
 }

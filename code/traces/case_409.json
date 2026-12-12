@@ -78,10 +78,10 @@
     {
       "ad_variant_id": "ad_213",
       "element": "visual_summary",
-      "reference": "woman standing with crossed arms while holding a cordless drill",
-      "proposed_change": "Replace the image of the woman holding a drill with an action shot of a person actively installing the wall-anchor kit.",
-      "reason": "The current visual implies the task is completed or static; a more instructional visual could improve conversion intent while maintaining the successful safety messaging.",
-      "source_id": "ad_213"
+      "reference": "Anchoring furniture keeps homes safer",
+      "proposed_change": "Update the on-screen text to directly highlight the 'Free' offer prominence alongside the safety messaging.",
+      "reason": "Ad 213 is the winner with a $14.07 CPO compared to $19.15 for Ad 212; improving the clarity of the free offer may further boost outcomes.",
+      "source_id": "ab-test_409"
     }
   ],
   "comparisons": [
@@ -104,21 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_213 (Current high-performer with drill-holding visual)",
-        "ad_213-modified (Proposed installation-action visual)"
+        "Current ad_213 (safety-focused visual with drill/child)",
+        "Modified ad_213 (updated on-screen text emphasizing free offer)"
       ],
       "varied": [
-        "visual_summary"
+        "on-screen text emphasis"
       ],
       "held_fixed": [
         "audience",
         "placement",
-        "ad_copy",
         "offer",
         "destination",
         "CTA"
       ],
-      "decision_rule": "Select the variant with the lower cost_per_outcome, provided kit_eligibility_rejection_rate remains <= 12.0%."
+      "decision_rule": "Select the variant that yields the lowest Cost Per Outcome (CPO) while maintaining a kit_eligibility_rejection_rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -179,5 +178,5 @@
       "detail": "Completed comparison ab-test_409 across arm_01,arm_02."
     }
   ],
-  "rationale": "The completed A/B test ab-test_409 confirms ad_213 achieved a superior cost-per-outcome of $14.07 compared to ad_212 at $19.15, while maintaining a kit_eligibility_rejection_rate of 8.82%. Consequently, ad_213 is the optimal creative to roll out today as it successfully meets the secondary metric limit of <= 12.0%. The proposed follow-up test isolates the visual element to determine if active installation imagery can further improve the current performance baseline."
+  "rationale": "Ad 213 is recommended for live rollout as it achieved 49 qualifying outcomes at a lower CPO of $14.07 compared to Ad 212's $19.15. Both variants currently satisfy the secondary metric constraint with rejection rates of 8.82% and 9.8% respectively, both well under the 12.0% threshold. The proposed follow-up test isolates on-screen copy adjustments to further optimize the conversion efficiency of the best-performing creative."
 }

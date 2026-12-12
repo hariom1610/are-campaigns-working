@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_207",
       "element": "cta",
       "reference": "Sign Up",
-      "proposed_change": "Update CTA to 'Open the starter exercise' to align with the specific workflow task described in ad_copy.",
-      "reason": "ad_207 outperformed ad_206 with a CPO of $11.27 vs $15.26, and aligning the CTA to the task may further reduce friction.",
+      "proposed_change": "Update CTA to 'Open the starter exercise' to align with the higher conversion copy style observed in previous tests.",
+      "reason": "Ad_207 achieved a superior CPO of $11.27 compared to Ad_206's $15.26; standardizing the CTA may further refine conversion efficiency.",
       "source_id": "ad_207"
     }
   ],
@@ -104,21 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_207 with current 'Sign Up' CTA",
-        "ad_207 with revised 'Open the starter exercise' CTA"
+        "Ad_207 with 'Sign Up' CTA",
+        "Ad_207 with 'Open the starter exercise' CTA"
       ],
       "varied": [
-        "cta"
+        "CTA"
       ],
       "held_fixed": [
-        "ad_copy",
-        "visual_summary",
-        "audience",
-        "placement",
-        "offer",
-        "destination"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "Ad Copy"
       ],
-      "decision_rule": "Select the variant that maintains a first_exercise_test_failure_rate <= 12.0% while achieving the lowest cost_per_outcome."
+      "decision_rule": "Select the variant that maintains a first_exercise_test_failure_rate <= 12.0% while achieving the lowest CPO."
     }
   ],
   "evidence_refs": [
@@ -187,5 +186,5 @@
       "detail": "Video segment 00:00–00:02 had 48 CTA clicks."
     }
   ],
-  "rationale": "Ad_207 is currently approved for rollout after achieving a confirmed CPO of $11.27 and a 8.7% failure rate, both outperforming ad_206. The previous experiment verified that changing the CTA and visual presentation from ad_206 to ad_207 successfully lowered CPO while remaining under the 12% failure limit. Ad_207 can go live immediately as it meets all success criteria."
+  "rationale": "Ad_207 is the rollout-ready creative, having achieved 42 outcomes at a $11.27 CPO and a passing 8.7% failure rate, outperforming Ad_206's $15.26 CPO. Both ads were tested with identical $473.16 spend and successfully cleared the secondary metric limit of 12.0%. The proposed A/B test isolates the CTA as the single variable to determine if the specific 'Open the starter exercise' directive can further improve upon the current $11.27 CPO."
 }

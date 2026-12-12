@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_64",
       "element": "ad_copy",
       "reference": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
-      "proposed_change": "Rewrite copy to be more plain by explicitly stating: 'Open the app, sign in, and join your first contest in seconds.'",
-      "reason": "The current ad_64 copy is vague; explicitly explaining the steps of the first session as requested will clarify the process and potentially improve verified open rates.",
+      "proposed_change": "Rewrite copy to focus on explicit, step-by-step instructions for completing the first app open session instead of the current hypothetical question.",
+      "reason": "Aligns with the objective of improving verified opens by reducing friction in user understanding of the post-install process.",
       "source_id": "ad_64"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Current ad_64 copy focusing on 'seeing what the first session looks like'",
-        "Test: Revised ad_64 copy providing plain, step-by-step instructions for the first session"
+        "Control: Current copy in ad_64 focusing on winning scenarios.",
+        "Test: Revised copy explaining the mechanics of the first session plainly."
       ],
       "varied": [
         "ad_copy"
       ],
       "held_fixed": [
+        "CTA",
         "visual_summary",
-        "cta",
         "scope_id"
       ],
-      "decision_rule": "Select the variant with the lower cost_per_outcome, provided it maintains an install_eligibility_rejection_rate <= 5.0%."
+      "decision_rule": "Select the arm that minimizes cost_per_outcome while maintaining an install_eligibility_rejection_rate <= 5.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +191,5 @@
       "detail": "ad_64 ran in designated area B on 2026-09-04 and spent $983.58."
     }
   ],
-  "rationale": "Currently, ad_63 is allocated $50 in scope_1445 and ad_64 is allocated $80 in scope_1446, with $10 unallocated. The proposed creative test should not affect today's spend because the test is awaiting approval. Ad_63 currently achieves a primary_value of 3.03 and secondary_value of 2.8, while ad_64 achieves a primary_value of 4.2 and secondary_value of 2.65, both meeting the secondary limit of <= 5.0%."
+  "rationale": "The current allocation is $50 to ad_63 (scope_1445) and $80 to ad_64 (scope_1446), with $10 remaining unallocated. Ad_63 achieves a primary_value of 3.03 and a secondary_value of 2.8%, while ad_64 shows a primary_value of 4.2 and a secondary_value of 2.65%, both meeting the 5.0% rejection limit. The proposed creative comparison should not affect today's spend as the test is currently awaiting approval."
 }

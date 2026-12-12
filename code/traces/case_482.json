@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_102",
       "element": "cta",
-      "reference": "cta: null",
-      "proposed_change": "Add a specific direct-response CTA such as 'Order Now for Pickup' to the visual layout.",
-      "reason": "The ad currently lacks a CTA, which likely contributes to the zero qualifying outcomes despite the spend of $454.72.",
+      "reference": "null",
+      "proposed_change": "Add a clear, direct call-to-action such as 'Order your Tiramisu tea now' to prompt user interaction.",
+      "reason": "The current ad lacks a CTA, which likely contributes to the zero qualifying outcomes despite a spend of 454.72 USD.",
       "source_id": "ad_102"
     }
   ],
@@ -89,17 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Original ad_102 with static polaroid visual",
-        "Modified ad_102 including an explicit 'Order Now' CTA"
+        "ad_102 current version",
+        "ad_102 with added CTA button"
       ],
       "varied": [
         "cta"
       ],
       "held_fixed": [
-        "ad_copy",
-        "visual_summary"
+        "visual_summary",
+        "ad_copy"
       ],
-      "decision_rule": "Prioritize the arm with the lowest cost_per_outcome provided the paid_pickup_cancellation_rate remains <= 8.0%."
+      "decision_rule": "Select variant with lower cost_per_outcome, provided paid_pickup_cancellation_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +152,5 @@
       "detail": "ad_102 ran in scope_575 on 2026-06-28 and spent $227.36."
     }
   ],
-  "rationale": "As of 2026-07-22, ad_102 has recorded zero qualifying outcomes, meeting the specific account note criterion to initiate a follow-up creative test. While ad_101 achieved a confirmed cost_per_outcome of 11.25, ad_102 requires a structural change to its CTA to address the lack of conversion performance. Both variants satisfy the secondary metric limit of a paid_pickup_cancellation_rate <= 8.0%, with ad_102 currently at 5.56%."
+  "rationale": "Ad_102 currently reports zero qualifying outcomes with 454.72 USD in spend, justifying a follow-up creative test as requested. We can commit to this test because ad_102's current cohort has a settled count of zero fulfilled paid orders. Both ads maintain a secondary metric value within the 8.0% limit, with ad_102 at 5.56% and ad_101 at 5.94%."
 }

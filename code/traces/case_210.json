@@ -80,7 +80,7 @@
       "element": "cta",
       "reference": "Open the starter exercise",
       "proposed_change": "Change CTA to 'Sign Up' to match the successful conversion flow seen in ad_136.",
-      "reason": "ad_135 currently has pending primary outcomes and zero qualifying outcomes, suggesting the current CTA is not driving completion compared to the sign-up flow.",
+      "reason": "ad_135 currently has pending primary_status, and aligning the CTA with the high-performing ad_136 may improve outcome capture.",
       "source_id": "ad_135"
     }
   ],
@@ -90,16 +90,16 @@
       "comparison_id": null,
       "arms": [
         "ad_135 with updated 'Sign Up' CTA",
-        "ad_136 with current 'Sign Up' CTA"
+        "ad_136 with existing 'Sign Up' CTA"
       ],
       "varied": [
-        "ad_copy"
+        "ad_copy messaging"
       ],
       "held_fixed": [
         "cta",
-        "scope_id"
+        "scope_427"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome provided that the first_exercise_test_failure_rate remains <= 12.0%."
+      "decision_rule": "Prioritize the creative that achieves the lowest cost_per_outcome while maintaining a first_exercise_test_failure_rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +152,5 @@
       "detail": "ad_135 ran in scope_428 on 2026-09-15 and spent $293.9."
     }
   ],
-  "rationale": "Ad_135 currently has a settled count of zero qualifying outcomes, meeting the account note criteria for a follow-up creative test. While ad_136 has confirmed 55 qualifying outcomes with a secondary failure rate of 10.47%, ad_135 remains pending with a secondary failure rate of 10.16%, both of which are within the 12.0% limit."
+  "rationale": "Ad_135 currently has a pending primary_value and zero qualifying_outcomes, meeting the condition for a follow-up creative test. Because ad_136 has a confirmed primary_value of 12.69 and a confirmed secondary_value of 10.47 (within the 12.0% limit), we should commit to refining ad_135 to improve its status. The test should continue until ad_135 generates measurable outcomes to compare against the established benchmark of ad_136."
 }

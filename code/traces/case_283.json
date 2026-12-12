@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_41",
       "element": "visual_summary",
       "reference": "The ad begins with a man talking to a therapist about his anxiety regarding switching phone brands.",
-      "proposed_change": "Introduce a specific Google Pixel device visual comparison during the therapist dialogue scene to directly address switcher friction.",
-      "reason": "Peer ad_42 highlights compatibility benefits; directly addressing the anxiety of switching specifically to Google Pixel may lower the primary_value cost_per_outcome below 6.92.",
+      "proposed_change": "Introduce a Google Pixel device representation in the therapist office scene to contextualize the switching anxiety.",
+      "reason": "Peer ad_42 highlights compatibility with other phones; leveraging Pixel imagery targets the primary switcher segment more effectively for engagement tracking.",
       "source_id": "ad_41"
     }
   ],
@@ -89,19 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Ad copy focused on chat migration (ad_41)",
-        "Ad copy focused on Quick Share photo interoperability (ad_42)"
+        "Ad copy focused on RCS/group chat continuity (ad_41)",
+        "Ad copy focused on Quick Share compatibility (ad_42)"
       ],
       "varied": [
-        "ad_copy",
-        "visual_summary"
+        "Messaging focus (RCS vs. Quick Share)"
       ],
       "held_fixed": [
-        "cta",
-        "target_audience",
-        "brand"
+        "CTA (Learn More)",
+        "Brand (Samsung)",
+        "Scope (scope_1210)"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an eligible_fold8_return_rate <= 10.0%."
+      "decision_rule": "Prioritize arm with lowest cost_per_outcome provided eligible_fold8_return_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -154,5 +153,5 @@
       "detail": "Referenced delivery delivery_2143 (ad_44) on 2026-03-17, spend $1080.0, 101050 impressions, 4140 clicks."
     }
   ],
-  "rationale": "As of 2026-03-28, ad_41 achieves a primary_value of 6.92 USD per outcome, while ad_42 costs 9.44 USD, both meeting the secondary return rate limit of 10.0%. Given the 160.0 USD budget, spend for retained Fold8 switcher orders is viable for ad_41, which currently shows a superior primary_value. Using Google Pixel as a benchmark is feasible for creative tests, provided the secondary_metric remains below the 10.0% threshold."
+  "rationale": "For retained Fold8 switchers, ad_41 yielded a lower cost_per_outcome of 6.92 compared to 9.44 for ad_42, both meeting the secondary return rate limit of 10.0%. Given the 160.0 USD budget as of 2026-03-28, continued spend on ad_41 remains efficient as it maintains a confirmed secondary_value of 7.69%. Google Pixel can be utilized as a benchmark for engagement targeting by visualizing the cross-platform friction addressed in delivery_2143."
 }

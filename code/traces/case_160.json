@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_21",
       "element": "visual_summary",
       "reference": "smiling postal worker standing in front of a lit Christmas tree",
-      "proposed_change": "Introduce a specific Lindt-style gold-foil aesthetic overlay or character element during the postal worker reveal.",
-      "reason": "Peer creative ad_23 suggests that simplifying visual messaging while maintaining the 'Secret Santa' theme improves clarity, and aligning visual cues with Lindt-style premium indicators can test if higher engagement thresholds are possible.",
+      "proposed_change": "Incorporate a physical, branded 'Lindt' chocolate bar interaction instead of a generic purple parcel to test if brand-specific product recognition lowers the engagement cost threshold.",
+      "reason": "Ad 21 achieves a superior cost_per_outcome of $8.11 compared to Ad 23's $11.35; adding product-specific human interaction as seen in the peer ad's postal worker setup may improve conversion efficiency.",
       "source_id": "ad_21"
     }
   ],
@@ -89,18 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Standard Cadbury creative with human-centric storytelling",
-        "Modified creative featuring premium aesthetic triggers to test engagement targets"
+        "Ad 21: High-production postal worker narrative",
+        "Ad 23: Minimalist motion-graphic text overlay"
       ],
       "varied": [
-        "Visual content style",
-        "Engagement-focused text overlays"
+        "Visual storytelling approach"
       ],
       "held_fixed": [
-        "CTA: Learn More",
-        "Ad copy: What if you could send a free gift, in secret, to someone special?"
+        "ad_copy",
+        "cta",
+        "scope_1144"
       ],
-      "decision_rule": "Select the variant that optimizes cost_per_outcome while maintaining a rejected_eligible_area_claim_rate <= 8.0%."
+      "decision_rule": "Select variant with the lowest cost_per_outcome provided the rejected_eligible_area_claim_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +153,5 @@
       "detail": "Referenced delivery delivery_2050 (ad_20) on 2026-12-02, spend $735.84, 58023 impressions, 1539 clicks."
     }
   ],
-  "rationale": "Lindt can be used to set a target because ad_21 currently achieves a cost per outcome of 8.11 USD compared to 11.35 USD for ad_23, both falling well within the 8.0% rejected claim rate limit. For confirmed free-gift claims, a spend of 1135.4 USD per ad remains efficient as both variants currently meet the secondary metric limit. Per delivery_2050, ad_21 is the superior performer for scaling given its lower primary value."
+  "rationale": "Ad 21 is the most efficient candidate with a confirmed cost_per_outcome of $8.11 and a secondary claim rate of 4.0%, both meeting the primary and secondary limit requirements. Given that both Ad 21 and Ad 23 spend $1135.40 in scope_1144, the current total budget of $135 should be allocated to Ad 21 to maximize confirmed free-gift claims. Lindt engagement metrics can be used as a benchmark because Ad 21's 4.0% claim rate successfully stays well below the 8.0% threshold."
 }

@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_207",
       "element": "cta",
       "reference": "Sign Up",
-      "proposed_change": "Change CTA from 'Sign Up' to 'Open the starter exercise'",
-      "reason": "ad_207 outperformed ad_206 in cost_per_outcome ($11.27 vs $15.26), but ad_206 uses the more contextually relevant 'Open the starter exercise' CTA which may drive higher intent.",
+      "proposed_change": "Update CTA to 'Open the starter exercise'",
+      "reason": "Ad_207 currently outperforms ad_206 with a lower CPO of $11.27 vs $15.26 and meets the failure rate limit of 8.7%. Aligning the CTA with the higher-converting ad_206's copy may further reduce friction for the qualifying cohort.",
       "source_id": "ab-test_246"
     }
   ],
@@ -104,21 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_207 with current 'Sign Up' CTA",
-        "ad_207 with new 'Open the starter exercise' CTA"
+        "ad_207 with 'Sign Up' CTA",
+        "ad_207 with 'Open the starter exercise' CTA"
       ],
       "varied": [
-        "CTA copy"
+        "CTA"
       ],
       "held_fixed": [
-        "Ad copy",
-        "Visuals",
         "Audience",
         "Placement",
+        "Ad copy",
+        "Visual summary",
         "Offer",
         "Destination"
       ],
-      "decision_rule": "Select the variant that maintains a first_exercise_test_failure_rate <= 12.0% while achieving a lower cost_per_outcome."
+      "decision_rule": "Select the variant with the lowest CPO provided the first_exercise_test_failure_rate remains <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -187,5 +187,5 @@
       "detail": "Video segment 00:00–00:02 had 48 CTA clicks."
     }
   ],
-  "rationale": "Ad_207 is currently the winner with a $11.27 cost_per_outcome and a 8.7% failure rate, which sits well below the 12.0% limit. The existing test compared ad_207 and ad_206, confirming both passed the failure rate threshold, but ad_207 is more efficient. We will now isolate the CTA variable to test if the specific instructional language found in ad_206 can improve performance when applied to the winning visual structure of ad_207."
+  "rationale": "Ad_207 is the winner of the analyzed ab-test_246 with a CPO of $11.27 and an 8.7% failure rate, which is below the 12.0% limit. The test results confirm ad_207 outperformed ad_206, which had a CPO of $15.26 and an 8.96% failure rate. By isolating the CTA variable in a follow-up test, we can determine if the copy style used in ad_206 can improve performance for the rollout-ready ad_207."
 }

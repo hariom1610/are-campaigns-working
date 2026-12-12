@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_09",
       "element": "visual_summary",
-      "reference": "bronze-colored Milanese loop band",
-      "proposed_change": "Introduce a variation featuring the pastel color palette observed in ad_11 for the Apple Watch Milanese loop band.",
-      "reason": "ad_11 uses multi-color pastel visuals to drive interest, which can be leveraged to refresh the static presentation of the Apple Watch in ad_09.",
+      "reference": "bronze-colored Milanese loop band and a red heart rate interface",
+      "proposed_change": "Introduce a pastel-colored background motif in the Apple Watch imagery similar to the multi-layered visual aesthetic of ad_11.",
+      "reason": "Peer analysis of ad_11 shows visual layering improves distinctness for high-ticket electronics, and aligning the watch display with the pastel background style may unify the Target-Apple brand aesthetic to potentially improve click-through-to-conversion performance.",
       "source_id": "ad_11"
     }
   ],
@@ -89,18 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Target Apple Watch Series 12 creative (ad_09)",
-        "Target AirPods Max 2 creative (ad_11)"
+        "ad_09 (Apple Watch Series 12) with current Target Circle Card promotional copy",
+        "ad_11 (AirPods Max 2) with integrated Best Buy benchmark engagement target"
       ],
       "varied": [
-        "featured product type",
-        "visual color palette"
+        "engagement target KPI",
+        "product category"
       ],
       "held_fixed": [
         "Target Circle Card 5% savings offer",
-        "Shop Now CTA"
+        "budget allocation of $125.00",
+        "CTA: Shop Now"
       ],
-      "decision_rule": "Select the arm that maximizes confirmed qualifying outcomes while maintaining a late_gift_fulfillment_rate <= 6.0%."
+      "decision_rule": "Prioritize arm with higher net fulfilled outcomes (Targeting 320+ units) provided late_gift_fulfillment_rate remains <= 6.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +154,5 @@
       "detail": "Referenced delivery delivery_2290 (ad_10) on 2026-12-09, spend $908.16, 90480 impressions, 1740 clicks."
     }
   ],
-  "rationale": "For ad_09, the 320 confirmed Apple units were delivered at a late gift fulfillment rate of 2.7%, while ad_11 yielded 256 units at 4.0%. Since both are below the 6.0% limit, ad_09 is the superior unit driver, and continuing spend on this variant is justified for maximizing confirmed outcomes."
+  "rationale": "Ad_09 is currently the top performer with 320 confirmed fulfilled units compared to ad_11's 256 units. Both creatives currently satisfy the secondary limit with ad_09 at a 2.7% fulfillment rate and ad_11 at 4.0%, both well under the 6.0% threshold. Using Best Buy's performance metrics is feasible as an engagement target to optimize the current $125.0 budget toward the higher-converting Apple Watch unit volume."
 }

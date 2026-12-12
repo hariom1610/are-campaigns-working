@@ -87,7 +87,7 @@
         "This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placin"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA treatment ran on Instagram feed in Colorado on 2026-09-04."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-09-04."
       ],
       "finding": "arm_01 (ad_97, delivery_651): $486.92 spend, 84 outcomes (CPO $5.8), seven_day_uninstall_rate 9.47% (63/665, PASS); arm_02 (ad_174, delivery_652): $486.92 spend, 147 outcomes (CPO $3.31), seven_day_uninstall_rate 8.85% (70/791, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

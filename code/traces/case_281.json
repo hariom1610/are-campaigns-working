@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_135",
       "element": "cta",
       "reference": "Open the starter exercise",
-      "proposed_change": "Update CTA to 'Check tests and submit' to align with the specific workflow requirements described in the secondary metric guidelines.",
-      "reason": "The current CTA is misaligned with the requirement that developers must verify test passes before submission, which likely contributed to the zero qualifying outcomes.",
+      "proposed_change": "Change CTA to 'Start Your Review' to emphasize the specific action requested in the account note.",
+      "reason": "The ad_135 has zero qualifying_outcomes, suggesting the current CTA does not clearly prompt users to complete the required exercise for review submission.",
       "source_id": "ad_135"
     }
   ],
@@ -89,8 +89,8 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Current ad_135 with existing CTA",
-        "Modified ad_135 with test-focused CTA"
+        "Current ad_135 (control) with original CTA",
+        "Revised ad_135 with action-oriented CTA"
       ],
       "varied": [
         "cta"
@@ -99,7 +99,7 @@
         "ad_copy",
         "visual_summary"
       ],
-      "decision_rule": "The test should proceed only if ad_135 maintains a secondary_metric (failure rate) <= 12.0% while increasing primary_value outcomes above zero."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a first_exercise_test_failure_rate <= 12.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +152,5 @@
       "detail": "ad_135 ran in scope_470 on 2026-09-13 and spent $220.16."
     }
   ],
-  "rationale": "Ad_135 currently has zero qualifying outcomes and a confirmed secondary_metric failure rate of 10.16%, which meets the 12.0% limit. Per account instructions, we can commit a follow-up test for ad_135 because the current cohort has a settled count of zero qualifying outcomes."
+  "rationale": "Ad_135 currently has zero qualifying_outcomes and a settled count of zero, meeting the account note criteria to proceed with a follow-up creative test. Ad_136 is already performing with 44 qualifying_outcomes and a secondary_value of 10.47%, which is within the 12.0% limit. We can commit the remaining 63 USD in unallocated budget to test the effectiveness of revised messaging in ad_135 to drive developer engagement."
 }

@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_58",
       "element": "ad_copy",
       "reference": "Schedule a test post / Open on the calendar",
-      "proposed_change": "Incorporate 'Scheduling checklist' from ad_61 to provide clearer user value proposition.",
-      "reason": "ad_58 has zero qualifying outcomes; aligning copy with the higher-performing ad_61 may improve engagement.",
+      "proposed_change": "Incorporate a value-driven hook such as 'Automate your cross-posting workflow' to distinguish it from ad_61",
+      "reason": "ad_58 currently lacks the descriptive context present in ad_61, contributing to its stagnant outcome performance",
       "source_id": "ad_58"
     }
   ],
@@ -89,17 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_58 with current calendar-focused copy",
-        "ad_58 with revised checklist-focused copy"
+        "ad_58: Current baseline copy",
+        "ad_58_revised: Value-oriented copy"
       ],
       "varied": [
         "ad_copy"
       ],
       "held_fixed": [
-        "cta",
-        "visual_summary"
+        "visual_summary",
+        "cta"
       ],
-      "decision_rule": "Proceed with A/B test only if ad_58 qualifying outcomes remain zero, ensuring primary cost_per_outcome objective is met while keeping secondary_metric <= 12.0%."
+      "decision_rule": "Prioritize the variant with the lowest cost_per_outcome provided that the two_channel_publication_failure_rate remains below 12.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +152,5 @@
       "detail": "ad_58 ran in scope_460 on 2026-03-16 and spent $132.56."
     }
   ],
-  "rationale": "Ad_58 currently shows null qualifying outcomes with a spend of 265.16 USD, while ad_61 has achieved 44 outcomes. Both ads maintain a secondary_metric well within the 12.0% failure limit at 10.32% and 10.11% respectively. Given the stagnant performance of ad_58, a creative refresh is required to potentially stimulate outcome generation before further budget is committed."
+  "rationale": "As of 2026-04-07, ad_58 has spent $265.16 with zero qualifying outcomes, while ad_61 achieved 44 outcomes at a cost of $7.16 per outcome. Since ad_58's current cohort has a settled count of zero qualifying outcomes, we are eligible to launch the follow-up creative test. Both ads currently meet the secondary metric limit of a 12.0% publication failure rate, with ad_58 at 10.32% and ad_61 at 10.11%."
 }

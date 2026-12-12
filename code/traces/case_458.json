@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Barnes & Noble treatment in Northeast. Added an opening line to the existing ad copy. The caption opens with “Check when the Cozy Cottage playset can arrive before ordering.” The button reads “Shop now”."
+        "This is the Barnes & Noble control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottag"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble treatment ran on Instagram feed in Northeast on 20"
       ],
       "finding": "arm_01 (ad_50, delivery_587): $728.28 spend, 98 outcomes (CPO $7.43), late_gift_delivery_rate 7.14% (43/602, PASS); arm_02 (ad_159, delivery_588): $728.28 spend, 161 outcomes (CPO $4.52), late_gift_delivery_rate 7.08% (48/678, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

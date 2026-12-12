@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_113",
-      "element": "cta",
-      "reference": "ad_113 currently has null for cta",
-      "proposed_change": "Add a clear CTA like 'Start your first project' or 'Publish now to verify'.",
-      "reason": "The current ad lacks a direct call to action, which contributes to the zero qualifying outcomes despite the secondary metric being met.",
+      "element": "ad_copy",
+      "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+      "proposed_change": "Incorporate a clear CTA such as 'Publish your project now' to address the lack of a current call-to-action.",
+      "reason": "The ad currently lacks a CTA, which may be contributing to the zero qualifying outcomes for ad_113 despite $352.45 in spend.",
       "source_id": "ad_113"
     }
   ],
@@ -90,16 +90,17 @@
       "comparison_id": null,
       "arms": [
         "ad_113 with newly added CTA",
-        "ad_113 original control with no CTA"
+        "ad_114 baseline"
       ],
       "varied": [
         "CTA presence"
       ],
       "held_fixed": [
-        "Ad copy content",
-        "Visual summary assets"
+        "Visual assets",
+        "Core ad copy",
+        "Targeting scope (scope_534)"
       ],
-      "decision_rule": "Prioritize the arm that drives qualifying outcomes while keeping the post_publish_verification_failure_rate <= 10.0%."
+      "decision_rule": "Maintain test if ad_113 yields qualifying outcomes, while ensuring post_publish_verification_failure_rate remains <= 10.0% to prioritize cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -152,5 +153,5 @@
       "detail": "ad_113 ran in scope_535 on 2026-01-11 and spent $176.25."
     }
   ],
-  "rationale": "Ad_113 currently shows zero qualifying outcomes for verified first published projects, triggering the requirement for a follow-up test. While ad_114 achieved 50 outcomes at a primary value of 8.37, ad_113 has spent 352.45 USD without a single success. We can commit to this creative revision immediately because ad_113 meets the secondary verification failure threshold of 7.41%."
+  "rationale": "Ad_113 currently has a qualifying outcome count of null and zero verified projects, warranting a follow-up test per account instructions. While ad_114 has generated 50 qualifying outcomes at a cost of 8.37, ad_113 has spent 352.45 with no outcomes. We can commit to the proposed creative revision for ad_113 to potentially improve its performance, provided the secondary metric remains below the 10.0% threshold."
 }

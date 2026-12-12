@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_208",
       "element": "visual_summary",
-      "reference": "young woman eating a Hershey's bar on a crowded train",
-      "proposed_change": "Incorporate a high-contrast close-up of the Salted Caramel and Affogato packaging within the first 00:00–00:01 segment.",
-      "reason": "ad_208 outperformed ad_209 in CPO ($7.84 vs $10.55), but its current opening is less descriptive of the specific new product variants than ad_209's close-ups.",
+      "reference": "The video starts with a young woman eating a Hershey's bar on a crowded train",
+      "proposed_change": "Incorporate a high-contrast close-up shot of the product packaging within the first second to mirror the higher engagement seen in ad_209.",
+      "reason": "ad_208 outperformed ad_209 in CPO ($7.84 vs $10.55), but ad_209's visual opening of product close-ups generated higher immediate interaction in the first segment.",
       "source_id": "ab-test_86"
     }
   ],
@@ -104,11 +104,11 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_208 baseline with current train imagery",
-        "ad_208 test with added product close-up overlay"
+        "ad_208 with original lifestyle-focused opening",
+        "ad_208 with injected product-focused opening (close-up of Salted Caramel and Affogato bars)"
       ],
       "varied": [
-        "Initial video segment visual content"
+        "visual_opening_segment"
       ],
       "held_fixed": [
         "ad_copy",
@@ -118,7 +118,7 @@
         "offer",
         "destination"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a featured_bar_substitution_rate <= 10.0%."
+      "decision_rule": "Prioritize ad_208 for live deployment as it achieves a lower CPO ($7.84) while maintaining a substitution rate of 6.52%, well below the 10.0% limit."
     }
   ],
   "evidence_refs": [
@@ -187,5 +187,5 @@
       "detail": "Video segment 00:01–00:02 had 102 CTA clicks."
     }
   ],
-  "rationale": "The A/B test results from ab-test_86 confirm that ad_208 is the superior choice, delivering 101 outcomes at a CPO of $7.84 compared to ad_209's 75 outcomes at $10.55. Both variants passed the substitution threshold, with ad_208 achieving a 6.52% rate and ad_209 achieving 7.41%. Consequently, ad_208 is cleared for immediate rollout, and we will isolate the visual opening as the variable for the next testing phase to optimize conversion lift."
+  "rationale": "The A/B test ab-test_86 confirms ad_208 is the superior performer with 101 outcomes at a $7.84 CPO compared to ad_209's 75 outcomes at $10.55 CPO. Both variants passed the secondary constraint with substitution rates of 6.52% and 7.41% respectively, both below the 10.0% threshold. Given these results, ad_208 is approved for immediate rollout, with future testing focused on isolating the impact of product-first versus lifestyle-first visual openings."
 }

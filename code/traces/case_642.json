@@ -145,5 +145,5 @@
       "detail": "Completed comparison ab-test_642 across arm_01,arm_02."
     }
   ],
-  "rationale": "Allocate $140 to ad_191 in scope_1462 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+  "rationale": "Allocate $140 to ad_191 in scope_1462 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%. Fixed-cohort bounds for ad_191: 0.0% best-case, 2.0% worst-case <= 2.0%, 0 additional events tolerable beyond worst-case (at most 2 across unresolved); a settled or revised audit exceeding 2.0% (>2 total events) would change the decision."
 }

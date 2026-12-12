@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_92",
       "element": "ad_copy",
       "reference": "See available sizes for the Nike Air Monarch IV.",
-      "proposed_change": "Incorporate a specific size-selection utility or prominent size-guide overlay within the first 3 seconds of the ad.",
-      "reason": "Directly addresses the goal of providing an earlier size cue to reduce returns and improve long-term retention.",
+      "proposed_change": "Insert explicit size-fit guide overlay text: 'Standard fit - order half size up' immediately preceding the CTA.",
+      "reason": "Provides a direct size cue early in the journey to help manage returns, supporting the secondary metric goal of maintaining a return rate under 10.0%.",
       "source_id": "ad_92"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Arm A: Existing ad creative with standard sizing link",
-        "Arm B: Ad creative updated with an embedded size-selection visual cue"
+        "Control: Current ad_92 copy and visual.",
+        "Treatment: ad_92 with integrated size-fit guide overlay."
       ],
       "varied": [
-        "Sizing information visibility"
+        "Size cue overlay"
       ],
       "held_fixed": [
-        "Media spend of $27 per arm",
-        "One-time $6 setup fee",
-        "Target audience in California"
+        "Visual product shot",
+        "CTA placement",
+        "Audience segment"
       ],
-      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining an Air Monarch IV return rate <= 10.0%.",
+      "decision_rule": "Switch to Treatment if primary cost_per_outcome decreases while keeping eligible_air_monarch_iv_return_rate <= 10.0%.",
       "estimated_cost_usd": 60,
       "available_for_test_usd": 62,
       "fits_budget": true
@@ -190,5 +190,5 @@
       "detail": "ad_93 ran in New York on 2026-09-11 and spent $92.0."
     }
   ],
-  "rationale": "The total budget of $184.0 supports the $122 rollout allocation for California and New York, leaving $62 for testing. The $60 estimated test cost fits within the $62 balance, enabling the $27-per-arm requirement plus the $6 setup fee. Switching is justified if the new size-cue creative successfully lowers the secondary return rate below the 10.0% threshold while optimizing the primary cost_per_outcome metric."
+  "rationale": "The total budget of $184 covers the $122 rollout allocation and the $62 remaining for testing, which exceeds the required $60 test cost ($54 media plus $6 setup). The test is feasible as of 2026-09-23 because the $62 available balance allows for two arms of $27 each while meeting the minimum media spend threshold. Ad_92 currently meets the return rate limit (7.55%) while Ad_93 in scope_319 does not (13.11%), making Ad_92 the optimal control for testing size cues."
 }

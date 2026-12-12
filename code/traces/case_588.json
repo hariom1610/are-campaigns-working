@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_219",
-      "element": "visual_summary",
-      "reference": "white and navy blue Nike Air Monarch IV sneaker",
-      "proposed_change": "Substitute the all-black sneaker profile from ad_218 into the ad_219 visual template while maintaining existing copy.",
-      "reason": "ad_219 demonstrated superior performance with a $5.57 CPO compared to $7.51 for ad_218, and isolating the color variant will confirm if the color choice or the visual template drove the 1.94 USD efficiency gain.",
+      "element": "ad_copy",
+      "reference": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+      "proposed_change": "Update copy to specifically mention durability to test if it improves the return rate performance against the current 7.02% threshold.",
+      "reason": "Ad 219 outperformed ad 218 in CPO ($5.57 vs $7.51) while maintaining a safe return rate, making it the ideal base to refine for further outcome efficiency.",
       "source_id": "ab-test_588"
     }
   ],
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_219 (white and navy blue sneaker profile)",
-        "ad_219-variant (all-black sneaker profile)"
+        "ad_219 (current visual of white/navy sneaker with original copy)",
+        "ad_219 (white/navy sneaker with adjusted copy focusing on durability)"
       ],
       "varied": [
-        "sneaker colorway"
+        "ad_copy"
       ],
       "held_fixed": [
-        "ad_copy",
-        "cta",
         "audience",
         "placement",
-        "destination"
+        "offer",
+        "destination",
+        "CTA",
+        "visual_summary"
       ],
-      "decision_rule": "Select the variant with the lower cost_per_outcome provided the return rate remains <= 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the eligible_air_monarch_iv_return_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -178,5 +179,5 @@
       "detail": "Completed comparison ab-test_588 across arm_01,arm_02."
     }
   ],
-  "rationale": "The completed test (ab-test_588) showed ad_219 outperformed ad_218 with 93 outcomes at a $5.57 CPO, while both met the return rate limit (7.02% vs 7.14%). Ad_219 is selected for rollout as it fulfills the requirement to identify the top performer in scope_1353 while preserving the approved SKU presentation. The follow-up test isolates the colorway variable to determine if the visual presentation shift impacts the confirmed primary value."
+  "rationale": "The completed test (ab-test_588) compared ad_218 and ad_219, resulting in ad_219 winning with a lower CPO of $5.57 versus $7.51 for ad_218, both meeting the secondary return rate limit. Since ad_219 successfully fulfilled 93 outcomes with a return rate of 7.02%, it is cleared to go live today with the $125.0 budget. The follow-up test will isolate ad_copy modifications on ad_219 to further optimize performance while keeping all other variables constant."
 }

@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Flipkart treatment in Hyderabad. The caption opens with “Check delivery for your PIN code before browsing the first-order offer.” The button reads “Learn More”. Added an opening line to the existing ad copy. "
+        "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the c"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart control ran on Google display in Hyderabad on 2026-07-25."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart treatment ran on Google display in Hyderabad on 2026-07-25."
       ],
       "finding": "arm_01 (ad_85, delivery_640): $863.12 spend, 112 outcomes (CPO $7.71), first_order_delivery_failure_rate 9.09% (55/605, PASS); arm_02 (ad_172, delivery_641): $863.12 spend, 224 outcomes (CPO $3.85), first_order_delivery_failure_rate 8.85% (80/904, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

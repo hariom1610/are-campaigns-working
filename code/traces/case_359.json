@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_117",
       "element": "ad_copy",
       "reference": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
-      "proposed_change": "Incorporate a specific lifestyle benefit hook inspired by ad_118's narrative, such as: 'Stop guessing the fit—see how Soundgear Clips handle your toughest 5K training sessions.'",
-      "reason": "Ad 118 successfully utilized a specific narrative ('Signed up for a 5K') which drove higher engagement potential; shifting the copy to be more scenario-specific will improve click-through relevance.",
+      "proposed_change": "Incorporate specific activity-based text references similar to the ad_118 narrative, such as 'Training for a 5K? Experience open-ear comfort with Soundgear Clips.'",
+      "reason": "ad_118 leverages specific, relatable high-intensity scenarios that resonate better with active audiences, potentially improving the 6.44 primary cost-per-outcome of ad_118 compared to the 4.72 of ad_117.",
       "source_id": "ad_118"
     }
   ],
@@ -89,19 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Broad appeal lifestyle content focusing on aesthetics (ad_117)",
-        "Narrative-driven content focusing on training scenarios (ad_118)"
+        "Ad copy emphasizing lifestyle adventure and general fit (ad_117 variant)",
+        "Ad copy emphasizing specific training goals and 'camp' scenarios (ad_118 variant)"
       ],
       "varied": [
-        "ad_copy framing",
-        "visual narrative hook"
+        "ad_copy messaging structure"
       ],
       "held_fixed": [
-        "CTA ('Shop now')",
-        "Product focus (JBL Soundgear Clips)",
-        "Target audience segment"
+        "Product branding",
+        "CTA 'Shop now'",
+        "Targeting scope_1255"
       ],
-      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a secondary_metric return rate <= 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an eligible_soundgear_clips_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -154,5 +153,5 @@
       "detail": "Referenced delivery delivery_2203 (ad_122) on 2026-07-07, spend $893.09, 77407 impressions, 1518 clicks."
     }
   ],
-  "rationale": "Anker soundcore cannot be used to set the engagement target as the current data is exclusive to JBL, where ad_117 yielded a cost_per_outcome of 4.72 and ad_118 yielded 6.44. Both variants currently meet the secondary_metric limit of <= 10.0% return rate, with ad_117 at 8.33% and ad_118 at 7.14%. Client spend remains viable for both, as they are confirmed to meet the performance threshold based on the 165 and 121 retained orders respectively."
+  "rationale": "Anker soundcore cannot be used to set an engagement target because the objective is currently mapped to JBL Soundgear Clips, which have established performance metrics of 4.72 and 6.44 cost-per-outcome. The secondary metric for Soundgear Clips remains stable, with ad_117 at 8.33% and ad_118 at 7.14% return rates, both meeting the <= 10.0% limit. Given the total budget of 150.0 USD, client spend remains viable for both as long as they stay under the 10.0% return rate ceiling."
 }

@@ -86,8 +86,8 @@
       "ad_variant_id": "ad_72",
       "element": "ad_copy",
       "reference": "Near a participating Amul parlour in Parbhani?",
-      "proposed_change": "Move the specific parlour name to the start of the copy, e.g., 'Vidya Nagar, Parbhani: Drop in to see the scoops and treats available at our Amul parlour.'",
-      "reason": "Directly addresses the draft creative hypothesis that surfacing the location name first reduces location-based invalid campaign code errors.",
+      "proposed_change": "Move 'Vidya Nagar, Nandkheda Road, Parbhani' to the very beginning of the copy.",
+      "reason": "Directly addresses the draft creative question regarding whether showing the correct parlour name and location first reduces location errors.",
       "source_id": "ad_72"
     }
   ],
@@ -96,18 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_72 current copy (general call-out)",
-        "ad_72 modified copy (parlour name first)"
+        "ad_72 with location details prioritized in the copy",
+        "ad_72 with current location details placement"
       ],
       "varied": [
-        "ad_copy opening"
+        "copy hierarchy"
       ],
       "held_fixed": [
-        "CTA",
         "visual_summary",
-        "budget allocation"
+        "cta",
+        "target audience"
       ],
-      "decision_rule": "Prioritize the variant with the lowest secondary_value (invalid campaign code rate) while maintaining a primary_value (cost per outcome) below current benchmarks, provided it stays within the $135 shared cap."
+      "decision_rule": "Prioritize the variant with the lowest invalid_campaign_code_rate (subject to the <= 10.0% limit) while minimizing cost_per_outcome."
     }
   ],
   "evidence_refs": [
@@ -156,5 +156,5 @@
       "detail": "ad_71 ran in Nashik on 2026-05-05 and spent $677.65."
     }
   ],
-  "rationale": "The client has $15 left in unallocated budget from the $150 total, which can be applied toward next week's spend alongside the $135 shared cap effective 2026-05-18. Currently, ad_72 and ad_71 are performing within the secondary limit of <= 10.0%, with ad_72 at 8.0% and ad_71 at 9.09%. The $135 cap for ad_72 and ad_71 combined limits total available spend to $135 for the upcoming cycle."
+  "rationale": "The client has $150 remaining in total, with $135 currently committed to the shared cap effective 2026-05-18, leaving $15 of unallocated funds available for next week. To test the hypothesis that parlour name prominence reduces errors, isolate copy placement while maintaining the 10.0% invalid_campaign_code_rate limit observed in the current secondary_values of 8.0% for ad_72 and 9.09% for ad_71."
 }

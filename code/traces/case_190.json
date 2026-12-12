@@ -78,10 +78,10 @@
     {
       "ad_variant_id": "ad_102",
       "element": "visual_summary",
-      "reference": "two polaroid-style photos set against a light background",
-      "proposed_change": "Introduce a clear, text-based Call to Action button reading 'Order Now' to align with the outcome tracking goal.",
-      "reason": "The current visual relies on passive description; adding a direct CTA will improve engagement tracking for fulfilled orders.",
-      "source_id": "ad_102"
+      "reference": "two polaroid-style photos set against a light background with handwritten notes",
+      "proposed_change": "Incorporate the detailed layer breakdown and descriptive flavor profiles (earthy, creamy, indulgent) found in ad_101 into the polaroid-style presentation.",
+      "reason": "ad_102 currently lacks the descriptive flavor context that helped ad_101 achieve higher qualifying outcomes, suggesting that adding descriptive layer callouts could improve engagement.",
+      "source_id": "ad_101"
     }
   ],
   "comparisons": [
@@ -89,17 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_101 with detailed layer breakdown visuals",
-        "ad_102 with polaroid-style lifestyle layout"
+        "ad_101 (Matcha focus with layer breakdown)",
+        "ad_102 (Da Hong Pao focus with polaroid aesthetic)"
       ],
       "varied": [
-        "visual presentation style"
+        "Visual emphasis on flavor profiles vs. aesthetic presentation"
       ],
       "held_fixed": [
         "ad_copy",
-        "featured tiramisu product range"
+        "campaign scope_1159"
       ],
-      "decision_rule": "Select the creative variant that achieves the lowest cost_per_outcome while maintaining a paid_pickup_cancellation_rate <= 8.0%."
+      "decision_rule": "Select the variant that maintains a cost per outcome below 4.33 USD while keeping paid_pickup_cancellation_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +152,5 @@
       "detail": "ad_101 ran in scope_1160 on 2026-06-17 and spent $774.72."
     }
   ],
-  "rationale": "Gong cha Vietnam's performance data cannot be used as a direct benchmark because current testing is restricted to CHAGEE variants where ad_102 maintains a primary_value of 4.33 per outcome and ad_101 has a primary_value of 5.48. Spending makes sense for ad_102 as it currently outperforms ad_101 in efficiency while meeting the required 8.0% cancellation limit. Per delivery_2071, orders should be tracked individually upon fulfillment to refine the cost_per_outcome metrics."
+  "rationale": "Gong cha Vietnam cannot be used to set an engagement target because all current data is limited to CHAGEE variants. Ad_102 is the preferred reference as it achieved 152 qualifying outcomes at a primary value of 4.33 USD, which is more efficient than ad_101's 5.48 USD. Ad_101 provided the inspiration for adding specific flavor descriptors to the existing polaroid layout."
 }

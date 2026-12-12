@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_210",
-      "element": "headline_text",
-      "reference": "visual_summary: 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'",
-      "proposed_change": "Update headline to match ad_211's more concise value proposition: 'A faster way to tame API sprawl'.",
-      "reason": "ad_210 is currently the best performer ($6.07 CPO); aligning the headline with the specific benefit stated in ad_211 may further improve engagement.",
+      "element": "Headline",
+      "reference": "Platform Engineering for Financial Services",
+      "proposed_change": "Update headline to match ad_211's value proposition: 'A faster way to tame API sprawl'.",
+      "reason": "ad_210 achieved a superior CPO of $6.07 compared to ad_211 ($8.21), but the headline lacks the direct benefit-driven hook found in ad_211 that addresses user pain points.",
       "source_id": "ad_210"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_210 (Control): 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'",
-        "ad_210_modified (Variant): 'A faster way to tame API sprawl'"
+        "ad_210 with original 'Platform Engineering for Financial Services' headline",
+        "ad_210 with updated 'A faster way to tame API sprawl' headline"
       ],
       "varied": [
-        "headline_text"
+        "Headline text"
       ],
       "held_fixed": [
-        "audience",
-        "placement",
-        "cta",
-        "destination",
-        "ad_copy"
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination",
+        "CTA"
       ],
-      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome provided the failed_guide_delivery_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -178,5 +178,5 @@
       "detail": "Completed comparison ab-test_579 across arm_01,arm_02."
     }
   ],
-  "rationale": "Ad_210 is the clear winner for rollout, achieving a CPO of $6.07 compared to $8.21 for ad_211, both passing the secondary metric threshold of <= 8.0%. The previous A/B test (ab-test_579) confirmed the superiority of ad_210, which secured 92 outcomes versus 68 for ad_211 with identical spend. Given the performance, ad_210 is ready for live allocation as of 2026-02-20."
+  "rationale": "The completed comparison (ab-test_579) demonstrated that ad_210 outperformed ad_211 with a CPO of $6.07 versus $8.21, both comfortably passing the delivery limit of 8.0%. Because ad_210 currently holds the $140 allocation under scope_1342, it is rollout-ready. The test verified that while both ads appeared similar, ad_210 delivered 92 qualifying outcomes against 68 for ad_211."
 }

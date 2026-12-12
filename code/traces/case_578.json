@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_107",
       "element": "ad_copy",
       "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
-      "proposed_change": "Update copy to focus on the benefit of 'launching sooner' rather than instructional steps.",
-      "reason": "The current ad_107 has zero qualifying outcomes despite $223.68 spend, suggesting the instructional tone is not driving conversions.",
+      "proposed_change": "Update copy to specifically incentivize the first completed test-mode checkout to align with the merchant credit offer.",
+      "reason": "The current copy failed to drive qualifying outcomes, resulting in a settled count of zero.",
       "source_id": "ad_107"
     }
   ],
@@ -89,17 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_107 with 'launch faster' value proposition",
-        "ad_108 existing baseline copy"
+        "ad_107_revised",
+        "ad_108_control"
       ],
       "varied": [
         "ad_copy messaging"
       ],
       "held_fixed": [
-        "CTA: Sign Up",
-        "visual theme: Stripe payment link workflow interface"
+        "budget_usd",
+        "scope_632",
+        "cta"
       ],
-      "decision_rule": "Select winner based on lowest cost_per_outcome provided live_mode_misrouting_rate remains <= 2.0%."
+      "decision_rule": "Maintain lowest cost_per_outcome while ensuring live_mode_misrouting_rate <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +153,5 @@
       "detail": "ad_107 ran in scope_633 on 2026-09-26 and spent $111.84."
     }
   ],
-  "rationale": "Ad_107 currently has 0 qualifying outcomes and a primary status of unavailable, satisfying the account note requirement to trigger a follow-up creative test. We must commit to testing an updated variant for ad_107 while retaining ad_108, which has already achieved 52 qualifying outcomes at a confirmed primary value of 5.11."
+  "rationale": "Ad_107 recorded 0 qualifying outcomes despite $223.68 in spend, while ad_108 achieved 52 outcomes at a $5.11 cost per outcome. We can commit $70 to a follow-up test for ad_107 because the current cohort reached a settled count of zero. The test for ad_107 must conclude if it fails to convert under the new incentivized copy to prioritize spend toward the performing ad_108 variant."
 }

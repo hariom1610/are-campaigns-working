@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_193",
       "element": "video_segments",
-      "reference": "video-segment_514 (00:03–00:07)",
-      "proposed_change": "Test a shorter transition time or direct call-out in the 00:03-00:07 segment to further increase CTA conversion.",
-      "reason": "This segment drove the highest CTA clicks (78) in the winning ad (ad_193), suggesting it is the primary driver of current outcome efficiency.",
+      "reference": "00:03–00:07",
+      "proposed_change": "A/B test the middle segment (00:03-00:07) by replacing the current text with a 'Reopening Today' callout to highlight the Seattle pickup update.",
+      "reason": "This segment currently yields 78 CTA clicks, showing high engagement potential for localized messaging.",
       "source_id": "ad_193"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_193 (CTA: 'Install Now')",
-        "ad_192 (CTA: 'Learn More')"
+        "ad_193 with Install Now CTA",
+        "ad_193 with Learn More CTA"
       ],
       "varied": [
-        "CTA button text"
+        "CTA"
       ],
       "held_fixed": [
         "Audience",
         "Placement",
+        "Video content",
         "Offer",
-        "Destination",
-        "Video creative assets"
+        "Destination"
       ],
-      "decision_rule": "Select ad_193 as the rollout winner based on the lower Cost Per Outcome ($15.62 vs $21.19) while remaining under the 10.0% seven_day_uninstall_rate limit."
+      "decision_rule": "Select variant with the lowest cost_per_outcome while maintaining seven_day_uninstall_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -222,5 +222,5 @@
       "detail": "Video segment 00:03–00:07 had 78 CTA clicks."
     }
   ],
-  "rationale": "Ad_193 delivered 38 outcomes at a cost of $15.62 per outcome, outperforming ad_192 which yielded 28 outcomes at $21.19 per outcome. Both ads passed the secondary limit requirement, with ad_193 recording a 6.54% seven_day_uninstall_rate compared to 5.13% for ad_192. Based on the successful outcome of ab-test_394, ad_193 is approved to move forward for the Seattle pickup placement rollout."
+  "rationale": "Ad_193 is selected for rollout because it achieved 38 qualifying outcomes at a CPO of $15.62 compared to ad_192's $21.19. Both variants met the 10.0% secondary metric limit, with ad_193 at 6.54% and ad_192 at 5.13%. The comparison in ab-test_394 established that ad_193 outperformed ad_192 in efficiency within the same $593.44 spend cohort."
 }

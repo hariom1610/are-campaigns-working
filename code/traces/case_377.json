@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_13",
-      "element": "video_segments",
-      "reference": "The video opens with a woman smiling and holding a green iced beverage.",
-      "proposed_change": "Incorporate a frame explicitly showcasing the Starbucks app interface menu selection to mimic Dunkin’'s engagement-focused UI walkthroughs.",
-      "reason": "Currently, ad_13 focuses on the lifestyle benefit, but adding an engagement-centric visual path could improve the primary_value, which is currently 4.42.",
+      "element": "visual_summary",
+      "reference": "woman smiling and holding a green iced beverage",
+      "proposed_change": "Incorporate a specific scene showing the app interface selecting a pickup time to mirror Dunkin' style engagement focus.",
+      "reason": "The Dunkin' reference requires an engagement target; linking the beverage imagery to the functional scheduling interface will better drive fulfilled orders.",
       "source_id": "ad_13"
     }
   ],
@@ -89,17 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_13 (Control: lifestyle-focused)",
-        "ad_14 (Test: UI-engagement-focused menu walkthrough)"
+        "Ad 13 (current benchmark)",
+        "Ad 13 Variant with Engagement-focused CTA"
       ],
       "varied": [
-        "visual_segments"
+        "CTA"
       ],
       "held_fixed": [
-        "ad_copy",
-        "cta"
+        "visual_summary",
+        "ad_copy"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a seven_day_uninstall_rate <= 10.0%."
+      "decision_rule": "Prioritize the variant that maintains a seven_day_uninstall_rate <= 10.0% while achieving the lowest cost_per_outcome for first fulfilled orders."
     }
   ],
   "evidence_refs": [
@@ -152,5 +152,5 @@
       "detail": "Referenced delivery delivery_2218 (ad_17) on 2026-05-26, spend $555.2, 37016 impressions, 808 clicks."
     }
   ],
-  "rationale": "Dunkin’ can serve as an engagement target benchmark because ad_13 currently achieves 320 qualifying outcomes with a primary_value of 4.42, outperforming ad_12 which has 256 outcomes and a 5.53 value. First fulfilled order spend remains viable for ad_13 as it meets the secondary_metric limit with a seven_day_uninstall_rate of 6.52%, well within the 10.0% requirement. As of 2026-06-06, ad_13 is the optimal candidate for continued investment under the current scope_1266 allocation."
+  "rationale": "Ad 13 currently yields a superior cost_per_outcome of 4.42 compared to Ad 12 at 5.53, both of which meet the secondary metric limit of 10.0%. Given the 130.0 USD budget and confirmed performance, ad_13 is the optimal baseline for future engagement testing. Future spend remains viable for first fulfilled orders as both ads show a secondary_value below the 10.0% limit, specifically 6.52 for ad_13."
 }

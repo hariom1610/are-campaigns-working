@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_37",
       "element": "ad_copy",
       "reference": "Save on a new iPhone 18 Pro by trading in your Android phone.",
-      "proposed_change": "Append a explicit pre-qualifying model check step: 'Verify your specific model compatibility before starting your trade-in estimate.'",
-      "reason": "Current ad_37 copy lacks the specific instruction to check model compatibility, which is hypothesized to reduce low-quality starts.",
+      "proposed_change": "Add explicit eligibility check phrasing such as 'Verify your specific Android model eligibility to ensure an accurate trade-in estimate.'",
+      "reason": "This addresses the draft creative question regarding low-quality starts by explicitly prompting model checks, helping to filter users before they enter the funnel.",
       "source_id": "ad_37"
     }
   ],
@@ -119,8 +119,8 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Arm 1: Existing copy without explicit model check instruction.",
-        "Arm 2: Modified copy including explicit model check instruction."
+        "Standard copy: 'Save on a new iPhone 18 Pro by trading in your Android phone.'",
+        "Explicit model-check copy: 'Verify your specific Android model eligibility to ensure an accurate trade-in estimate.'"
       ],
       "varied": [
         "ad_copy"
@@ -130,7 +130,7 @@
         "cta",
         "scope_id"
       ],
-      "decision_rule": "Prioritize the arm that minimizes cost_per_outcome while maintaining an invalid_estimate_rate <= 8.0%."
+      "decision_rule": "Select the variant that optimizes cost_per_outcome while maintaining an invalid_estimate_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +191,5 @@
       "detail": "ad_38 ran in New York on 2026-10-24 and spent $1336.8."
     }
   ],
-  "rationale": "The current rollout allocates $57 to ad_37 (scope_1431) and $88 to ad_38 (scope_1432), with $10 unallocated from the total $155 budget. Ad_37 currently meets the 8.0% invalid_estimate_rate limit with a 6.25% rate, whereas ad_154 fails the limit at 13.4%. Testing the model-check creative will not affect today's spend as the test is currently awaiting approval."
+  "rationale": "The current rollout allocates $57 to ad_37 (scope_1431) and $88 to ad_38 (scope_1432), with $10 unallocated from the $155 total. Ad_37 currently meets the 8.0% invalid_estimate_rate limit with a 6.25% value, while ad_38 also meets it at 5.59%. The proposed creative test should not affect today’s $155 spend until the test is officially approved for deployment."
 }

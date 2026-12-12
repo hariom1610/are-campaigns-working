@@ -109,9 +109,17 @@
       "ad_variant_id": "ad_75",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Update CTA to 'Book Test Drive Now' to align with the objective of driving small-fleet arrivals.",
-      "reason": "The current CTA lacks urgency for the primary objective of booking test drives, whereas ad_76 demonstrates higher intent-based conversions with a clearer CTA.",
+      "proposed_change": "Change CTA to 'Book Test Drive' to align with the objective of driving arrivals at dealerships.",
+      "reason": "The current CTA lacks an explicit booking cue, which is necessary to clarify the conversion intent for small-fleet buyers.",
       "source_id": "ad_75"
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "element": "ad_copy",
+      "reference": "Book a Kangoo E-Tech electric test drive with a participating Renault dealer",
+      "proposed_change": "Add a specific incentive or urgency marker like 'Book your 1:1 demonstration slot today'.",
+      "reason": "While ad_76 has a better primary value of 3.47 compared to 4.52, refining the copy can further reduce the no-show risk below the 18.0% threshold.",
+      "source_id": "ad_76"
     }
   ],
   "comparisons": [
@@ -119,19 +127,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Current ad_76 messaging focusing on fleet suitability",
-        "Variant: Ad_76 with added localized booking instructions for participating dealers"
+        "Arm 1: Ad variant with 'Book Test Drive' CTA",
+        "Arm 2: Ad variant with 'Book your 1:1 demonstration slot today' copy"
       ],
       "varied": [
-        "cta_clarity",
-        "booking_instruction_detail"
+        "CTA clarity",
+        "Booking cue phrasing"
       ],
       "held_fixed": [
-        "creative_visual_assets",
-        "target_audience_demographics",
-        "media_spend_allocation_per_arm"
+        "Renault Kangoo E-Tech branding",
+        "Small-fleet target audience",
+        "Participating dealer requirement"
       ],
-      "decision_rule": "The winning variant must achieve a cost per outcome lower than $6.50 while maintaining a dealer no-show rate <= 18.0%.",
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a dealer_no_show_rate <= 18.0%.",
       "estimated_cost_usd": 56,
       "available_for_test_usd": 57,
       "fits_budget": true
@@ -191,5 +199,5 @@
       "detail": "ad_76 ran in West Midlands on 2026-04-11 and spent $104.0."
     }
   ],
-  "rationale": "The remaining budget of $57 allows for a $28.50 per arm A/B test, which meets the minimum $28 requirement. Ad_75 qualifies with a cost per outcome of $4.52 and a no-show rate of 16.0%, while ad_76 performed better in scope_316 with a 15.22% no-show rate. Rolling out these qualified placements is supported by the budget and ensures compliance with the 18% secondary metric limit as of 2026-04-22."
+  "rationale": "The test budget of $56 fits within the $57 unallocated balance, satisfying the minimum $28 per arm requirement. Ad_75 performs best in Greater London (scope_315) at a cost of 4.52, while ad_76 in scope_316 maintains a qualifying no-show rate of 15.22%. Proceeding with this test in Greater London using the $57 remaining balance is supported as of 2026-04-22, ensuring all rollout allocations are fully funded."
 }

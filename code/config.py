@@ -4,7 +4,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATASET_DIR = REPO_ROOT / "dataset"
-CODE_DIR = REPO_ROOT / "code"
+CODE_DIR = Path(__file__).resolve().parent
 CACHE_DIR = CODE_DIR / "cache"
 TRACES_DIR = CODE_DIR / "traces"
 EVAL_DIR = CODE_DIR / "evaluation"

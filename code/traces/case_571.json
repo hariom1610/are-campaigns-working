@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_21",
       "element": "visual_summary",
       "reference": "The video opens with a purple shutter rolling up inside a \"Cadbury Secret Santa Postal Service\" booth window",
-      "proposed_change": "Incorporate the \"Search Cadbury Secret Santa\" call-to-action text overlay directly into the visual window scene to match the high-performing format of ad_23.",
-      "reason": "ad_21 has zero qualifying outcomes compared to 60 for ad_23, suggesting the lack of explicit search instructions hinders conversion.",
+      "proposed_change": "Incorporate explicit on-screen text overlays highlighting the 'free gift' redemption process to match the clarity of the static background design in ad_23.",
+      "reason": "ad_21 has zero qualifying outcomes despite significant spend, suggesting the narrative opening is less effective at driving claims than the direct graphic approach of ad_23.",
       "source_id": "ad_21"
     }
   ],
@@ -89,16 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_21 (Baseline current video)",
-        "ad_21_variant (Updated with search CTA overlay)"
+        "ad_21 with modified direct-claim visual overlay",
+        "ad_21 current version (control)"
       ],
       "varied": [
-        "visual_summary CTA inclusion"
+        "on-screen text overlay regarding redemption steps"
       ],
       "held_fixed": [
         "ad_copy",
-        "budget_allocation_strategy",
-        "target_audience"
+        "cta",
+        "brand assets",
+        "targeting scope"
       ],
       "decision_rule": "Select variant that minimizes cost_per_outcome while maintaining a rejected_eligible_area_claim_rate <= 8.0%."
     }
@@ -153,5 +154,5 @@
       "detail": "ad_21 ran in scope_629 on 2026-11-16 and spent $222.3."
     }
   ],
-  "rationale": "Ad_21 has zero qualifying outcomes and a spend of $444.60, confirming the account note requirement to trigger a follow-up test. While ad_23 achieved 60 outcomes with a confirmed cost_per_outcome of 8.8, both ads meet the secondary limit of <= 8.0% with secondary values of 5.97 and 6.06 respectively. We should commit to modifying ad_21's visuals to mirror the effective search-prompting elements of ad_23."
+  "rationale": "As of 2026-12-09, ad_21 shows zero qualifying outcomes and a confirmed secondary metric of 5.97%, meeting the 8.0% limit. Per account notes, a follow-up test for ad_21 is authorized because the current settled outcome count is zero. This test is feasible given the secondary metrics for both ads remain well within the acceptable bounds."
 }

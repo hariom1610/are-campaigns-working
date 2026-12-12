@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_208",
-      "element": "visual_opening",
-      "reference": "00:00–00:01",
-      "proposed_change": "Introduce a product close-up shot similar to ad_209 during the 00:00–00:01 segment to test if higher visual product prominence improves early engagement.",
-      "reason": "ad_208 outperformed ad_209 in CPO ($7.84 vs $10.55), but ad_209 had higher cta_clicks (61 vs 47) in the opening segment, suggesting a hybrid approach may optimize both cost and click-through performance.",
-      "source_id": "ab-test_397"
+      "element": "Opening Sequence",
+      "reference": "00:00–00:01 (video-segment_609)",
+      "proposed_change": "Incorporate the close-up product shot style from ad_209 into the opening 0-1s segment of ad_208.",
+      "reason": "ad_208 currently achieves a lower CPO ($7.84 vs $10.55), but ad_209's opening segment (video-segment_612) shows stronger initial engagement metrics. Testing this change isolates the visual impact on outcome volume.",
+      "source_id": "ad_208"
     }
   ],
   "comparisons": [
@@ -104,21 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_208 (Original Opening)",
-        "ad_208 (Modified Opening with Product Close-up)"
+        "Original ad_208 creative",
+        "ad_208 with modified opening product close-up"
       ],
       "varied": [
-        "video_segment_609 visual content"
+        "Opening visual segment (00:00-00:01)"
       ],
       "held_fixed": [
-        "ad_copy",
-        "cta",
-        "audience",
-        "placement",
-        "offer",
-        "destination"
+        "Ad copy",
+        "CTA",
+        "Audience",
+        "Placement",
+        "Destination"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a featured_bar_substitution_rate <= 10.0%."
+      "decision_rule": "Prioritize creative with the lowest CPO while maintaining a featured_bar_substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -187,5 +186,5 @@
       "detail": "Video segment 00:01–00:02 had 102 CTA clicks."
     }
   ],
-  "rationale": "The A/B test results confirm ad_208 is the superior performer with a cost_per_outcome of $7.84 and a substitution rate of 6.52%, both of which meet the required thresholds. Ad_209 performed worse with a $10.55 CPO and a 7.41% substitution rate, despite having higher initial engagement in its opening segment. Ad_208 is ready for rollout today with the $160.00 budget allocation."
+  "rationale": "The A/B test ab-test_397 confirms that ad_208 outperformed ad_209 with a CPO of $7.84 versus $10.55, while both remained well under the 10.0% substitution limit. Consequently, ad_208 is approved for immediate rollout. Future testing will isolate the opening segment visuals to determine if the engagement strengths of ad_209 can further improve ad_208's conversion volume."
 }

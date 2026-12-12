@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_13",
       "element": "video_segment",
       "reference": "00:04–00:07",
-      "proposed_change": "Move the video segment 00:04–00:07 to the opening of the ad creative.",
-      "reason": "This segment generated 244 CTA clicks, the highest volume in the segment report, indicating superior user engagement.",
+      "proposed_change": "Move the video segment 00:04-00:07 to the opening of the ad.",
+      "reason": "This segment generated 244 cta_clicks, the highest among all segments, indicating it is the most effective driver for the objective.",
       "source_id": "video-segment_451"
     }
   ],
@@ -89,18 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Original ad_13 opening",
-        "Optimized opening starting with segment 00:04–00:07"
+        "Original ad_13 creative sequence",
+        "Ad_13 with 00:04-00:07 segment moved to start"
       ],
       "varied": [
-        "initial_video_segment_order"
+        "Initial video segment content"
       ],
       "held_fixed": [
         "ad_copy",
-        "cta",
-        "target_scope"
+        "cta"
       ],
-      "decision_rule": "Select variant with lower cost_per_outcome while maintaining a seven_day_uninstall_rate <= 10.0%."
+      "decision_rule": "Select the variant that yields the lowest cost_per_outcome while maintaining a seven_day_uninstall_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -161,5 +160,5 @@
       "detail": "Video segment 00:04–00:07 had 244 CTA clicks."
     }
   ],
-  "rationale": "Ad_13 is the recommended version to book because it maintains a secondary_value of 7.84% (under the 10.0% limit) and an identical primary_value of 6.41 as ad_12. Based on the video segment report for ad_13, the segment from 00:04–00:07 captured the highest engagement with 244 CTA clicks, suggesting it should lead future tests."
+  "rationale": "Ad_12 and ad_13 both demonstrate a cost_per_outcome of 6.41 and satisfy the uninstall rate limit of 10.0%, with ad_12 holding the final allocation of 130.0 USD. Ad_13 is the optimal candidate for testing because its video segments provide actionable performance data, specifically the high engagement in the 00:04-00:07 range. We will prioritize ad_13 for future testing to leverage its segment-level click data while ensuring the 6.52% or 7.84% uninstall rates remain below the 10.0% ceiling."
 }

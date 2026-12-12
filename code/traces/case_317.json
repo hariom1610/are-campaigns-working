@@ -84,10 +84,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the AT&T treatment in Dallas–Fort Worth. The caption opens with “Check all four devices before you start switching your household.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+        "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains t"
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T treatment ran on Instagram feed in Dallas–Fort Worth on 2026"
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-0"
       ],
       "finding": "arm_01 (ad_28, delivery_555): $475.56 spend, 52 outcomes (CPO $9.15), number_transfer_failure_rate 8.57% (24/280, PASS); arm_02 (ad_151, delivery_556): $475.56 spend, 108 outcomes (CPO $4.4), number_transfer_failure_rate 8.73% (44/504, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_98",
       "element": "ad_copy",
       "reference": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
-      "proposed_change": "Move the mention of 'place your first app order' to the opening clause of the ad copy.",
-      "reason": "Testing if early positioning of the first-order cue reduces low-intent installs while maintaining the 6.76% uninstall rate.",
+      "proposed_change": "Move the mention of 'place your first app order' to the opening sentence of the copy.",
+      "reason": "By bringing the first-order cue to the beginning, we can evaluate if it effectively filters for high-intent users, thereby reducing the uninstall rate which is currently 6.76%.",
       "source_id": "ad_98"
     }
   ],
@@ -119,17 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Control: Current copy with late-stage ordering CTA",
-        "Test: Copy with primary order cue moved to the start"
+        "Control: Current copy with late order CTA",
+        "Test: Copy with early order cue"
       ],
       "varied": [
-        "ad_copy phrasing"
+        "placement of first-order cue"
       ],
       "held_fixed": [
-        "visual_summary",
-        "cta"
+        "CTA button text",
+        "Visual asset",
+        "Brand messaging"
       ],
-      "decision_rule": "Select the variant that maintains a seven_day_uninstall_rate <= 10.0% while achieving the lowest cost_per_outcome."
+      "decision_rule": "Prioritize the ad variant with the lowest cost_per_outcome that maintains a seven_day_uninstall_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -190,5 +191,5 @@
       "detail": "ad_98 ran in Texas on 2026-10-03 and spent $880.64."
     }
   ],
-  "rationale": "The current allocation is $45 for ad_97 (scope_1398) and $75 for ad_98 (scope_1399), with $10 unallocated. The proposed creative test should not affect today's spend as it is currently awaiting approval. AD_99 is excluded from consideration because its 15.0% uninstall rate exceeds the 10.0% secondary limit."
+  "rationale": "The current budget allocation is $45 for ad_97 (scope_1398) and $75 for ad_98 (scope_1399), with $10 unallocated. Ad_99 is excluded from consideration because its 15.0% uninstall rate violates the 10.0% secondary limit. The proposed creative test should not affect today's $130 spend until the test is approved, as we must remain within the confirmed performance bounds of the existing approved ads."
 }

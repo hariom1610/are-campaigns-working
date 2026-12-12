@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_107",
-      "element": "cta",
-      "reference": "Sign Up",
-      "proposed_change": "Change CTA from 'Sign Up' to 'Test Now' to align with the workflow-specific instruction.",
-      "reason": "The current CTA lacks alignment with the test-mode focus, and ad_107 has a qualifying_outcomes count of null.",
+      "element": "ad_copy",
+      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+      "proposed_change": "Update copy to focus on the benefit of speed, mirroring the phrasing 'launch sooner' used in ad_108.",
+      "reason": "The current copy in ad_107 is instruction-heavy and lacks the urgency/benefit-driven hook present in the performing ad_108, which has already achieved 52 qualifying outcomes.",
       "source_id": "ad_107"
     }
   ],
@@ -89,18 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Original ad_107 (Sign Up CTA)",
-        "Revised ad_107 (Test Now CTA)"
+        "ad_107 (original instructions-focused)",
+        "ad_107-B (value-proposition focused copy)"
       ],
       "varied": [
-        "cta"
+        "ad_copy"
       ],
       "held_fixed": [
-        "ad_copy",
-        "target_audience",
-        "scope_601"
+        "cta",
+        "visual_summary",
+        "scope_id"
       ],
-      "decision_rule": "Maintain objective of cost_per_outcome while ensuring live_mode_misrouting_rate remains <= 2.0%."
+      "decision_rule": "Select the variant with the lower cost_per_outcome, provided the live_mode_misrouting_rate remains <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +153,5 @@
       "detail": "ad_107 ran in scope_602 on 2026-09-30 and spent $115.28."
     }
   ],
-  "rationale": "Ad_107 currently shows zero qualifying outcomes, triggering the requirement for a follow-up creative test per account notes. Since ad_108 has successfully achieved 52 qualifying outcomes with a primary_value of 5.27, we can proceed with testing improvements on ad_107 while keeping total expenditure within the $140.0 budget limit."
+  "rationale": "Ad_107 currently shows zero qualifying outcomes with a secondary_value of 0.0, meeting the account note requirement to test a follow-up creative. We should proceed with the test because ad_107's primary_value is pending and spending has reached $230.56, while ad_108 has successfully confirmed 52 qualifying outcomes at a cost of $5.27 each."
 }

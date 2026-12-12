@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_33",
       "element": "ad_copy",
       "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
-      "proposed_change": "Move 'Check your phone model first' to the opening hook of the copy.",
-      "reason": "Directing the user to verify compatibility early aims to reduce mismatched orders, potentially lowering the return rate below the 10% secondary limit.",
+      "proposed_change": "Move the phone model compatibility instruction to the start of the copy, such as: 'Confirm your phone model first, then pick the Stack Leatherette colour that suits you.'",
+      "reason": "Prioritizing the compatibility check addresses the brand objective to reduce friction and potential returns by ensuring the correct model is identified before color selection.",
       "source_id": "ad_33"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Original copy focusing on product range.",
-        "Modified copy leading with explicit phone model compatibility instructions."
+        "Copy leading with phone model compatibility confirmation",
+        "Current ad copy order emphasizing color selection first"
       ],
       "varied": [
-        "Ad copy hook"
+        "Lead sentence syntax and call-to-order"
       ],
       "held_fixed": [
         "Visual assets",
-        "Product focus",
-        "Target audience in Mumbai"
+        "Targeting segments",
+        "Creative layout"
       ],
-      "decision_rule": "The winning variant must achieve a lower cost per outcome while maintaining an eligible_case_return_rate <= 10.0%.",
+      "decision_rule": "Switch if the variant achieves a lower cost_per_outcome while maintaining an eligible_case_return_rate <= 10.0%.",
       "estimated_cost_usd": 56,
       "available_for_test_usd": 65,
       "fits_budget": true
@@ -190,5 +190,5 @@
       "detail": "ad_34 ran in Delhi NCR on 2026-05-02 and spent $100.0."
     }
   ],
-  "rationale": "The total budget of $207.0 supports the $142.0 rollout allocation and leaves $65.0, which covers the $56.0 required for the Mumbai test. This assessment is supported by the as_of date 2026-05-13, ensuring that the test satisfies the $20 per arm minimum spend and $16 setup fee requirement."
+  "rationale": "The rollout in Mumbai and Delhi NCR requires $142 of the $207 budget, leaving $65 for testing, which exceeds the $56 minimum required for the test setup. A/B testing is financially feasible as the $65 balance covers the $56 cost (including the $16 setup fee and $40 for two $20 arms). The secondary metric limit of 10.0% is critical, as ad_34 in scope_303 currently exceeds this at 12.73%."
 }

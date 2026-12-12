@@ -77,11 +77,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_201",
-      "element": "video_segment",
-      "reference": "video-segment_561 (00:31-00:33)",
-      "proposed_change": "Extend the duration of video-segment_561 by 2 seconds to increase exposure to the product fit visualization.",
-      "reason": "This segment maintained the highest engagement relative to others in the trial, and extending it may further lower the CPO from the current $9.94.",
-      "source_id": "ab-test_192"
+      "element": "video_segments",
+      "reference": "00:31-00:33",
+      "proposed_change": "Extend the duration of the 00:31-00:33 segment to emphasize the fit of the Soundgear Clips.",
+      "reason": "This segment shows the strongest initial playback engagement compared to subsequent segments in ad_201, providing a high-impact window to demonstrate the California open-ear placement.",
+      "source_id": "video-segment_561"
     }
   ],
   "comparisons": [
@@ -104,21 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Current ad_201 (00:31-00:35 segment)",
-        "Modified ad_201 (extended 00:31-00:33 segment)"
+        "Current ad_201 (00:31-00:33 base edit)",
+        "Test ad_201 (Extended 00:31-00:33 segment duration)"
       ],
       "varied": [
-        "Video segment duration/pacing"
+        "video_segment_duration"
       ],
       "held_fixed": [
-        "Ad copy",
-        "CTA",
-        "Placement",
-        "Audience",
-        "Offer",
-        "Destination"
+        "ad_copy",
+        "cta",
+        "audience",
+        "placement",
+        "offer",
+        "destination"
       ],
-      "decision_rule": "Select the variant with the lower CPO provided the return rate remains <= 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome, provided it maintains an eligible_soundgear_clips_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -183,5 +183,5 @@
       "detail": "Video segment 00:01–00:03 had 82 CTA clicks."
     }
   ],
-  "rationale": "The completed trial (ab-test_192) established that ad_201 outperformed ad_200 with a $9.94 CPO versus $13.45, while both met the return rate limit (6.35% and 6.67% respectively). Based on these confirmed performance metrics, ad_201 is selected for continued rollout. The proposed follow-up test aims to refine ad_201 by adjusting segment pacing to capitalize on the observed engagement in video-segment_561."
+  "rationale": "The completed trial in ab-test_192 established that ad_201 outperformed ad_200 with a cost-per-outcome of $9.94 versus $13.45 and a lower return rate of 6.35% versus 6.67%. Ad_201 is selected for immediate rollout because it satisfies the secondary limit of <= 10.0% and demonstrates better efficiency for the Soundgear Clips inventory."
 }

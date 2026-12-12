@@ -85,9 +85,9 @@
     {
       "ad_variant_id": "ad_47",
       "element": "visual_summary",
-      "reference": "image contains no overlaid on-screen text or call-to-action elements",
-      "proposed_change": "Incorporate a visual overlay depicting an infrastructure team persona interacting with the DGX server racks to explicitly show the target audience.",
-      "reason": "Aligns the visual content with the draft question regarding explicit audience representation while maintaining focus on infrastructure deployment.",
+      "reference": "The scene opens with a perspective view down a modern data center aisle... the image itself contains no overlaid on-screen text or call-to-action elements.",
+      "proposed_change": "Overlay a visual element depicting an infrastructure team interacting with the sizing guide to show the audience explicitly.",
+      "reason": "Addresses the draft creative question regarding showing the audience more explicitly to improve engagement.",
       "source_id": "ad_47"
     }
   ],
@@ -96,17 +96,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_47 (Current: Abstract data center visuals)",
-        "ad_47_variant (Proposed: Visuals featuring an infrastructure team persona)"
+        "ad_47 baseline visual",
+        "ad_47 variant with explicit audience visual overlay"
       ],
       "varied": [
-        "visual_summary"
+        "visual content"
       ],
       "held_fixed": [
         "ad_copy",
         "cta"
       ],
-      "decision_rule": "Select the variant that minimizes cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
+      "decision_rule": "Select the variant with lower cost_per_outcome, provided failed_guide_delivery_rate remains <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -155,5 +155,5 @@
       "detail": "ad_47 ran in West Coast on 2026-05-16 and spent $434.04."
     }
   ],
-  "rationale": "The total available budget is $120, which is fully allocated to ad_46 ($70) and ad_47 ($50), resulting in $0 for next week. The shared budget cap decreased from $128 on 2026-08-12 to $120 on 2026-08-18, limiting further investment. Both ad_46 and ad_47 currently meet the required secondary metric limit of 8.0% with values of 3.03% and 5.26% respectively."
+  "rationale": "As of 2026-08-19, the shared budget for ad_46 and ad_47 is $120, following a reduction from the $128 cap effective on 2026-08-12. Because the current allocation of $120 is fully committed between ad_46 ($70) and ad_47 ($50), there are $0 remaining for next week's budget. Future testing for ad_47 should compare the current baseline against a version featuring explicit audience visual elements to satisfy the draft creative question."
 }

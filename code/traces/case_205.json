@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_64",
       "element": "ad_copy",
       "reference": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
-      "proposed_change": "Simplify copy to explain the specific steps of the first session clearly without abstract descriptions.",
-      "reason": "Current copy for ad_64 is vague, and testing a simpler explanation directly addresses the objective of improving verified first app opens.",
+      "proposed_change": "Simplify copy to explain the specific actions required during the first session to complete a verified open.",
+      "reason": "Aligns copy with the test question regarding plain explanation of the first session to improve conversion rates.",
       "source_id": "ad_64"
     }
   ],
@@ -119,18 +119,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Current ad_64 copy",
-        "New, plain-language copy explaining the first session steps"
+        "Control copy (ad_64) emphasizing general first session experience",
+        "Treatment copy explicitly detailing step-by-step verification process for first session"
       ],
       "varied": [
         "ad_copy"
       ],
       "held_fixed": [
-        "visual_summary",
         "cta",
-        "target_scope"
+        "visual_summary"
       ],
-      "decision_rule": "Select the variant yielding the lowest cost_per_outcome, provided it maintains an install_eligibility_rejection_rate <= 5.0%."
+      "decision_rule": "Prioritize arm with lower cost_per_outcome, provided install_eligibility_rejection_rate remains <= 5.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +190,5 @@
       "detail": "ad_64 ran in designated area B on 2026-09-04 and spent $860.97."
     }
   ],
-  "rationale": "Current spend is allocated $85 to scope_1392 (ad_63) and $55 to scope_1393 (ad_64), both of which meet the secondary rejection rate limit of 5.0% with secondary values of 2.8% and 2.65% respectively. Since ad_63 outperforms ad_64 in cost per outcome ($3.13 vs $4.35) while both remain under the threshold, the proposed creative comparison should not alter today's $140 spend until the test results confirm efficiency improvements."
+  "rationale": "The current allocation is $85 for ad_63 (scope_1392) and $55 for ad_64 (scope_1393). The proposed creative test should not affect today's $140 budget as it is awaiting approval. Both ad_63 and ad_64 meet the secondary limit of <= 5.0% rejection rate with values of 2.8% and 2.65% respectively, while ad_164 fails with a 9.57% rate."
 }

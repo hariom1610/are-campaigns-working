@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_173",
       "element": "ad_copy",
       "reference": "Check available Air Monarch IV sizes before ordering.",
-      "proposed_change": "Incorporate a sizing guide link or specific size-fit disclaimer in the ad_copy.",
-      "reason": "To further lower the return rate below the 9.17% observed in ad_173, proactively managing sizing expectations can reduce returns.",
+      "proposed_change": "Incorporate a direct size-guide link or explicit fit-advisory text in the opening hook.",
+      "reason": "Reduces return risk by ensuring sizing clarity before purchase, further improving the 9.17% return rate while maintaining the current performance lead.",
       "source_id": "ad_173"
     }
   ],
@@ -104,17 +104,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_173 (incumbent with sizing reminder)",
-        "ad_93 (challenger with minimalist messaging)"
+        "ad_173 (incumbent)",
+        "ad_173 with modified size-advisory copy"
       ],
       "varied": [
-        "ad_copy messaging strategy"
+        "ad_copy opening hook"
       ],
       "held_fixed": [
         "visual_summary",
-        "scope_206",
-        "channel",
-        "market"
+        "cta",
+        "brand",
+        "product"
       ],
       "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an eligible_air_monarch_iv_return_rate <= 10.0%."
     }
@@ -181,5 +181,5 @@
       "detail": "Completed comparison ab-test_449 across arm_01,arm_02."
     }
   ],
-  "rationale": "Ad_173 outperformed ad_92 with a cost_per_outcome of $5.32 versus $9.83, while maintaining a secondary return rate of 9.17% which satisfies the 10.0% limit. The test supports the rollout of ad_173 as it effectively scales outcomes within the defined risk constraints. To mitigate future return risk, ad_173 should incorporate explicit sizing guidance to ensure consumers confirm fit before purchasing."
+  "rationale": "The A/B test confirms ad_173 as the superior variant with a CPO of $5.32 versus $9.83 for ad_92, while both remain under the 10.0% return rate limit. Although ad_173 is the clear winner for rollout, the proposed copy modification specifically addresses the remaining 9.17% return rate to further mitigate risk. The test supports the effectiveness of the proactive size-checking copy used in ad_173 compared to the control ad_92."
 }

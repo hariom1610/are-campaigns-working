@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_215",
       "element": "cta",
       "reference": "Shop Now",
-      "proposed_change": "Update CTA from 'Shop Now' to 'Check trade-in value' to match the California trade-in campaign alignment.",
-      "reason": "The existing ad_215 uses 'Shop Now' while the campaign context and ad_214 successful test benchmark confirm 'Check trade-in value' is the required standard for trade-in specific placements.",
+      "proposed_change": "Update CTA to 'Check trade-in value'",
+      "reason": "Aligns the call to action with the specific task of generating trade-in estimates to maintain consistent performance with the primary objective.",
       "source_id": "ad_215"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_215 with original 'Shop Now' CTA",
-        "ad_215 with updated 'Check trade-in value' CTA"
+        "ad_215 with 'Shop Now' CTA",
+        "ad_215 with 'Check trade-in value' CTA"
       ],
       "varied": [
-        "CTA"
+        "CTA text"
       ],
       "held_fixed": [
-        "visual_summary (white finish iPhone)",
-        "ad_copy",
-        "placement",
+        "iPhone white finish visual",
         "audience",
+        "placement",
+        "offer",
         "destination"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome provided invalid_estimate_rate remains <= 8.0%."
+      "decision_rule": "Select the variant that minimizes cost_per_outcome while maintaining an invalid_estimate_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -178,5 +178,5 @@
       "detail": "Completed comparison ab-test_454 across arm_01,arm_02."
     }
   ],
-  "rationale": "The completed ab-test_454 indicates ad_215 outperformed ad_214 with a cost_per_outcome of $7.04 versus $9.51, and both met the invalid_estimate_rate limit of <= 8.0%. Ad_215 is rollout-ready, but requires a CTA change from 'Shop Now' to 'Check trade-in value' to ensure creative consistency with the trade-in objective. This follow-up test isolates the CTA element while holding the white iPhone visual and copy constant to validate conversion lift."
+  "rationale": "Ad_215 outperformed ad_214 with a CPO of $7.04 versus $9.51, and both met the invalid_estimate_rate limit of 8.0%. As of 2026-11-06, ad_215 is confirmed for rollout under scope_1299 given its 100 qualifying outcomes and 5.97% invalid rate. The proposed follow-up test isolates the CTA element to determine if aligning the copy with the estimate intent improves conversion efficiency."
 }

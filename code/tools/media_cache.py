@@ -16,7 +16,7 @@ from llm_client import BoundedLLMClient, UsageTracker
 
 _PREAMBLE_RE = re.compile(
     r"^(?:sure[!,.:\s]+|certainly[!,.:\s]+|of course[!,.:\s]+|"
-    r"here(?:'s| is| are)\s+(?:a\s+|the\s+)?(?:brief\s+)?(?:description|summary|2-sentence\s+summary)[^:\n]*[:\s]+)+",
+    r"here(?:'s|’s| is| are)\s+(?:a\s+|the\s+)?(?:brief\s+)?(?:description|summary|2-sentence\s+summary)[^:\n]*[:\s]+)+",
     re.IGNORECASE,
 )
 
@@ -125,11 +125,17 @@ def build_media_index(
             "visual_summary": visual_summary,
         }
 
-    MEDIA_INDEX_PATH.write_text(json.dumps(index, indent=2, ensure_ascii=False), encoding="utf-8")
+    MEDIA_INDEX_PATH.write_text(
+        json.dumps(index, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
 
     if media_tracker.by_model:
         MEDIA_USAGE_STATS_PATH.write_text(
-            json.dumps(media_tracker.to_dict(), indent=2), encoding="utf-8"
+            json.dumps(media_tracker.to_dict(), indent=2) + "\n",
+            encoding="utf-8",
+            newline="\n",
         )
         if tracker is not None:
             tracker.merge(media_tracker)

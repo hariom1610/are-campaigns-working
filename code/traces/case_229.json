@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_23",
       "element": "visual_summary",
-      "reference": "purple background covered in white dots resembling snow",
-      "proposed_change": "Incorporate the 'Cadbury Secret Santa Postal Service' booth and human elements from ad_21 into the ad_23 visual frame.",
-      "reason": "Ad_21 achieved a lower cost_per_outcome of $8.03 compared to $11.24 for ad_23, suggesting the human connection in the booth resonates better with the audience.",
+      "reference": "Cadbury Secret Santa logo is displayed along with a call to action to “Search Cadbury Secret Santa”",
+      "proposed_change": "Introduce a physical postal worker or human element similar to the ad_21 Cadbury booth scene to increase emotional connection.",
+      "reason": "ad_21 outperformed ad_23 significantly with a cost_per_outcome of 8.03 compared to 11.24, suggesting the human interaction in the booth drives better engagement.",
       "source_id": "ad_21"
     }
   ],
@@ -89,18 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Ad_21 human-centric booth creative",
-        "Ad_23 text-graphic snowfall creative"
+        "Ad variant incorporating a human-centric booth visual (ad_21 style)",
+        "Ad variant using static graphic branding (ad_23 style)"
       ],
       "varied": [
-        "Visual storytelling approach"
+        "Visual content style (Human interaction vs. Static brand graphics)"
       ],
       "held_fixed": [
-        "Ad copy",
-        "CTA",
-        "Eligible audience scope_1177"
+        "Ad copy text",
+        "Targeting scope (scope_1177)",
+        "CTA"
       ],
-      "decision_rule": "Select the variant that maintains a cost_per_outcome below $8.03 while ensuring the rejected_eligible_area_claim_rate remains <= 8.0%."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a rejected_eligible_area_claim_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +153,5 @@
       "detail": "Referenced delivery delivery_2096 (ad_20) on 2026-12-02, spend $895.7, 59260 impressions, 1420 clicks."
     }
   ],
-  "rationale": "Lindt can be used to benchmark engagement targets as ad_21 currently achieves a cost_per_outcome of $8.03 with a secondary claim rate of 4.0%. For confirmed free-gift claims, continuing investment in ad_21 is justified as it meets the secondary limit of 8.0% and outperforms the $11.24 cost_per_outcome seen in ad_23. Delivery_2096 data confirms that ad_21 is the superior performer within scope_1177."
+  "rationale": "Lindt performance data is unavailable, so we use ad_21 as the engagement benchmark given its superior cost_per_outcome of 8.03 versus 11.24 for ad_23. Current spending is viable for ad_21 as it maintained a 4.0% claim rejection rate, well below the 8.0% limit. Based on delivery_2096, confirmed free-gift claims remain efficient at a 1011.24 spend level for ad_21, justifying continued investment."
 }

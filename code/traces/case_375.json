@@ -86,17 +86,9 @@
       "ad_variant_id": "ad_113",
       "element": "ad_copy",
       "reference": "Verify that the required workflow works, then publish it and check the URL.",
-      "proposed_change": "Move the workflow verification instruction to the beginning of the copy to align with the proposed test objective.",
-      "reason": "The draft creative question specifically asks when the workflow check should appear, and current copy places it after initial project sharing.",
+      "proposed_change": "Move the workflow verification instruction to the beginning of the copy to align with the proposed test structure.",
+      "reason": "Addresses the draft creative question regarding the optimal timing for the workflow check within the ad.",
       "source_id": "ad_113"
-    },
-    {
-      "ad_variant_id": "ad_114",
-      "element": "ad_copy",
-      "reference": "Check the starter workflow before you publish.",
-      "proposed_change": "Shift the workflow check instruction to follow the publish action to test the inverse of ad_113.",
-      "reason": "This tests the impact of workflow verification timing on the primary cost_per_outcome metric as requested.",
-      "source_id": "ad_114"
     }
   ],
   "comparisons": [
@@ -104,17 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Workflow check before publish",
-        "Workflow check after publish"
+        "ad_113 with workflow check introduced after URL verification",
+        "ad_114 with workflow check introduced before publishing"
       ],
       "varied": [
-        "placement of workflow verification instruction in ad_copy"
+        "workflow check placement"
       ],
       "held_fixed": [
         "visual_summary",
-        "brand messaging"
+        "brand context",
+        "target audience"
       ],
-      "decision_rule": "Select the variant that achieves the lower cost_per_outcome while maintaining a post_publish_verification_failure_rate <= 10.0%."
+      "decision_rule": "Select the variant that yields the lowest cost_per_outcome while maintaining a post_publish_verification_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -163,5 +156,5 @@
       "detail": "ad_114 ran in West Coast on 2025-09-30 and spent $664.2."
     }
   ],
-  "rationale": "With $15 USD unallocated from the $145 budget, all $15 can be moved to next week's budget to support verified first published projects. The shared budget cap for ad_113 and ad_114 decreased from $153 on 2026-01-28 to $130 on 2026-02-03. The second variant will be tested by modifying the ad_copy order to determine if workflow verification timing impacts the objective of minimizing cost_per_outcome."
+  "rationale": "With $15 unallocated out of the $145 budget, $15 can be moved to next week's budget to support verified first published projects. The shared cap for ad_113 and ad_114 is currently $130 as of 2026-02-03, down from the $153 cap effective on 2026-01-28. The current rollout allocation is $82 for ad_113 and $48 for ad_114."
 }

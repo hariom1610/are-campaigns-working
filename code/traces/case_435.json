@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_220",
       "element": "video_segments",
       "reference": "00:06–00:08 (video-segment_625)",
-      "proposed_change": "Extend the visual duration of the husband's health kick scene in the 00:06–00:08 segment to capture more conversion intent.",
-      "reason": "Segment 00:06–00:08 generated the highest clicks (83) compared to other segments, indicating this specific content drives stronger engagement.",
+      "proposed_change": "Extend the duration of the high-performing 00:06–00:08 segment by 2 seconds to optimize for the 83 CTA clicks observed.",
+      "reason": "This segment outperformed all other segments in both ad_220 and ad_221, driving the highest volume of clicks within its playback window.",
       "source_id": "ad_220"
     }
   ],
@@ -104,11 +104,11 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_220 (current high-performer featuring health-kick narrative)",
-        "ad_220 with shortened 00:04–00:06 opener"
+        "Original ad_220 creative",
+        "Modified ad_220 creative with extended 00:06-00:08 segment duration"
       ],
       "varied": [
-        "segment duration"
+        "video_segment_duration"
       ],
       "held_fixed": [
         "audience",
@@ -117,7 +117,7 @@
         "destination",
         "CTA"
       ],
-      "decision_rule": "Select variant with lowest CPO while maintaining substitution_rate <= 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:06–00:08 had 83 CTA clicks."
     }
   ],
-  "rationale": "Ad_220 is approved for rollout as it achieved 110 outcomes at a CPO of $6.04, significantly outperforming ad_221's CPO of $8.10. Both ads met the substitution rate limit, with ad_220 at 7.41% and ad_221 at 6.38%, well under the 10.0% threshold. The trial measured performance across identical $664.08 spends for both arms, confirming ad_220 as the optimal choice for current deployment."
+  "rationale": "The A/B test ab-test_435 evaluated ad_221 (CPO $8.10) against ad_220 (CPO $6.04), both passing the substitution_rate limit of 10.0%. Ad_220 is approved for rollout as it achieved 110 qualifying outcomes with a lower CPO of $6.04 compared to 82 outcomes for ad_221 at $8.10. The proposed follow-up test targets the highest-performing video segment 00:06-00:08, which generated 83 CTA clicks in ad_220."
 }

@@ -86,7 +86,7 @@
       "ad_variant_id": "ad_25",
       "element": "ad_copy",
       "reference": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
-      "proposed_change": "Incorporate specific financial compliance terminology and concrete regulatory examples into the copy.",
+      "proposed_change": "Incorporate specific financial service regulatory compliance metrics or standardized API audit workflow examples.",
       "reason": "The draft creative question specifically asks if finance-specific examples make the guide easier to recognize for the target audience.",
       "source_id": "case_392"
     }
@@ -96,19 +96,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_24: General platform engineering guide focus",
-        "ad_25: Finance-specific platform engineering guide focus"
+        "ad_25 with current generic FinServ copy",
+        "ad_25 with finance-specific process examples and regulatory compliance mention"
       ],
       "varied": [
-        "ad_copy",
-        "visual_summary"
+        "ad_copy content"
       ],
       "held_fixed": [
-        "cta",
-        "brand",
-        "budget"
+        "visual_summary",
+        "cta"
       ],
-      "decision_rule": "Select the variant that yields the lowest cost per outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -157,5 +155,5 @@
       "detail": "ad_25 ran in Canada on 2025-09-27 and spent $797.3."
     }
   ],
-  "rationale": "As of 2026-02-18, the client has $140 total, with $125 of that currently locked into a shared cap and $15 in unallocated funds available for next week. Both variants currently meet the secondary limit, as ad_24 has a 4.6% failed delivery rate and ad_25 has 5.68%. Testing of the finance-specific approach can be supported by allocating the remaining $15 of unallocated budget alongside the current locked allocations to reach the target outcomes."
+  "rationale": "With $140 total and current allocations of $80 and $45, there is $15 of unallocated USD available to roll into next week's budget to support unique downloads. The shared budget cap was reduced from $148 as of 2026-02-11 to $125 as of 2026-02-17, requiring optimization to remain within these fiscal constraints. Ad_24 and ad_25 are both currently meeting the secondary metric limit of 8.0% with status confirmed."
 }

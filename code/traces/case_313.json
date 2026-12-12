@@ -110,7 +110,7 @@
       "element": "ad_copy",
       "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
       "proposed_change": "Move 'check delivery for your ZIP code' before 'Build your first Amazon Grocery basket'.",
-      "reason": "Prioritizing the ZIP availability check reduces friction for ineligible customers, potentially lowering substitution rates below the 10.0% limit.",
+      "reason": "Prioritizing the ZIP availability check reduces friction for ineligible customers, potentially lowering substitution rates which currently sit at 6.67% for ad_81.",
       "source_id": "ad_81"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Standard flow: Basket example followed by ZIP check",
-        "Test flow: ZIP check followed by basket example"
+        "Control: Current ad flow (Basket example followed by ZIP check)",
+        "Test: Experimental flow (ZIP availability check before basket example)"
       ],
       "varied": [
-        "Sequence of ZIP availability check vs. basket example"
+        "Order of conversion funnel elements"
       ],
       "held_fixed": [
-        "Budget allocation ($160 total)",
-        "Target audience",
-        "Brand messaging"
+        "Ad copy content",
+        "Visuals",
+        "CTA"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a substitution_rate <= 10.0%."
+      "decision_rule": "Select the arm that minimizes cost per outcome while maintaining a substitution_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -191,5 +191,5 @@
       "detail": "ad_82 ran in Chicago on 2026-06-20 and spent $1321.46."
     }
   ],
-  "rationale": "The current $160 budget is allocated as $95 to ad_81 (scope_1403) and $65 to ad_82 (scope_1404). The proposed creative test should not affect today's spend because it is currently awaiting approval. Ad_81 and ad_82 currently meet the substitution_rate limit of 10.0% with values of 6.67% and 7.89% respectively, while ad_84 fails at 14.95%."
+  "rationale": "The current rollout allocates $95 to scope_1403 (ad_81) and $65 to scope_1404 (ad_82) from the $160 budget. Ad_81 and ad_82 are currently performing within the secondary metric limit of 10.0%, with values of 6.67% and 7.89% respectively. The proposed creative test should not affect today's spend as it is currently awaiting approval, but it should be initiated to ensure future optimizations continue to meet the substitution_rate limit."
 }

@@ -79,9 +79,9 @@
       "ad_variant_id": "ad_12",
       "element": "ad_copy",
       "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
-      "proposed_change": "Change to 'Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.'",
-      "reason": "This update incorporates specific pickup scheduling language to better align with the intent of the Seattle placement requirements.",
-      "source_id": "ad_146"
+      "proposed_change": "Change to: 'Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.'",
+      "reason": "This adjustment aligns the copy with the language found in ad_146 to better emphasize the specific pickup scheduling benefit required for the placement.",
+      "source_id": "ad_12"
     }
   ],
   "comparisons": [],
@@ -143,5 +143,5 @@
       "detail": "Video segment 00:04–00:07 had 149 CTA clicks."
     }
   ],
-  "rationale": "Ad_12 meets the 10.0% secondary metric limit with a 6.52% uninstall rate, while ad_13 exceeds the secondary limit at 7.84%. Therefore, ad_12 is the current version that successfully meets the Seattle placement criteria without requiring new assets. The recommendation improves ad_12's copy to better address the placement needs by mirroring the structure found in ad_146."
+  "rationale": "Ad variant ad_12 meets the placement requirement with a 6.52% seven-day uninstall rate, which is below the 10.0% threshold, whereas ad_13 has a higher rate of 7.84%. Both ads delivered 104 qualifying outcomes with a 7.04 primary cost per outcome, confirming ad_12 is the suitable choice without requiring a new asset."
 }

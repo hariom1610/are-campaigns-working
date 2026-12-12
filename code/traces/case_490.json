@@ -109,8 +109,8 @@
       "ad_variant_id": "ad_75",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Update CTA to 'Book Test Drive Now' to match the specific booking intent.",
-      "reason": "The current 'Learn More' CTA is passive and does not align with the objective of securing test drive appointments for small-fleet buyers.",
+      "proposed_change": "Change CTA from 'Learn More' to 'Book Now' to align with the objective of securing test drive appointments.",
+      "reason": "The current CTA is passive; shifting to a transactional cue increases booking clarity for small-fleet buyers.",
       "source_id": "ad_75"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Arm 1: Ad variant ad_75 with 'Book Test Drive Now' CTA.",
-        "Arm 2: Ad variant ad_75 with original 'Learn More' CTA."
+        "Arm 1: Ad variant ad_75 with original 'Learn More' CTA",
+        "Arm 2: Ad variant ad_75 with updated 'Book Now' CTA"
       ],
       "varied": [
-        "CTA text"
+        "cta"
       ],
       "held_fixed": [
-        "Visual creative",
-        "Ad copy",
-        "Audience segment"
+        "Visual assets",
+        "Ad copy text",
+        "Targeting scope (scope_317)"
       ],
-      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a dealer_no_show_rate <= 18.0%.",
+      "decision_rule": "Switch to 'Book Now' if the primary outcome cost (CPO) decreases while maintaining a dealer no-show rate <= 18.0%.",
       "estimated_cost_usd": 56,
       "available_for_test_usd": 41,
       "fits_budget": false
@@ -190,5 +190,5 @@
       "detail": "ad_76 ran in West Midlands on 2026-04-11 and spent $104.0."
     }
   ],
-  "rationale": "The total budget of $204.00 is insufficient to fund the $56.00 test slot, as only $41.00 remains after allocating $163.00 to existing rollouts. While the mature evidence supports ad_75 (CPO 4.52, no-show 16.0%) over ad_76 in scope_318 (CPO 6.5, no-show 15.22%), the test is not currently feasible under the $28.00 per arm minimum threshold. A review date is not supported by the current budget until additional funding is allocated to cover the $15.00 deficit."
+  "rationale": "The total budget of $204.00 is insufficient to fund the $56.00 test, as the available balance after $163.00 in locked allocations is only $41.00. While ad_75 meets the secondary limit with a 16.0% no-show rate, ad_76 underperforms in scope_317 at 20.69%. The $41.00 balance prevents the required $28.00 per arm ($56.00 total) investment needed for a statistically valid comparison."
 }

@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_54",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Update CTA to 'Request a demo' to align with the conversion objective.",
-      "reason": "The current CTA 'Learn More' is less direct than ad_55's 'Request a demo', which has already successfully generated 50 qualifying outcomes.",
+      "proposed_change": "Change CTA from 'Learn More' to 'Request a demo' to match ad_55's conversion-focused intent.",
+      "reason": "The current ad_54 CTA is passive, and a direct request for a demo is needed to align with the primary objective of improving qualified demo outcomes.",
       "source_id": "ad_54"
     }
   ],
@@ -89,18 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_54 with updated Request a demo CTA",
-        "ad_55 with existing Request a demo CTA"
+        "ad_54 with original 'Learn More' CTA",
+        "ad_54 with updated 'Request a demo' CTA"
       ],
       "varied": [
-        "ad_copy headline focus (AI costs ownership vs. AI spend changes)",
-        "CTA"
+        "cta"
       ],
       "held_fixed": [
-        "Visual background style (muted green)",
-        "Targeting scope (scope_442)"
+        "visual_summary",
+        "ad_copy"
       ],
-      "decision_rule": "Prioritize ad_54 for testing only if its current qualifying outcome count is zero, ensuring the secondary metric of qualified_demo_no_show_rate <= 20.0% is maintained."
+      "decision_rule": "Select variant that achieves the lowest cost_per_outcome while maintaining a qualified_demo_no_show_rate <= 20.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +152,5 @@
       "detail": "ad_54 ran in scope_443 on 2025-12-21 and spent $207.6."
     }
   ],
-  "rationale": "Ad_54 currently has zero qualifying outcomes, making it eligible for a follow-up creative test per the account note. Ad_55 has already achieved 50 qualifying outcomes with a secondary no-show rate of 18.06%, which confirms it meets the <= 20.0% limit. We commit to retesting ad_54 with a revised CTA while maintaining the current $65 locked budget allocation."
+  "rationale": "Ad_54 currently has zero qualifying outcomes, satisfying the account note requirement to trigger a follow-up creative test. Ad_55 has confirmed outcomes with a qualified_demo_no_show_rate of 18.06%, which is within the 20.0% limit. We cannot commit to further scaling ad_54 until the test updates improve its primary value, which is currently null."
 }

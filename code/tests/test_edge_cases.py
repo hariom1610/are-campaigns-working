@@ -175,16 +175,25 @@ class TestEdgeCasesAndStress(unittest.TestCase):
             vis = entry.get("visual_summary", "").lower()
             self.assertFalse(vis.startswith("sure"), f"Preamble in {k}: {vis[:40]}")
             self.assertFalse(vis.startswith("here is"), f"Preamble in {k}: {vis[:40]}")
+            self.assertFalse(vis.startswith("here's"), f"Preamble in {k}: {vis[:40]}")
+            self.assertFalse(vis.startswith("here\u2019s"), f"Preamble in {k}: {vis[:40]}")
 
     def test_case_59_full_budget_reservation_and_net_value_guard(self):
         req = parse_request(self.all_requests["case_59"])
         self.assertTrue(req.is_full_budget_reservation)
+        lim_101 = self.store.get_ad_limit("scope_340", "ad_101", req.as_of)
+        self.assertIsNotNone(lim_101)
+        self.assertEqual(lim_101["limit_id"], "ad-limit_737")  # ignores future-dated ad-limit_738 ($11.45)
         cands, _ = evaluate_candidates(self.store, req)
         allocs, unalloc = allocate_budget(cands, req)
-        self.assertLessEqual(len(allocs), 1)
-        for a in allocs:
-            cand = [c for c in cands if c.ad_id == a["ad_variant_id"] and c.scope_id == a["scope"]["scope_id"]][0]
-            self.assertGreater(cand.primary_value, 0)
+        self.assertEqual(len(allocs), 1)
+        self.assertEqual(allocs[0]["ad_variant_id"], "ad_101")
+        self.assertEqual(allocs[0]["scope"]["scope_id"], "scope_340")
+        self.assertEqual(allocs[0]["allocation_usd"], 135)
+        self.assertEqual(unalloc, 0)
+        ad101 = [c for c in cands if c.ad_id == "ad_101" and c.scope_id == "scope_340"][0]
+        self.assertEqual(ad101.primary_status, "projected")
+        self.assertAlmostEqual(ad101.primary_value, 46.65, places=2)
 
     def test_case_32_ab_test_confounding(self):
         if "case_32" in self.all_requests:

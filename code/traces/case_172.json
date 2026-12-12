@@ -79,16 +79,16 @@
       "ad_variant_id": "ad_75",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Change CTA from 'Learn More' to 'Book Now'",
-      "reason": "Aligns the CTA with the high-intent action of the test drive objective and mirrors the successful performance of ad_76 which achieved 44 outcomes.",
+      "proposed_change": "Update CTA to 'Book Now' to align with the higher performing conversion flow observed in ad_76.",
+      "reason": "The current CTA 'Learn More' is failing to generate any qualifying outcomes, whereas the direct 'Book Now' approach in ad_76 has yielded 44 outcomes.",
       "source_id": "ad_75"
     },
     {
       "ad_variant_id": "ad_75",
-      "element": "ad_copy",
-      "reference": "Could the Kangoo E-Tech electric work for your next route?",
-      "proposed_change": "Incorporate specific fleet-readiness language similar to ad_76",
-      "reason": "The current copy lacks the direct value proposition for business owners that likely contributed to the confirmed outcomes seen in the alternative creative.",
+      "element": "visual_summary",
+      "reference": "clean, softly lit gray studio backdrop",
+      "proposed_change": "Incorporate real-world usage imagery, such as a business-setting environment or exterior background similar to ad_76.",
+      "reason": "The studio setting lacks the professional utility context found in ad_76, which successfully achieved a confirmed primary_value of 12.11 per outcome.",
       "source_id": "ad_75"
     }
   ],
@@ -97,18 +97,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_75 with 'Book Now' CTA and fleet-focused messaging",
-        "ad_76 as the control"
+        "ad_75 updated with direct Book Now CTA and real-world environment",
+        "ad_76 as the baseline performance benchmark"
       ],
       "varied": [
-        "CTA",
-        "ad_copy messaging"
+        "CTA type",
+        "background environment"
       ],
       "held_fixed": [
-        "Scope (scope_406)",
-        "Visual branding assets"
+        "Targeting scope (scope_406)",
+        "Ad copy value proposition"
       ],
-      "decision_rule": "Prioritize the variant with the lowest cost_per_outcome provided the dealer_no_show_rate remains <= 18.0%."
+      "decision_rule": "Select variant with the lowest cost_per_outcome that maintains a dealer_no_show_rate <= 18.0%."
     }
   ],
   "evidence_refs": [
@@ -161,5 +161,5 @@
       "detail": "ad_75 ran in scope_407 on 2026-03-31 and spent $224.44."
     }
   ],
-  "rationale": "As of 2026-04-22, ad_75 has zero qualifying outcomes despite $448.88 in spend, making a follow-up test necessary under current constraints. Conversely, ad_76 shows a confirmed primary value of 12.11 with 44 outcomes and a secondary_value of 15.93, which is within the 18.0% limit. We can commit the $78 locked unallocated budget to this test to improve performance for the Kangoo E-Tech campaign."
+  "rationale": "Ad_75 has zero qualifying outcomes despite a spend of 448.88 USD, meeting the account note criteria to proceed with a follow-up test. We commit 155.00 USD to this revision to improve performance against the primary objective while ensuring the secondary dealer_no_show_rate remains within the 18.0% threshold."
 }

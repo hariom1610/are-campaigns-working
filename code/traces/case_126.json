@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_199",
-      "element": "video_segment",
-      "reference": "00:00–00:01",
-      "proposed_change": "Introduce a visual text overlay summarizing the Lovable app benefit in the opening second.",
-      "reason": "ad_199 shows higher efficiency (CPO $15.13 vs $20.56) and lower verification failure rate (6.45% vs 7.35%), justifying a focused refinement of its high-engagement opening segment.",
+      "element": "video_segments",
+      "reference": "00:00–00:03",
+      "proposed_change": "Extend the duration of the opening group chat scene and evaluate click-through impact against the currently verified 00:01–00:03 performance.",
+      "reason": "ad_199 outperformed ad_198 with a $15.13 CPO versus $20.56, and isolated testing of the opening segment transition will clarify the primary driver of this efficiency.",
       "source_id": "ab-test_126"
     }
   ],
@@ -104,20 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_199 with original opening 00:00–00:01",
-        "ad_199 with proposed visual text overlay at 00:00–00:01"
+        "ad_199 with original opening sequence (00:00-00:01)",
+        "ad_199 with extended opening sequence (00:00-00:03)"
       ],
       "varied": [
-        "visual_overlay_presence"
+        "opening sequence duration"
       ],
       "held_fixed": [
         "audience",
         "placement",
         "offer",
         "destination",
-        "CTA"
+        "CTA",
+        "ad_copy"
       ],
-      "decision_rule": "Prioritize arm with lowest CPO given post_publish_verification_failure_rate <= 10.0%."
+      "decision_rule": "Select variant with the lowest CPO while maintaining a post_publish_verification_failure_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -182,5 +183,5 @@
       "detail": "Video segment 00:07–00:09 had 112 CTA clicks."
     }
   ],
-  "rationale": "Ad_199 is the superior creative with a CPO of $15.13 and a verification failure rate of 6.45%, both of which pass the 10.0% constraint. The test confirms ad_199 outperformed ad_198, which had a CPO of $20.56 and a 7.35% failure rate. Today's rollout reserves ad_199 for the Northeast Lovable account following the successful performance validation."
+  "rationale": "Ad_199 is the superior creative, achieving 53 outcomes at a $15.13 CPO compared to ad_198's $20.56 CPO. Both ads satisfied the verification failure rate limit of <= 10.0%, with ad_199 recording 6.45% and ad_198 recording 7.35%. Based on the confirmed performance of ad_199, this variant is approved for rollout while a follow-up test targets the opening sequence duration."
 }

@@ -16,8 +16,16 @@
     "test_arm_cost_usd": null,
     "test_setup_fee_usd": 0.0
   },
-  "allocations": [],
-  "unallocated_budget_usd": 135,
+  "allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_340"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_101",
@@ -28,7 +36,7 @@
       "qualifying_outcomes": 160,
       "primary": {
         "name": "net_value",
-        "value": -146.55,
+        "value": 46.65,
         "unit": "USD",
         "status": "projected"
       },
@@ -51,7 +59,7 @@
       "qualifying_outcomes": 220,
       "primary": {
         "name": "net_value",
-        "value": -150.4,
+        "value": 26.0,
         "unit": "USD",
         "status": "projected"
       },
@@ -122,5 +130,5 @@
       "detail": "ad_102 ran in scope_341 on 2026-07-10 and spent $1024.2."
     }
   ],
-  "rationale": "Leave all $135.0 unallocated as of 2026-07-24: no eligible placement has confirmed positive performance within the paid_pickup_cancellation_rate <= 8.0% limit."
+  "rationale": "Allocate $135 to ad_101 in scope_340 (unallocated: $0) based on confirmed evidence as of 2026-07-24, optimizing net_value while keeping paid_pickup_cancellation_rate <= 8.0%."
 }

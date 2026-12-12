@@ -107,19 +107,11 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_117",
-      "element": "visual_summary",
-      "reference": "The video opens with two sisters dancing in an airport",
-      "proposed_change": "Replace the opening airport dancing scene with a close-up macro shot showcasing the physical fit of the device on the ear.",
-      "reason": "The current opening lacks direct visual demonstration of product fit, which is necessary to test if prioritizing ear-fit imagery improves conversion relevance.",
+      "element": "first shot",
+      "reference": "visual_summary: The video opens with two sisters dancing in an airport",
+      "proposed_change": "Replace the opening airport dancing shot with a clear, close-up profile shot showing the Soundgear Clips ear fit.",
+      "reason": "Directly addresses the creative research question while keeping the adventurous use case context fixed.",
       "source_id": "ad_117"
-    },
-    {
-      "ad_variant_id": "ad_118",
-      "element": "visual_summary",
-      "reference": "The video opens with a cheerful sister in workout gear",
-      "proposed_change": "Edit the first shot to a tight focused shot of the Soundgear Clip being placed onto the ear before transitioning to the existing workout narrative.",
-      "reason": "This aligns the visual hook with the specific value proposition of ear fit while maintaining the established workout/everyday use case context.",
-      "source_id": "ad_118"
     }
   ],
   "comparisons": [
@@ -127,17 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Original creative version with standard lifestyle opening",
-        "Modified creative version beginning with close-up ear fit demonstration"
+        "Current ad_117 with dancing intro",
+        "New ad_117 variant with ear-fit focus intro"
       ],
       "varied": [
-        "First shot composition"
+        "first shot visuals"
       ],
       "held_fixed": [
-        "Use case narrative",
-        "CTA"
+        "use case (5K run/music festival)",
+        "ad_copy",
+        "cta"
       ],
-      "decision_rule": "Select the creative variant that achieves lower cost_per_outcome while maintaining a secondary_metric return rate of <= 10.0%."
+      "decision_rule": "Prioritize the variant that maintains a cost_per_outcome below current levels while ensuring the secondary_metric return rate stays at or below 10.0%."
     }
   ],
   "evidence_refs": [
@@ -198,5 +191,5 @@
       "detail": "ad_118 ran in Florida on 2026-07-03 and spent $751.77."
     }
   ],
-  "rationale": "The current rollout allocates $90 to scope_1409 (ad_117) and $60 to scope_1410 (ad_118), totaling $150. While ad_117 and ad_118 currently meet the < 10.0% return rate limit with values of 6.45% and 6.67% respectively, ad_121 fails the limit at 14.94% and should not be included. The proposed creative test should not affect today's spend as it awaits approval, but provides a path to optimize conversion efficiency for the $150 budget."
+  "rationale": "The current $150 budget is allocated as $90 for ad_117 and $60 for ad_118 to maintain performance under the 10.0% secondary metric limit. Ad_117 has a 6.45% return rate and ad_118 has a 6.67% return rate, both meeting the secondary limit, whereas ad_121 fails with a 14.94% return rate. The proposed creative test should not affect today's spend as it is currently awaiting approval and serves as a future optimization strategy."
 }

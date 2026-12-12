@@ -109,16 +109,16 @@
       "ad_variant_id": "ad_58",
       "element": "ad_copy",
       "reference": "Schedule a test post / Open on the calendar",
-      "proposed_change": "Update copy to explicitly mention dual-channel activation: 'Schedule one post to publish on both channels instantly.'",
-      "reason": "The current copy lacks urgency regarding the two-channel requirement; focusing the CTA on the benefit of dual-publication should improve outcomes.",
+      "proposed_change": "Update copy to explicitly request dual-channel activation: 'Sync your workspace to publish to both channels at once.'",
+      "reason": "Current copy lacks instructional intent for multi-channel publication, failing to guide new workspaces toward the objective.",
       "source_id": "ad_58"
     },
     {
       "ad_variant_id": "ad_61",
-      "element": "ad_copy",
-      "reference": "Scheduling checklist",
-      "proposed_change": "Incorporate a progress indicator specifically for the two-channel setup task.",
-      "reason": "ad_61 has a higher secondary metric performance in scope_314 (10.0%) compared to scope_313 (14.75%), suggesting that checklist-based clarity aids in meeting the secondary limit.",
+      "element": "cta",
+      "reference": "Schedule a test post",
+      "proposed_change": "Change CTA to 'Activate Workspace Sync' to emphasize the secondary metric requirement.",
+      "reason": "The current CTA is generic and does not incentivize the specific behavior of dual-channel publication.",
       "source_id": "ad_61"
     }
   ],
@@ -127,8 +127,8 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Copy highlighting multi-channel efficiency",
-        "Copy emphasizing the scheduling checklist workflow"
+        "Copy variant A: Workspace prompt focusing on calendar workflow",
+        "Copy variant B: Workspace prompt focusing on dual-channel synchronization"
       ],
       "varied": [
         "ad_copy"
@@ -137,7 +137,7 @@
         "cta",
         "visual_summary"
       ],
-      "decision_rule": "Select the variant that yields the lowest cost_per_outcome while maintaining a two_channel_publication_failure_rate of <= 12.0%.",
+      "decision_rule": "Select the variant with the lower cost_per_outcome, provided it maintains a two_channel_publication_failure_rate <= 12.0%.",
       "estimated_cost_usd": 48,
       "available_for_test_usd": 27,
       "fits_budget": false
@@ -197,5 +197,5 @@
       "detail": "ad_61 ran in US Pacific on 2026-03-27 and spent $109.0."
     }
   ],
-  "rationale": "The total budget of $174.0 supports the $147.0 allocated to existing rollouts, leaving $27.0 unallocated, which is insufficient for the $48.0 required for the proposed A/B test. The test feasibility is currently negative as the $27.0 available does not meet the $24.0 minimum per arm requirement totaling $48.0. Switching is only justified if budget efficiency improves enough to lower the current 14.75% failure rate observed in ad_61 (scope_313) to below the 12.0% limit."
+  "rationale": "The total budget of $174 is fully committed through locked allocations of $83 and $64, leaving only $27 available, which falls below the $48 estimated cost for the required $24 per arm test. Consequently, the test is not feasible under the current budget constraints of $174. A switch is only justified if a variant achieves a cost per outcome improvement while satisfying the secondary metric limit of 12.0% failure rate."
 }

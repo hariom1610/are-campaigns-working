@@ -86,8 +86,8 @@
       "ad_variant_id": "ad_131",
       "element": "ad_copy",
       "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
-      "proposed_change": "Move the 'draft to published' step to follow the high-level benefit, framing it as: 'Avoid wasted budgets—use the sandbox to take your first campaign from draft to published.'",
-      "reason": "Aligning the high-level benefit before the technical step directly addresses the draft creative question to improve user intent.",
+      "proposed_change": "Reorder the copy to start with the high-level benefit: 'Take your first campaign from draft to published using the sandbox exercise. New to LinkedIn Campaign Manager?'",
+      "reason": "Testing the draft-to-publish step position relative to the benefit helps clarify the user path, directly addressing the draft creative question while adhering to the 10.0% failure rate constraint.",
       "source_id": "ad_131"
     }
   ],
@@ -96,18 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Copy with draft-to-publish step first",
-        "Copy with high-level benefit first"
+        "Variant A: Standard copy flow with benefit following the draft-to-publish step.",
+        "Variant B: Optimized copy flow with the high-level benefit appearing before the draft-to-publish step."
       ],
       "varied": [
-        "ad_copy structure"
+        "Copy flow structure"
       ],
       "held_fixed": [
-        "visual_summary",
-        "cta",
-        "target audience"
+        "CTA",
+        "Visual summary",
+        "Budget allocation"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a first_sandbox_publish_failure_rate <= 10.0%."
+      "decision_rule": "Select the variant that yields the lowest cost_per_outcome provided the first_sandbox_publish_failure_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -156,5 +156,5 @@
       "detail": "ad_132 ran in New York on 2026-01-21 and spent $546.0."
     }
   ],
-  "rationale": "With the shared cap for ad_131 and ad_132 reduced from $128 on 2026-08-18 to $120 on 2026-08-24, the entire $120 remaining budget is currently allocated to these variants. As ad_131 and ad_132 have already met the secondary limit with failure rates of 8.33% and 6.94% respectively, any future budget shifts should prioritize the higher efficiency of ad_131's primary value of 6.5 over ad_132's 9.1 while testing the structural shift in ad copy."
+  "rationale": "As of 2026-08-25, the budget for ad_131 and ad_132 is capped at $120, meaning zero dollars can be allocated to next week's budget beyond the current scope. Ad_131 (CPO $6.50) and ad_132 (CPO $9.10) currently meet the secondary metric requirement of <= 10.0% failure rate with confirmed values of 8.33% and 6.94% respectively. The proposed test evaluates the impact of positioning the high-level benefit before the draft-to-publish step within the existing $120 shared cap constraint."
 }

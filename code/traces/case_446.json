@@ -108,9 +108,9 @@
     {
       "ad_variant_id": "ad_102",
       "element": "visual_summary",
-      "reference": "polaroid-style photos of Da Hong Pao tea with silky cap",
-      "proposed_change": "Increase the scale of the product cup relative to the polaroid background to occupy at least 70% of the frame.",
-      "reason": "Testing whether a larger product crop improves pickup conversion rates while maintaining the secondary_value of 4.17%, which is within the 8.0% limit.",
+      "reference": "cup of Da Hong Pao tea with a silky cap",
+      "proposed_change": "Increase the product crop size to fill 75% of the frame to better emphasize the tiramisu drink texture.",
+      "reason": "ad_102 currently meets the secondary limit of 4.17% (below 8.0%), making it the optimal candidate to iterate on for product visibility.",
       "source_id": "ad_102"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Standard crop of Da Hong Pao tiramisu drink",
-        "Large product crop of Da Hong Pao tiramisu drink"
+        "Standard product crop of Da Hong Pao Tiramisu drink",
+        "Increased/Larger product crop of Da Hong Pao Tiramisu drink"
       ],
       "varied": [
-        "visual product crop size"
+        "visual_crop_ratio"
       ],
       "held_fixed": [
-        "ad copy",
-        "target audience",
-        "ad placement platform"
+        "ad_copy",
+        "location_scope",
+        "media_spend_per_arm"
       ],
-      "decision_rule": "Switch to the larger crop if the cost_per_outcome decreases significantly compared to the standard while keeping the paid_pickup_cancellation_rate <= 8.0%.",
+      "decision_rule": "Select the arm with the lowest cost_per_outcome, provided the paid_pickup_cancellation_rate remains <= 8.0%.",
       "estimated_cost_usd": 54,
       "available_for_test_usd": 54,
       "fits_budget": true
@@ -190,5 +190,5 @@
       "detail": "ad_101 ran in Orange County on 2026-07-11 and spent $106.0."
     }
   ],
-  "rationale": "The total budget of $176.00 funds $122.00 in rollout allocations for ad_101 and ad_102, leaving exactly $54.00 available for the requested test in Los Angeles. This $54.00 budget supports a valid comparison with two arms of $27.00 each, meeting the minimum media requirement per arm. Ad_102 in scope_323 is selected as the baseline because it meets the secondary limit with a cancellation rate of 4.17%."
+  "rationale": "The remaining budget of $54.00 supports a test with two $27.00 arms, satisfying the minimum media requirement. Rollout allocations for scope_323 and scope_324 are fully funded from the $176.00 budget, leaving precisely the remaining balance for this test in Los Angeles. Data from case_446 shows ad_102 already satisfies the secondary metric limit of 8.0% with a 4.17% cancellation rate, providing a stable baseline for this crop variation test."
 }

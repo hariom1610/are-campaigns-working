@@ -80,7 +80,7 @@
       "element": "cta",
       "reference": "Shop Now",
       "proposed_change": "Update CTA from 'Shop Now' to 'See available sizes'",
-      "reason": "ad_93 uses 'See available sizes' as its CTA, and ad_93 shows a higher primary value cost of $6.19 compared to $4.54 for ad_92, suggesting a potential conversion friction difference to test.",
+      "reason": "ad_93 uses 'See available sizes' and achieved a 7.35% secondary return rate, suggesting this phrasing may better align with users likely to finalize a purchase rather than just browse.",
       "source_id": "ad_93"
     }
   ],
@@ -89,17 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_92 with existing 'Shop Now' CTA",
-        "ad_92 with modified 'See available sizes' CTA"
+        "ad_92 with current 'Shop Now' CTA",
+        "ad_92 with 'See available sizes' CTA"
       ],
       "varied": [
-        "cta"
+        "CTA text"
       ],
       "held_fixed": [
-        "visual_summary",
-        "ad_copy"
+        "Visual style (white/navy profile)",
+        "Targeting scope (scope_1092)"
       ],
-      "decision_rule": "Select variant with lowest cost_per_outcome provided secondary_metric eligible_air_monarch_iv_return_rate <= 10.0%."
+      "decision_rule": "Select variant with the lowest cost_per_outcome provided the eligible_air_monarch_iv_return_rate remains <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -152,5 +152,5 @@
       "detail": "Referenced delivery delivery_1977 (ad_95) on 2026-09-16, spend $603.54, 42723 impressions, 972 clicks."
     }
   ],
-  "rationale": "Using New Balance as an engagement target is not viable as current campaign data is limited to Nike Air Monarch IV benchmarks. Current spend for ad_92 yields a primary cost of $4.54 and a return rate of 6.25%, well within the 10.0% limit, justifying continued investment for this product. Based on delivery_1977, ad_93 represents a viable alternative if engagement targets shift, as its return rate of 7.35% remains compliant with the secondary limit."
+  "rationale": "New Balance cannot be used for the engagement target because the objective is strictly defined by Nike Air Monarch IV performance data. For retained orders, ad_92 demonstrates a better cost_per_outcome of $4.54 compared to $6.19 for ad_93, while both maintain secondary return rates below the 10.0% limit at 6.25% and 7.35% respectively. Total spend on the primary candidate ad_92 is $885.82, justifying continued investment for this product line."
 }

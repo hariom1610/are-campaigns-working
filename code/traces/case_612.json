@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_197",
-      "element": "cta",
+      "element": "CTA",
       "reference": "Shop Now",
-      "proposed_change": "Update CTA to 'Learn More' to test if educational engagement drives higher conversion than the aggressive 'Shop Now' call.",
-      "reason": "ad_197 achieved a lower cost-per-outcome of $23.07 compared to ad_196's $31.57; isolating the CTA is necessary to determine if the superior performance is due to the CTA or delivery timing.",
+      "proposed_change": "Test 'Learn More' CTA against the current 'Shop Now' button while maintaining identical video segments and copy.",
+      "reason": "Ad_197 achieved a superior CPO of $23.07 compared to $31.57 for Ad_196, but isolating the CTA variable is necessary to determine if the lower conversion cost in Ad_197 is driven by the 'Shop Now' button or other factors.",
       "source_id": "ab-test_612"
     }
   ],
@@ -104,21 +104,21 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_197 (Shop Now CTA, segments 00:07-00:11)",
-        "ad_197-variant (Learn More CTA, segments 00:07-00:11)"
+        "Ad_197 with 'Shop Now' CTA",
+        "Ad_197 with 'Learn More' CTA"
       ],
       "varied": [
-        "cta"
+        "CTA"
       ],
       "held_fixed": [
-        "ad_copy",
-        "visual_summary",
-        "audience",
-        "placement",
-        "offer",
-        "destination"
+        "Ad Copy",
+        "Visual Summary",
+        "Audience",
+        "Placement",
+        "Offer",
+        "Destination"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains a number_transfer_failure_rate <= 10.0%."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a number_transfer_failure_rate below 10.0%."
     }
   ],
   "evidence_refs": [
@@ -187,5 +187,5 @@
       "detail": "Video segment 00:08–00:10 had 66 CTA clicks."
     }
   ],
-  "rationale": "Historical data from ab-test_612 confirms ad_197 outperformed ad_196 with a CPO of $23.07 versus $31.57, while maintaining a safe transfer failure rate of 6.45%. Given these results, ad_197 is cleared for rollout today as it successfully met the objective while staying under the 10.0% transfer failure limit. The proposed follow-up test isolates the CTA element to confirm if the primary performance driver is the current 'Shop Now' messaging or the video sequence duration."
+  "rationale": "Ad_197 is the optimal choice for the Dallas–Fort Worth rollout as it delivered 26 qualifying outcomes at a CPO of $23.07 with a 6.45% failure rate, outperforming Ad_196 which had 19 outcomes at $31.57 and a 7.35% failure rate. Both variants successfully met the transfer failure limit of 10.0%. The follow-up test will isolate the CTA impact on performance to confirm if the conversion efficiency can be further improved."
 }

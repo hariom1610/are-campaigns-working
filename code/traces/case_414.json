@@ -108,9 +108,9 @@
     {
       "ad_variant_id": "ad_92",
       "element": "ad_copy",
-      "reference": "See available sizes for the Nike Air Monarch IV.",
-      "proposed_change": "Change to: 'Check your fit with our precision size guide before you buy. Nike Air Monarch IV.'",
-      "reason": "Directly addresses the goal of providing a size cue earlier in the customer journey to reduce returns.",
+      "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+      "proposed_change": "Update copy to include specific fit advice, such as 'Fits true to size, order your usual size for the perfect fit.'",
+      "reason": "Directly addresses the requirement to provide a size cue earlier to ensure purchases stay sold and meet the secondary metric return rate limit.",
       "source_id": "ad_92"
     }
   ],
@@ -119,18 +119,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Arm 1: Existing ad copy",
-        "Arm 2: Modified ad copy with explicit size guide callout"
+        "Arm 1: Ad variant ad_92 with standard copy.",
+        "Arm 2: Ad variant ad_92 with added size-fit cues."
       ],
       "varied": [
-        "ad_copy"
+        "Ad copy content"
       ],
       "held_fixed": [
-        "CTA",
-        "Visual style",
-        "Product focus"
+        "Budget per arm",
+        "Creative visual",
+        "CTA"
       ],
-      "decision_rule": "Switch to the new ad variant if the Cost Per Outcome is lower than $2.79 and the eligible return rate remains below 10.0%.",
+      "decision_rule": "Switch to the variant that achieves the lowest cost_per_outcome while maintaining an eligible_air_monarch_iv_return_rate <= 10.0%.",
       "estimated_cost_usd": 60,
       "available_for_test_usd": 41,
       "fits_budget": false
@@ -190,5 +190,5 @@
       "detail": "ad_93 ran in New York on 2026-09-11 and spent $92.0."
     }
   ],
-  "rationale": "The total budget is $184.00, with $143.00 allocated to California and New York rollouts, leaving only $41.00 for a test. A valid comparison requires $60.00 ($27 per arm plus $6 setup), meaning the current available $41.00 does not support the requested test. Rollout allocations are supported as they prioritize the mature performance of scope_321 and scope_322, but the budget constraint prevents the immediate execution of a separate A/B test."
+  "rationale": "The total budget of $184.0 supports $143.0 in locked allocations, leaving only $41.0 unallocated, which is insufficient for the $60.0 cost required for the proposed test. Consequently, the budget and review date parameters are currently unsupported by the available liquidity. Ad_92 is the optimal candidate for testing as it already satisfies the 10.0% return rate limit with a 7.55% secondary value, whereas ad_93 in scope_321 failed the secondary limit at 13.11%."
 }

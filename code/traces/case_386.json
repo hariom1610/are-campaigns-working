@@ -86,8 +86,8 @@
       "ad_variant_id": "ad_107",
       "element": "ad_copy",
       "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
-      "proposed_change": "Explicitly mention 'before the first payment interaction' to guide users on timing.",
-      "reason": "Directly addresses the draft creative question regarding the sequence of test mode visibility.",
+      "proposed_change": "Explicitly define 'first test checkout' as the primary action goal within the copy.",
+      "reason": "Aligns the copy with the campaign objective of incentivizing the merchant's first completed checkout to ensure the test-mode trigger is clear.",
       "source_id": "ad_107"
     }
   ],
@@ -97,16 +97,17 @@
       "comparison_id": null,
       "arms": [
         "Show test mode workflow before first payment interaction",
-        "Show test mode workflow after initial payment interaction"
+        "Show test mode workflow only after first payment interaction"
       ],
       "varied": [
-        "timing of test mode instruction"
+        "Workflow sequence timing"
       ],
       "held_fixed": [
-        "Stripe interface visual style",
-        "Sign Up CTA"
+        "Stripe brand assets",
+        "Sign Up CTA",
+        "Targeting parameters"
       ],
-      "decision_rule": "Select the variant yielding lower cost_per_outcome while maintaining live_mode_misrouting_rate <= 2.0%."
+      "decision_rule": "Select the variant that achieves the lowest cost per outcome while maintaining a live_mode_misrouting_rate <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -155,5 +156,5 @@
       "detail": "ad_108 ran in US Pacific on 2026-07-20 and spent $434.05."
     }
   ],
-  "rationale": "As of 2026-10-20, the effective shared budget cap for ad_107 and ad_108 is $140, with $0 currently unallocated, meaning $0 from the current budget can be carried into next week's spend. Ad_107 (primary_value $3.47) and ad_108 (primary_value $4.57) are both currently meeting the secondary metric limit of <= 2.0% misrouting rate. To address the draft creative question, a split test should compare timing of test mode visibility between the existing ad copy and a modified variant."
+  "rationale": "The total budget of $140 is fully allocated as $80 to ad_107 and $60 to ad_108, leaving $0 for next week's budget under the $140 shared cap effective 2026-10-20. To address the question regarding test-mode timing, a controlled A/B test should compare workflow sequences against the defined cost-per-outcome objective. This approach uses the current ad performance data, where ad_107 achieves a primary value of 3.47 and ad_108 achieves 4.57, to validate the impact of test mode placement on conversion."
 }

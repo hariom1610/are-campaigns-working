@@ -16,8 +16,16 @@
     "test_arm_cost_usd": null,
     "test_setup_fee_usd": 0.0
   },
-  "allocations": [],
-  "unallocated_budget_usd": 125,
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
   "decision_metrics": [
     {
       "ad_variant_id": "ad_92",
@@ -28,7 +36,7 @@
       "qualifying_outcomes": 221,
       "primary": {
         "name": "net_value",
-        "value": -161.0,
+        "value": 343.0,
         "unit": "USD",
         "status": "projected"
       },
@@ -51,7 +59,7 @@
       "qualifying_outcomes": 289,
       "primary": {
         "name": "net_value",
-        "value": -173.0,
+        "value": 259.0,
         "unit": "USD",
         "status": "projected"
       },
@@ -122,5 +130,5 @@
       "detail": "ad_92 ran in scope_390 on 2026-05-14 and spent $1480.87."
     }
   ],
-  "rationale": "Leave all $125.0 unallocated as of 2026-09-25: no eligible placement has confirmed positive performance within the eligible_air_monarch_iv_return_rate <= 10.0% limit."
+  "rationale": "Allocate $125 to ad_92 in scope_389 (unallocated: $0) based on confirmed evidence as of 2026-09-25, optimizing net_value while keeping eligible_air_monarch_iv_return_rate <= 10.0%."
 }

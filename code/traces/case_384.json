@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_92",
       "element": "cta",
       "reference": "Shop Now",
-      "proposed_change": "Update CTA to 'See available sizes' to align with the higher conversion intent observed in peer creative ad_93.",
-      "reason": "ad_93 achieved a better secondary metric performance (7.35%) while using a more specific CTA, suggesting user preference for inventory transparency.",
+      "proposed_change": "Update CTA to 'See available sizes' to align with the higher engagement profile observed in peer ad_93.",
+      "reason": "ad_93 achieved a lower primary value of 6.43 compared to the ad_92 baseline when using specific stock-related CTA text.",
       "source_id": "ad_93"
     }
   ],
@@ -89,18 +89,17 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Current 'Shop Now' call-to-action",
-        "Modified 'See available sizes' call-to-action"
+        "ad_92 with standard lifestyle copy",
+        "ad_92 with performance-focused work copy"
       ],
       "varied": [
-        "cta"
+        "ad_copy"
       ],
       "held_fixed": [
-        "creative copy",
-        "product imagery",
-        "scope_id"
+        "visual_summary",
+        "cta"
       ],
-      "decision_rule": "Select the variant that maintains a cost_per_outcome below the current ad_92 baseline of 4.72 while ensuring the eligible_air_monarch_iv_return_rate remains under 10.0%."
+      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an eligible_air_monarch_iv_return_rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +152,5 @@
       "detail": "Referenced delivery delivery_2225 (ad_95) on 2026-09-16, spend $337.85, 23360 impressions, 705 clicks."
     }
   ],
-  "rationale": "New Balance metrics are not present in delivery_2225, so Nike performance data must be used for engagement targets. For retained orders, ad_92 currently delivers a cost_per_outcome of 4.72 and a return rate of 6.25%, both of which meet the secondary limit of <= 10.0%. Sustained spend is justified for ad_92 given its superior cost_per_outcome compared to ad_93's 6.43."
+  "rationale": "New Balance data cannot be used to set targets as the provided dataset only contains Nike ad_92 and ad_93 with primary values of 4.72 and 6.43 respectively. For retained Air Monarch IV orders, the $125.0 budget remains viable as both ads currently meet the secondary metric return rate limit of <= 10.0%, with ad_92 currently showing a secondary value of 6.25%."
 }

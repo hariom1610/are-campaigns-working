@@ -78,9 +78,9 @@
     {
       "ad_variant_id": "ad_24",
       "element": "ad_copy",
-      "reference": "Teams building the same API twice?",
-      "proposed_change": "Shift from a question-based hook to a value-proposition hook such as 'Master API ownership and governance.'",
-      "reason": "The current variant ad_24 has a lower CPO of 5.29 compared to ad_25 at 7.40, indicating higher efficiency; refining the opening copy may further optimize lead quality.",
+      "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+      "proposed_change": "Adjust opening copy to 'Tired of API sprawl? Download Postman's platform engineering guide for ways to improve API ownership and governance.'",
+      "reason": "The current copy focuses on the pain point of duplication; shifting to 'API sprawl' aligns with the visual headline 'A faster way to tame API sprawl' to increase click-through relevance.",
       "source_id": "ad_24"
     }
   ],
@@ -90,17 +90,18 @@
       "comparison_id": null,
       "arms": [
         "ad_24 copy: Teams building the same API twice?",
-        "ad_25 copy: Building APIs in financial services?"
+        "ad_24 variant: Tired of API sprawl?"
       ],
       "varied": [
-        "opening_hook_copy"
+        "opening hook of ad_copy"
       ],
       "held_fixed": [
-        "CTA",
-        "placement",
-        "PDF_content"
+        "PDF guide content",
+        "CTA button",
+        "Visual asset",
+        "Placement"
       ],
-      "decision_rule": "Select the variant with the lower cost_per_outcome provided the failed_guide_delivery_rate remains <= 8.0%."
+      "decision_rule": "Select the variant that achieves the lowest cost_per_outcome while maintaining a failed_guide_delivery_rate <= 8.0%."
     }
   ],
   "evidence_refs": [
@@ -157,5 +158,5 @@
       "detail": "ad_25 ran in scope_1307 on 2026-01-14 and spent $87.21."
     }
   ],
-  "rationale": "The team has 30 USD in unallocated funds, which is sufficient to facilitate a test alongside the existing scope_1306 allocations. Both ad_24 and ad_25 currently meet the secondary metric limit of <= 8.0%, with ad_24 delivering a CPO of 5.29 and ad_25 delivering 7.40. A meaningful comparison is feasible by the February 25 readout using the remaining budget to test opening-copy variations while maintaining the required ad elements."
+  "rationale": "The team can run this test by February 25 using the $30 remaining from the $140 total budget after allocating $110 to ad_24. Both ad_24 and ad_25 are currently meeting the 8.0% secondary metric limit, with delivery rates of 4.65% and 6.38% respectively. With a combined spend of $148.08 across identified candidates and adequate unallocated funds, a meaningful test is feasible."
 }

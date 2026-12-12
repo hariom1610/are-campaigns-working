@@ -87,10 +87,10 @@
         "arm_02"
       ],
       "varied": [
-        "This is the Stripe control in US Eastern. Arm B contains the change. Primary ad copy language from English to Spanish. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a cus"
+        "This is the Stripe treatment in US Eastern. Primary ad copy language from English to Spanish. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” Th"
       ],
       "held_fixed": [
-        "The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend."
+        "The Stripe control ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend."
       ],
       "finding": "arm_01 (ad_107, delivery_2485): $112.7 spend, 14 outcomes (CPO $8.05), live_mode_misrouting_rate 0.99% (1/101, PASS); arm_02 (ad_191, delivery_2486): $112.7 spend, 28 outcomes (CPO $4.03), live_mode_misrouting_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }
@@ -145,5 +145,5 @@
       "detail": "Completed comparison ab-test_643 across arm_01,arm_02."
     }
   ],
-  "rationale": "Allocate $140 to ad_107 in scope_1464 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+  "rationale": "Allocate $140 to ad_107 in scope_1464 (unallocated: $0) based on confirmed evidence as of 2026-10-24, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%. Fixed-cohort bounds for ad_191: 1.0% best-case, 3.0% worst-case > 2.0%, 0 additional events tolerable beyond worst-case (at most 1 across unresolved); clearing the 2 unresolved checkouts with <= 1 additional event (<= 2 total, <= 2.0%) would flip allocation to ad_191."
 }

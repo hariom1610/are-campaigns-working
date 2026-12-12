@@ -77,10 +77,10 @@
   "creative_recommendations": [
     {
       "ad_variant_id": "ad_205",
-      "element": "CTA",
+      "element": "cta",
       "reference": "Sign Up",
-      "proposed_change": "Change CTA from 'Sign Up' to 'Learn More' while keeping the existing 'Payment Links' workflow video content fixed.",
-      "reason": "The previous A/B test (ab-test_536) identified ad_205 as the superior performer with a CPO of $7.87 compared to $10.65 for ad_204, but ad_204 utilized 'Learn More'. Isolate the CTA element to determine if the superior performance was driven by the CTA copy versus the opening scene of the man in the cap.",
+      "proposed_change": "Update CTA to 'Learn More' to match the higher engagement context observed in similar successful performance segments.",
+      "reason": "ad_205 achieved a lower CPO ($7.87) than ad_204 ($10.65) despite using a 'Sign Up' CTA, so testing 'Learn More' isolates if the call-to-action tone impacts click-through conversion.",
       "source_id": "ab-test_536"
     }
   ],
@@ -104,20 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_205 with 'Sign Up' CTA",
-        "ad_205 with 'Learn More' CTA"
+        "ad_205 with original 'Sign Up' CTA",
+        "ad_205 with updated 'Learn More' CTA"
       ],
       "varied": [
-        "CTA copy"
+        "cta"
       ],
       "held_fixed": [
-        "Audience",
-        "Placement",
-        "Video content",
-        "Offer",
-        "Destination"
+        "audience",
+        "placement",
+        "offer",
+        "destination",
+        "video_creative"
       ],
-      "decision_rule": "Select the variant with the lower CPO provided the live_mode_misrouting_rate remains <= 2.0%."
+      "decision_rule": "The version resulting in the lowest CPO while maintaining a live_mode_misrouting_rate <= 2.0% will be declared the winner for full allocation."
     }
   ],
   "evidence_refs": [
@@ -182,5 +182,5 @@
       "detail": "Video segment 00:21–00:23 had 26 CTA clicks."
     }
   ],
-  "rationale": "Ad_205 is approved for rollout as it achieved 46 outcomes at a $7.87 CPO, outperforming ad_204's 34 outcomes at $10.65. Both variants maintained a 0.0% live_mode_misrouting_rate, comfortably meeting the < 2.0% threshold. The decision to isolate the CTA in the follow-up test is necessitated by the variation in both visual structure and CTA copy between ad_204 and ad_205 in ab-test_536."
+  "rationale": "Ad_205 is the winning variant with 46 outcomes at a $7.87 CPO compared to ad_204's 34 outcomes at a $10.65 CPO; both met the misrouting rate limit of 0.0%. Ad_205 is cleared for live rollout as of 2026-10-23 with the original 'Sign Up' CTA. The follow-up test isolates the CTA variable while holding all other creative and delivery parameters constant."
 }

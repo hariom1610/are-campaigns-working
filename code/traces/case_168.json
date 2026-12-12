@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_28",
       "element": "ad_copy",
       "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan.",
-      "proposed_change": "Update copy to explicitly state the '$25/mo per line' pricing benefit currently omitted.",
-      "reason": "The current ad_28 copy lacks the specific pricing hook present in the higher-performing ad_29, which contributes to the zero qualifying outcomes status.",
+      "proposed_change": "Incorporate explicit mention of the $25/mo per line price point and emphasize the requirement to complete transfers within seven days of click.",
+      "reason": "The current ad_28 copy fails to highlight the specific pricing offer featured in ad_29, and performance is currently unavailable with zero qualifying outcomes.",
       "source_id": "ad_28"
     }
   ],
@@ -89,18 +89,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_28 with revised pricing copy",
-        "ad_29 (control)"
+        "Existing ad_28 copy focusing on eligibility",
+        "Revised ad_28 copy featuring specific $25/mo pricing and 7-day transfer window callout"
       ],
       "varied": [
-        "Pricing clarity in ad_copy"
+        "Value proposition messaging",
+        "Call-to-action urgency"
       ],
       "held_fixed": [
-        "CTA type",
-        "Target audience",
-        "Offer structure"
+        "Visual style",
+        "Targeting scope (scope_404)"
       ],
-      "decision_rule": "Maintain the lower cost_per_outcome while ensuring the number_transfer_failure_rate remains below 10.0%."
+      "decision_rule": "Select the creative variant that achieves the lowest cost_per_outcome while maintaining a transfer failure rate <= 10.0%."
     }
   ],
   "evidence_refs": [
@@ -153,5 +153,5 @@
       "detail": "ad_28 ran in scope_405 on 2026-02-16 and spent $235.35."
     }
   ],
-  "rationale": "Ad_28 currently has 0 qualifying outcomes despite $470.70 in spend, while ad_29 has generated 60 outcomes at a primary value of 9.32. Because the settled outcome count for ad_28 is zero, we can proceed with a follow-up test for ad_28 as per the account note. The secondary failure rate for both ads is within the 10.0% limit, confirming the eligibility of both assets for continued optimization."
+  "rationale": "Ad_28 currently has zero qualifying outcomes and an unavailable primary_status, necessitating a follow-up test as the cohort settled count is zero. Ad_29 maintains a primary_value of 9.32 and meets the secondary limit of 7.55, which is safely below the 10.0% failure rate requirement. We can commit to re-testing ad_28 with improved copy, provided the secondary metric remains within the specified threshold."
 }

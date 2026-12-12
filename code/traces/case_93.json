@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_215",
       "element": "cta",
       "reference": "Shop Now",
-      "proposed_change": "Update CTA to 'Check trade-in value' to match the copy's trade-in intent.",
-      "reason": "Aligning the CTA with the trade-in offer improves conversion consistency, as demonstrated by the success of ad_215 in past readouts.",
+      "proposed_change": "Update CTA from 'Shop Now' to 'Check trade-in value' to align with the trade-in objective.",
+      "reason": "The current CTA 'Shop Now' in ad_215 is mismatched with the trade-in objective, whereas ad_214 uses the more relevant 'Check trade-in value' and achieved lower conversion friction.",
       "source_id": "ad_215"
     }
   ],
@@ -104,19 +104,20 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_215 with 'Shop Now' CTA",
-        "ad_215 with 'Check trade-in value' CTA"
+        "ad_215 with original 'Shop Now' CTA",
+        "ad_215 with updated 'Check trade-in value' CTA"
       ],
       "varied": [
         "CTA"
       ],
       "held_fixed": [
-        "Visual summary (white iPhone)",
-        "Ad copy",
-        "Audience",
-        "Placement"
+        "iPhone render visual",
+        "eligible audience",
+        "California placement",
+        "offer",
+        "destination"
       ],
-      "decision_rule": "Select the variant with the lowest cost_per_outcome that maintains an invalid_estimate_rate <= 8.0%."
+      "decision_rule": "Select the variant with the lower cost_per_outcome provided the invalid_estimate_rate remains below 8.0%."
     }
   ],
   "evidence_refs": [
@@ -177,5 +178,5 @@
       "detail": "Completed comparison ab-test_93 across arm_01,arm_02."
     }
   ],
-  "rationale": "In the analysis of ab-test_93, ad_215 achieved 100 qualifying outcomes at a CPO of $7.04 compared to $9.51 for ad_214, with both successfully meeting the secondary limit of <= 8.0% invalid_estimate_rate. Ad_215 is rollout-ready as it performed within the specified metric bounds during the period ending 2026-11-06. The proposed test isolates the CTA to verify if aligning the button with the trade-in copy further optimizes the $7.04 cost_per_outcome."
+  "rationale": "In the prior readout, ad_215 outperformed ad_214 with a CPO of $7.04 versus $9.51 while maintaining an invalid_estimate_rate of 5.97%, well under the 8.0% limit. The rollout will proceed with ad_215 today to leverage its verified 100 outcomes from the $703.52 spend. The follow-up test isolates the CTA element to determine if aligning the call-to-action with the trade-in value proposition improves performance further."
 }

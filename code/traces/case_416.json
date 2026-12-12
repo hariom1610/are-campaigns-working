@@ -85,9 +85,9 @@
     {
       "ad_variant_id": "ad_107",
       "element": "ad_copy",
-      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
-      "proposed_change": "Explicitly prompt the user to trigger the test mode payment interaction prior to the first full checkout.",
-      "reason": "Directly addresses the draft creative question regarding whether test mode should be highlighted before the initial payment interaction to improve conversion intent.",
+      "reference": "Try the Payment Link workflow in test mode.",
+      "proposed_change": "Incorporate a direct prompt: 'Should test mode be shown before the first payment interaction?'",
+      "reason": "Aligns the creative copy with the client's current draft test objective to validate user behavior regarding test mode sequencing.",
       "source_id": "ad_107"
     }
   ],
@@ -96,18 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Test mode interaction prompt before first payment",
-        "Standard Payment Link workflow (control)"
+        "ad_107 with test mode instructions shown before checkout interaction",
+        "ad_108 with test mode instructions shown after checkout initiation"
       ],
       "varied": [
-        "Copy sequence regarding test mode placement"
+        "placement of test mode instructions relative to payment interaction"
       ],
       "held_fixed": [
-        "CTA (Sign Up)",
-        "Target audience",
-        "Landing page destination"
+        "CTA text 'Sign Up'",
+        "budget allocation parity",
+        "Stripe interface demonstration style"
       ],
-      "decision_rule": "Prioritize the variant that achieves the lowest cost_per_outcome while maintaining a live_mode_misrouting_rate <= 2.0%."
+      "decision_rule": "Prioritize the variant with lower cost_per_outcome provided live_mode_misrouting_rate <= 2.0%."
     }
   ],
   "evidence_refs": [
@@ -156,5 +156,5 @@
       "detail": "ad_108 ran in US Pacific on 2026-07-10 and spent $361.72."
     }
   ],
-  "rationale": "Out of the total $140 budget, $15 is currently unallocated and can be rolled into next week's budget to support first completed assigned test-mode checkouts. The shared cap effective 2026-10-20 is $125, while the current locked allocations for ad_107 and ad_108 total $125. To test the second variant, you should utilize the remaining budget headroom to isolate the impact of showing test mode flows before the first payment interaction."
+  "rationale": "As of 2026-10-21, the client has $15 in locked_unallocated_usd remaining from the $140 total budget to roll over for supporting first completed test-mode checkouts. The effective shared cap as of 2026-10-20 is $125, which constraints the combined spending of ad_107 and ad_108 below their current cumulative spend of $723.44. To test the second variant, we will conduct an A/B split focusing on the placement of the test mode instructions to address the draft creative question regarding the optimal timing of test mode exposure."
 }

@@ -87,7 +87,7 @@
         "This is the Flipkart treatment in Hyderabad. The caption opens with “ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను…” The button reads “Learn More”. Primary ad copy "
       ],
       "held_fixed": [
-        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, and total arm spend. The Flipkart control ran on Instagram feed in Hyderabad on 2026-10-26."
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, and total arm spend. The Flipkart treatment ran on Instagram feed in Hyderabad on 2026-10-26."
       ],
       "finding": "arm_01 (ad_85, delivery_2479): $723.84 spend, 112 outcomes (CPO $6.46), first_order_delivery_failure_rate 9.09% (72/792, PASS); arm_02 (ad_190, delivery_2480): $723.84 spend, 224 outcomes (CPO $3.23), first_order_delivery_failure_rate 8.85% (80/904, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
     }

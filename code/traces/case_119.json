@@ -79,8 +79,8 @@
       "ad_variant_id": "ad_54",
       "element": "cta",
       "reference": "Learn More",
-      "proposed_change": "Change CTA from 'Learn More' to 'Request a demo'",
-      "reason": "Aligns the CTA with the outcome-focused goal of the qualified demo, matching the successful conversion pattern seen in ad_55.",
+      "proposed_change": "Update CTA to 'Request a demo' to align with the higher conversion performance of ad_55.",
+      "reason": "ad_54 has zero qualifying outcomes despite $268.44 spend, suggesting the 'Learn More' CTA may be failing to drive demo requests compared to ad_55's 'Request a demo' CTA.",
       "source_id": "ad_54"
     }
   ],
@@ -89,18 +89,19 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "ad_54 (Revised)",
-        "ad_55 (Control)"
+        "ad_54 with updated 'Request a demo' CTA",
+        "ad_55 with existing 'Request a demo' CTA"
       ],
       "varied": [
-        "CTA type"
+        "ad_copy focus",
+        "dashboard UI visualization"
       ],
       "held_fixed": [
-        "Visual style",
-        "Value proposition",
-        "Budget allocation"
+        "CTA text",
+        "budget allocation",
+        "audience scope"
       ],
-      "decision_rule": "Select variant with lowest cost_per_outcome provided qualified_demo_no_show_rate <= 20.0%."
+      "decision_rule": "The objective is to minimize cost_per_outcome while maintaining a qualified_demo_no_show_rate <= 20.0%; terminate if the secondary metric threshold is breached."
     }
   ],
   "evidence_refs": [
@@ -153,5 +154,5 @@
       "detail": "ad_54 ran in scope_378 on 2025-12-20 and spent $134.22."
     }
   ],
-  "rationale": "Ad_54 currently has zero qualifying outcomes, confirming the cohort has a settled count of zero and justifying the follow-up test. Ad_55 is performing effectively with a cost_per_outcome of 10.63 and a no-show rate of 18.06%, which remains within the 20.0% secondary limit. We can commit the remaining 65.00 USD unallocated budget to validate whether updating the ad_54 CTA improves lead qualification."
+  "rationale": "We cannot commit to a new creative test for ad_54 because the current cohort has a settled count of zero qualifying outcomes, satisfying the account note requirement for follow-up testing. ad_55 is currently the superior performer with 30 qualifying outcomes at a cost of $10.63 each and a no-show rate of 18.06%, which is within the 20.0% limit. We should conclude the current trial and pivot ad_54's creative strategy to mirror the successful conversion mechanics of ad_55."
 }

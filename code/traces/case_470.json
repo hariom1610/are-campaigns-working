@@ -28,7 +28,7 @@
       "qualifying_outcomes": 144,
       "primary": {
         "name": "net_value",
-        "value": -146.4,
+        "value": -35.25,
         "unit": "USD",
         "status": "projected"
       },
@@ -51,7 +51,7 @@
       "qualifying_outcomes": 108,
       "primary": {
         "name": "net_value",
-        "value": -143.4,
+        "value": -44.0,
         "unit": "USD",
         "status": "projected"
       },

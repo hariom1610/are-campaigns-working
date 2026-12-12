@@ -85,18 +85,10 @@
     {
       "ad_variant_id": "ad_113",
       "element": "ad_copy",
-      "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
-      "proposed_change": "Insert a directive to perform the workflow check immediately after the URL verification step.",
-      "reason": "Aligns copy with the project verification requirement to ensure first published working projects meet the quality standards.",
+      "reference": "Verify that the required workflow works, then publish it and check the URL.",
+      "proposed_change": "Incorporate a specific text overlay or voiceover callout at the moment the 'workflow check' appears in the visual sequence.",
+      "reason": "The ad currently mentions checking the workflow in the copy, but the client specifically asks for clarity on when this workflow check should appear in the ad flow.",
       "source_id": "ad_113"
-    },
-    {
-      "ad_variant_id": "ad_114",
-      "element": "ad_copy",
-      "reference": "Check the starter workflow before you publish.",
-      "proposed_change": "Clarify the sequencing by explicitly stating: 'Build, verify the workflow, then publish to get your first working project.'",
-      "reason": "Provides more precise instructions for the required sequence of first published projects while maintaining brevity.",
-      "source_id": "ad_114"
     }
   ],
   "comparisons": [
@@ -104,18 +96,18 @@
       "status": "proposed",
       "comparison_id": null,
       "arms": [
-        "Ad_113 with workflow check mention after URL verification",
-        "Ad_114 with workflow check mention before publication step"
+        "Early workflow check (displayed during the initial project setup phase)",
+        "Late workflow check (displayed immediately preceding the final publish button interaction)"
       ],
       "varied": [
-        "workflow check timing in ad_copy"
+        "placement timing of the workflow check within the video sequence"
       ],
       "held_fixed": [
+        "Brand messaging (Lovable)",
         "Visual summary content",
-        "CTA presence",
-        "Brand messaging"
+        "Ad copy length"
       ],
-      "decision_rule": "Select the variant with the lower cost_per_outcome provided the post_publish_verification_failure_rate remains <= 10.0%."
+      "decision_rule": "Prioritize the variant with the lowest cost_per_outcome while ensuring the post_publish_verification_failure_rate remains at or below 10.0%."
     }
   ],
   "evidence_refs": [
@@ -164,5 +156,5 @@
       "detail": "ad_114 ran in West Coast on 2025-09-28 and spent $516.95."
     }
   ],
-  "rationale": "The total budget of $145 is fully allocated to ad_113 ($82) and ad_114 ($63), leaving $0 for next week's budget unless current allocations are re-evaluated. To test the second variant, the client must await the approval of the workflow timing test to determine the optimal placement of the verification instruction within the creative. The current allocation supports a primary value of $6.08 for ad_113 and $9.40 for ad_114, both of which are currently meeting the verification failure rate limit of 10%."
+  "rationale": "The total budget of $145 is fully allocated across ad_113 ($82) and ad_114 ($63) as of 2026-02-03, leaving $0 for additional spending next week unless reallocated. To test the workflow check timing, a controlled A/B test should compare the insertion point of the verification step relative to the publish action, using cost_per_outcome as the primary success metric while keeping the verification failure rate strictly under the 10.0% threshold."
 }
