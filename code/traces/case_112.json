@@ -1,0 +1,159 @@
+{
+  "case_id": "case_112",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "budget_usd": 120.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "first_order_delivery_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_172",
+      "scope": {
+        "scope_id": "scope_204"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_172",
+      "scope": {
+        "scope_id": "scope_204"
+      },
+      "spend_usd": 863.12,
+      "qualifying_outcomes": 224,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_204"
+      },
+      "spend_usd": 863.12,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_172",
+      "element": "copy and visual hook",
+      "reference": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? C",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The opening scene shows a male model against a plain white background wearing a black Nike polo shirt. Key details include the visible Nike logo on the chest and promotional text offering a first-order discount for new users in the Flipkart app.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_172"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_112",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the c"
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart control ran on Google display in Hyderabad on 2026-07-25."
+      ],
+      "finding": "arm_01 (ad_85, delivery_640): $863.12 spend, 112 outcomes (CPO $7.71), first_order_delivery_failure_rate 9.09% (55/605, PASS); arm_02 (ad_172, delivery_641): $863.12 spend, 224 outcomes (CPO $3.85), first_order_delivery_failure_rate 8.85% (80/904, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_112",
+      "detail": "Objective cost_per_outcome, budget $120.0, cutoff 2026-11-20, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_204",
+      "detail": "Eligible placement in Hyderabad (google_display). Spend cap $120."
+    },
+    {
+      "source_id": "outcome-report_1338",
+      "detail": "Hyderabad qualifying outcome report for ad_172 (reported 2026-07-30)"
+    },
+    {
+      "source_id": "secondary-report_735",
+      "detail": "first_order_delivery_failure_rate was 80 of 904 over 3 days."
+    },
+    {
+      "source_id": "delivery_641",
+      "detail": "ad_172 ran in Hyderabad on 2026-07-25 and spent $863.12."
+    },
+    {
+      "source_id": "outcome-report_1336",
+      "detail": "Hyderabad qualifying outcome report for ad_85 (reported 2026-07-30)"
+    },
+    {
+      "source_id": "secondary-report_734",
+      "detail": "first_order_delivery_failure_rate was 55 of 605 over 3 days."
+    },
+    {
+      "source_id": "delivery_640",
+      "detail": "ad_85 ran in Hyderabad on 2026-07-25 and spent $863.12."
+    },
+    {
+      "source_id": "outcome-report_1340",
+      "detail": "Pune qualifying outcome report for ad_86 (reported 2026-07-30)"
+    },
+    {
+      "source_id": "secondary-report_736",
+      "detail": "first_order_delivery_failure_rate was 72 of 776 over 3 days."
+    },
+    {
+      "source_id": "delivery_642",
+      "detail": "ad_86 ran in scope_205 on 2026-07-25 and spent $733.6."
+    },
+    {
+      "source_id": "ab-test_112",
+      "detail": "Completed comparison ab-test_112 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_172",
+      "detail": "Creative copy/CTA and media for ad_172."
+    }
+  ],
+  "rationale": "Allocate $120 to ad_172 in scope_204 (unallocated: $0) based on confirmed evidence as of 2026-11-20, optimizing cost_per_outcome while keeping first_order_delivery_failure_rate <= 10.0%."
+}

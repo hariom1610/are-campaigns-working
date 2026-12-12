@@ -1,0 +1,142 @@
+{
+  "case_id": "case_94",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "invalid_campaign_code_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_692"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_690"
+      },
+      "spend_usd": 492.75,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_692"
+      },
+      "spend_usd": 492.75,
+      "qualifying_outcomes": 70,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_94",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-22, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_690",
+      "detail": "Eligible placement in Parbhani (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "scope_692",
+      "detail": "Eligible placement in Nashik (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_2885",
+      "detail": "Parbhani qualifying outcome report for ad_72 (reported 2026-03-11)"
+    },
+    {
+      "source_id": "secondary-report_1439",
+      "detail": "invalid_campaign_code_rate was 30 of 395 over 3 days."
+    },
+    {
+      "source_id": "delivery_1370",
+      "detail": "ad_72 ran in scope_689 on 2026-03-08 and spent $492.75."
+    },
+    {
+      "source_id": "outcome-report_2887",
+      "detail": "Parbhani qualifying outcome report for ad_72 (reported 2026-03-11)"
+    },
+    {
+      "source_id": "secondary-report_1440",
+      "detail": "invalid_campaign_code_rate was 35 of 430 over 3 days."
+    },
+    {
+      "source_id": "delivery_1371",
+      "detail": "ad_72 ran in Parbhani on 2026-03-08 and spent $492.75."
+    },
+    {
+      "source_id": "outcome-report_2889",
+      "detail": "Nashik qualifying outcome report for ad_71 (reported 2026-03-11)"
+    },
+    {
+      "source_id": "secondary-report_1441",
+      "detail": "invalid_campaign_code_rate was 25 of 370 over 3 days."
+    },
+    {
+      "source_id": "delivery_1372",
+      "detail": "ad_71 ran in scope_691 on 2026-03-08 and spent $492.75."
+    },
+    {
+      "source_id": "outcome-report_2891",
+      "detail": "Nashik qualifying outcome report for ad_71 (reported 2026-03-11)"
+    },
+    {
+      "source_id": "secondary-report_1442",
+      "detail": "invalid_campaign_code_rate was 60 of 765 over 3 days."
+    },
+    {
+      "source_id": "delivery_1373",
+      "detail": "ad_71 ran in Nashik on 2026-03-08 and spent $492.75."
+    }
+  ],
+  "rationale": "Allocate $150 to ad_71 in scope_692 (unallocated: $0) based on confirmed evidence as of 2026-05-22, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."
+}

@@ -1,0 +1,212 @@
+{
+  "case_id": "case_208",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "budget_usd": 145.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "number_transfer_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_766"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_766"
+      },
+      "spend_usd": 737.16,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 5.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_766"
+      },
+      "spend_usd": 737.16,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_767"
+      },
+      "spend_usd": 737.16,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_767"
+      },
+      "spend_usd": 737.16,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_208",
+      "detail": "Objective cost_per_outcome, budget $145.0, cutoff 2026-03-14, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_766",
+      "detail": "Eligible placement in Dallas–Fort Worth (facebook_feed). Spend cap $145."
+    },
+    {
+      "source_id": "scope_767",
+      "detail": "Eligible placement in Dallas–Fort Worth (facebook_feed). Spend cap $0."
+    },
+    {
+      "source_id": "outcome-report_3123",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_28 (reported 2025-10-12)"
+    },
+    {
+      "source_id": "secondary-report_1553",
+      "detail": "number_transfer_failure_rate was 10 of 175 over 3 days."
+    },
+    {
+      "source_id": "delivery_1484",
+      "detail": "ad_28 ran in Dallas–Fort Worth on 2025-10-04 and spent $737.16."
+    },
+    {
+      "source_id": "outcome-report_3125",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_29 (reported 2025-10-12)"
+    },
+    {
+      "source_id": "secondary-report_1554",
+      "detail": "number_transfer_failure_rate was 25 of 345 over 3 days."
+    },
+    {
+      "source_id": "delivery_1485",
+      "detail": "ad_29 ran in Dallas–Fort Worth on 2025-10-04 and spent $737.16."
+    },
+    {
+      "source_id": "outcome-report_3127",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_28 (reported 2025-10-12)"
+    },
+    {
+      "source_id": "secondary-report_1555",
+      "detail": "number_transfer_failure_rate was 9 of 135 over 3 days."
+    },
+    {
+      "source_id": "delivery_1486",
+      "detail": "ad_28 ran in Dallas–Fort Worth on 2025-10-04 and spent $737.16."
+    },
+    {
+      "source_id": "outcome-report_3129",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_29 (reported 2025-10-12)"
+    },
+    {
+      "source_id": "secondary-report_1556",
+      "detail": "number_transfer_failure_rate was 39 of 522 over 3 days."
+    },
+    {
+      "source_id": "delivery_1487",
+      "detail": "ad_29 ran in Dallas–Fort Worth on 2025-10-04 and spent $737.16."
+    },
+    {
+      "source_id": "outcome-report_3131",
+      "detail": "Houston qualifying outcome report for ad_28 (reported 2025-10-12)"
+    },
+    {
+      "source_id": "secondary-report_1557",
+      "detail": "number_transfer_failure_rate was 28 of 392 over 3 days."
+    },
+    {
+      "source_id": "delivery_1488",
+      "detail": "ad_28 ran in scope_768 on 2025-10-04 and spent $1965.72."
+    },
+    {
+      "source_id": "outcome-report_3133",
+      "detail": "Houston qualifying outcome report for ad_29 (reported 2025-10-12)"
+    },
+    {
+      "source_id": "secondary-report_1558",
+      "detail": "number_transfer_failure_rate was 58 of 783 over 3 days."
+    },
+    {
+      "source_id": "delivery_1489",
+      "detail": "ad_29 ran in scope_768 on 2025-10-04 and spent $1392.36."
+    }
+  ],
+  "rationale": "Allocate $145 to ad_28 in scope_766 (unallocated: $0) based on confirmed evidence as of 2026-03-14, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."
+}

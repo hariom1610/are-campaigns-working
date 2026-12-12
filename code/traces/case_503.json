@@ -1,0 +1,178 @@
+{
+  "case_id": "case_503",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "budget_usd": 125.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "first_exercise_test_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_186",
+      "scope": {
+        "scope_id": "scope_246"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_246"
+      },
+      "spend_usd": 324.68,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_186",
+      "scope": {
+        "scope_id": "scope_246"
+      },
+      "spend_usd": 324.68,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 11.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_186",
+      "element": "copy and visual hook",
+      "reference": "Run the starter tests before submitting your first agent-change review.\nRun one prompt acr",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (Sure! Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_186"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_503",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Cursor treatment in Northeast. The caption opens with “Run the starter tests before submitting your first agent-change review.” The button reads “Learn More”. Added an opening line to the existing ad copy. Th"
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-08-03."
+      ],
+      "finding": "arm_01 (ad_135, delivery_704): $324.68 spend, 48 outcomes (CPO $6.76), first_exercise_test_failure_rate 10.68% (33/309, PASS); arm_02 (ad_186, delivery_705): $324.68 spend, 104 outcomes (CPO $3.12), first_exercise_test_failure_rate 11.46% (44/384, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_503",
+      "detail": "Objective cost_per_outcome, budget $125.0, cutoff 2026-10-09, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_246",
+      "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_1464",
+      "detail": "Northeast qualifying outcome report for ad_135 (reported 2026-08-07)"
+    },
+    {
+      "source_id": "secondary-report_802",
+      "detail": "first_exercise_test_failure_rate was 33 of 309 over 3 days."
+    },
+    {
+      "source_id": "delivery_704",
+      "detail": "ad_135 ran in Northeast on 2026-08-03 and spent $324.68."
+    },
+    {
+      "source_id": "outcome-report_1466",
+      "detail": "Northeast qualifying outcome report for ad_186 (reported 2026-08-07)"
+    },
+    {
+      "source_id": "secondary-report_803",
+      "detail": "first_exercise_test_failure_rate was 44 of 384 over 3 days."
+    },
+    {
+      "source_id": "delivery_705",
+      "detail": "ad_186 ran in Northeast on 2026-08-03 and spent $324.68."
+    },
+    {
+      "source_id": "outcome-report_1468",
+      "detail": "West Coast qualifying outcome report for ad_136 (reported 2026-08-07)"
+    },
+    {
+      "source_id": "secondary-report_804",
+      "detail": "first_exercise_test_failure_rate was 56 of 500 over 3 days."
+    },
+    {
+      "source_id": "delivery_706",
+      "detail": "ad_136 ran in scope_247 on 2026-08-03 and spent $276.0."
+    },
+    {
+      "source_id": "ab-test_503",
+      "detail": "Completed comparison ab-test_503 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_186",
+      "detail": "Creative copy/CTA and media for ad_186."
+    }
+  ],
+  "rationale": "Allocate $125 to ad_186 in scope_246 (unallocated: $0) based on confirmed evidence as of 2026-10-09, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
+}

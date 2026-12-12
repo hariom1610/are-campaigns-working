@@ -1,0 +1,134 @@
+{
+  "case_id": "case_303",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_case_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1225"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1225"
+      },
+      "spend_usd": 495.46,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1225"
+      },
+      "spend_usd": 495.46,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_303",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-15, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1225",
+      "detail": "Eligible placement in Mumbai (instagram_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_4538",
+      "detail": "Mumbai qualifying outcome report for ad_33 (reported 2025-12-27)"
+    },
+    {
+      "source_id": "secondary-report_2200",
+      "detail": "eligible_case_return_rate was 28 of 350 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_668",
+      "detail": "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+    },
+    {
+      "source_id": "delivery_2160",
+      "detail": "ad_33 ran in Mumbai on 2025-12-20 and spent $495.46."
+    },
+    {
+      "source_id": "outcome-report_4540",
+      "detail": "Mumbai qualifying outcome report for ad_34 (reported 2025-12-27)"
+    },
+    {
+      "source_id": "secondary-report_2201",
+      "detail": "eligible_case_return_rate was 28 of 371 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_671",
+      "detail": "Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+    },
+    {
+      "source_id": "delivery_2161",
+      "detail": "ad_34 ran in Mumbai on 2025-12-20 and spent $495.46."
+    },
+    {
+      "source_id": "outcome-report_4542",
+      "detail": "Delhi NCR qualifying outcome report for ad_153 (reported 2025-12-13)"
+    },
+    {
+      "source_id": "secondary-report_2202",
+      "detail": "eligible_case_return_rate was 70 of 973 over 7 days."
+    },
+    {
+      "source_id": "delivery_2162",
+      "detail": "ad_153 ran in scope_1226 on 2025-12-06 and spent $603.47."
+    }
+  ],
+  "rationale": "Allocate $150 to ad_34 in scope_1225 (unallocated: $0) based on confirmed evidence as of 2026-05-15, optimizing cost_per_outcome while keeping eligible_case_return_rate <= 10.0%."
+}

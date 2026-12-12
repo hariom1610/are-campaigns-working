@@ -1,0 +1,159 @@
+{
+  "case_id": "case_323",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "budget_usd": 120.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "kit_eligibility_rejection_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_490"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_490"
+      },
+      "spend_usd": 111.83,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.3,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_490"
+      },
+      "spend_usd": 111.83,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_05",
+      "element": "copy and visual hook",
+      "reference": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (A woman gestures toward an open white chest of drawers that is dangerously tilted forward with objects spilling off the top. The scene emphasizes home safety through the visual message that anchoring furniture prevents dangerous tipping hazards.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_05"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps kit_eligibility_rejection_rate <= 12.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_323",
+      "detail": "Objective cost_per_outcome, budget $120.0, cutoff 2026-01-29, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_490",
+      "detail": "Eligible placement in New York City (facebook_feed). Spend cap $120."
+    },
+    {
+      "source_id": "outcome-report_2200",
+      "detail": "New York City qualifying outcome report for ad_01 (reported 2026-01-28)"
+    },
+    {
+      "source_id": "secondary-report_1130",
+      "detail": "kit_eligibility_rejection_rate was 12 of 129 over 3 days."
+    },
+    {
+      "source_id": "delivery_1061",
+      "detail": "ad_01 ran in New York City on 2026-01-18 and spent $111.83."
+    },
+    {
+      "source_id": "outcome-report_2199",
+      "detail": "New York City qualifying outcome report for ad_05 (reported 2026-01-26)"
+    },
+    {
+      "source_id": "secondary-report_1131",
+      "detail": "kit_eligibility_rejection_rate was 10 of 104 over 3 days."
+    },
+    {
+      "source_id": "delivery_1062",
+      "detail": "ad_05 ran in New York City on 2026-01-18 and spent $111.83."
+    },
+    {
+      "source_id": "outcome-report_2202",
+      "detail": "Toronto qualifying outcome report for ad_01 (reported 2026-01-21)"
+    },
+    {
+      "source_id": "secondary-report_1132",
+      "detail": "kit_eligibility_rejection_rate was 9 of 93 over 3 days."
+    },
+    {
+      "source_id": "delivery_1063",
+      "detail": "ad_01 ran in scope_491 on 2026-01-18 and spent $111.83."
+    },
+    {
+      "source_id": "ad_05",
+      "detail": "Creative copy/CTA and media for ad_05."
+    }
+  ],
+  "rationale": "Allocate $120 to ad_05 in scope_490 (unallocated: $0) based on confirmed evidence as of 2026-01-29, optimizing cost_per_outcome while keeping kit_eligibility_rejection_rate <= 12.0%."
+}

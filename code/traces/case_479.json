@@ -1,0 +1,178 @@
+{
+  "case_id": "case_479",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_soundgear_clips_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_181",
+      "scope": {
+        "scope_id": "scope_227"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_227"
+      },
+      "spend_usd": 1109.88,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 9.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_181",
+      "scope": {
+        "scope_id": "scope_227"
+      },
+      "spend_usd": 1109.88,
+      "qualifying_outcomes": 189,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_181",
+      "element": "copy and visual hook",
+      "reference": "See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (Here's a brief description of the video:\n\nThe video opens with two sisters dancing in an airport, setting a fun and adventurous tone. Throughout the clip, they use JBL Soundgear Clips during activities like a 5K run and a music festival, highlighting the product's open-sound technology and versatility.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_181"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_479",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the JBL control in California. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soun"
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL control ran on Instagram feed in California on 2026-05-10."
+      ],
+      "finding": "arm_01 (ad_117, delivery_675): $1109.88 spend, 108 outcomes (CPO $10.28), eligible_soundgear_clips_return_rate 9.32% (44/472, PASS); arm_02 (ad_181, delivery_676): $1109.88 spend, 189 outcomes (CPO $5.87), eligible_soundgear_clips_return_rate 8.74% (54/618, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_soundgear_clips_return_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_479",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-07-17, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_227",
+      "detail": "Eligible placement in California (instagram_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_1406",
+      "detail": "California qualifying outcome report for ad_117 (reported 2026-05-17)"
+    },
+    {
+      "source_id": "secondary-report_770",
+      "detail": "eligible_soundgear_clips_return_rate was 44 of 472 over 7 days."
+    },
+    {
+      "source_id": "delivery_675",
+      "detail": "ad_117 ran in California on 2026-05-10 and spent $1109.88."
+    },
+    {
+      "source_id": "outcome-report_1408",
+      "detail": "California qualifying outcome report for ad_181 (reported 2026-05-17)"
+    },
+    {
+      "source_id": "secondary-report_771",
+      "detail": "eligible_soundgear_clips_return_rate was 54 of 618 over 7 days."
+    },
+    {
+      "source_id": "delivery_676",
+      "detail": "ad_181 ran in California on 2026-05-10 and spent $1109.88."
+    },
+    {
+      "source_id": "outcome-report_1410",
+      "detail": "Florida qualifying outcome report for ad_118 (reported 2026-05-17)"
+    },
+    {
+      "source_id": "secondary-report_772",
+      "detail": "eligible_soundgear_clips_return_rate was 64 of 704 over 7 days."
+    },
+    {
+      "source_id": "delivery_677",
+      "detail": "ad_118 ran in scope_228 on 2026-05-10 and spent $943.38."
+    },
+    {
+      "source_id": "ab-test_479",
+      "detail": "Completed comparison ab-test_479 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_181",
+      "detail": "Creative copy/CTA and media for ad_181."
+    }
+  ],
+  "rationale": "Allocate $150 to ad_181 in scope_227 (unallocated: $0) based on confirmed evidence as of 2026-07-17, optimizing cost_per_outcome while keeping eligible_soundgear_clips_return_rate <= 10.0%."
+}

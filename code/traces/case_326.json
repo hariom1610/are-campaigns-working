@@ -1,0 +1,139 @@
+{
+  "case_id": "case_326",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "two_channel_publication_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_1240"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1240"
+      },
+      "spend_usd": 216.54,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_1240"
+      },
+      "spend_usd": 216.54,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 8.2,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_61",
+      "element": "copy and visual hook",
+      "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Schedule a test post' and visual (creative asset).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_61"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_326",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-04-09, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_1240",
+      "detail": "Eligible placement in US Eastern (workspace_prompt). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_4582",
+      "detail": "US Eastern qualifying outcome report for ad_58 (reported 2026-02-14)"
+    },
+    {
+      "source_id": "secondary-report_2218",
+      "detail": "two_channel_publication_failure_rate was 18 of 186 over 3 days."
+    },
+    {
+      "source_id": "delivery_2181",
+      "detail": "ad_58 ran in US Eastern on 2026-02-11 and spent $216.54."
+    },
+    {
+      "source_id": "outcome-report_4584",
+      "detail": "US Eastern qualifying outcome report for ad_61 (reported 2026-02-14)"
+    },
+    {
+      "source_id": "secondary-report_2219",
+      "detail": "two_channel_publication_failure_rate was 15 of 183 over 3 days."
+    },
+    {
+      "source_id": "delivery_2182",
+      "detail": "ad_61 ran in US Eastern on 2026-02-11 and spent $216.54."
+    },
+    {
+      "source_id": "outcome-report_4586",
+      "detail": "US Pacific qualifying outcome report for ad_59 (reported 2026-01-31)"
+    },
+    {
+      "source_id": "secondary-report_2220",
+      "detail": "two_channel_publication_failure_rate was 33 of 324 over 3 days."
+    },
+    {
+      "source_id": "delivery_2183",
+      "detail": "ad_59 ran in scope_1241 on 2026-01-28 and spent $228.54."
+    },
+    {
+      "source_id": "ad_61",
+      "detail": "Creative copy/CTA and media for ad_61."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_61 in scope_1240 (unallocated: $0) based on confirmed evidence as of 2026-04-09, optimizing cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%."
+}

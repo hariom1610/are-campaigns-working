@@ -1,0 +1,166 @@
+{
+  "case_id": "case_515",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "invalid_campaign_code_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1437"
+      },
+      "allocation_usd": 85
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1438"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1437"
+      },
+      "spend_usd": 531.88,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1438"
+      },
+      "spend_usd": 531.88,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_72",
+      "element": "copy and visual hook",
+      "reference": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats availa",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The image features an advertisement for an Amul parlour opening in Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra - 431401, depicting a bright red storefront filled with Amul products and two employees. The graphic includes the headline \"ALL OF AMUL. ALL IN ONE PLACE.\", a location pin icon, and a classic red polka-dot border at the bottom.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_72"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_campaign_code_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_515",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-19, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1437",
+      "detail": "Eligible placement in Parbhani (google_display). No scope cap."
+    },
+    {
+      "source_id": "scope_1438",
+      "detail": "Eligible placement in Nashik (google_display). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_5126",
+      "detail": "Parbhani qualifying outcome report for ad_72 (reported 2026-05-08)"
+    },
+    {
+      "source_id": "secondary-report_2456",
+      "detail": "invalid_campaign_code_rate was 24 of 300 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_598",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2445",
+      "detail": "ad_72 ran in Parbhani on 2026-05-05 and spent $531.88."
+    },
+    {
+      "source_id": "outcome-report_5128",
+      "detail": "Nashik qualifying outcome report for ad_71 (reported 2026-05-08)"
+    },
+    {
+      "source_id": "secondary-report_2457",
+      "detail": "invalid_campaign_code_rate was 12 of 132 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_599",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2446",
+      "detail": "ad_71 ran in Nashik on 2026-05-05 and spent $531.88."
+    },
+    {
+      "source_id": "ad_72",
+      "detail": "Creative copy/CTA and media for ad_72."
+    }
+  ],
+  "rationale": "Allocate $85 to ad_72 in scope_1437, $65 to ad_71 in scope_1438 (unallocated: $0) based on confirmed evidence as of 2026-05-19, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."
+}

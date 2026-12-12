@@ -1,0 +1,163 @@
+{
+  "case_id": "case_83",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "budget_usd": 155.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "dealer_no_show_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 18.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_356"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_356"
+      },
+      "spend_usd": 643.86,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_356"
+      },
+      "spend_usd": 764.64,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.93,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_76",
+      "element": "copy and visual hook",
+      "reference": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault d",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Book Now' and visual (The opening scene shows a white Renault Kangoo E-Tech Electric van parked outside a blue and green building against a clear blue sky. On-screen text introduces the vehicle as the \"Renault Kangoo E-Tech Electric\" alongside the Renault diamond logo and the promotional offer to book a test drive.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_76"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps dealer_no_show_rate <= 18.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_83",
+      "detail": "Objective cost_per_outcome, budget $155.0, cutoff 2026-04-22, limit <= 18.0%."
+    },
+    {
+      "source_id": "scope_356",
+      "detail": "Eligible placement in Greater London (instagram_stories). Spend cap $155."
+    },
+    {
+      "source_id": "outcome-report_1724",
+      "detail": "Greater London qualifying outcome report for ad_75 (reported 2026-04-19)"
+    },
+    {
+      "source_id": "secondary-report_924",
+      "detail": "dealer_no_show_rate was 19 of 122 over 3 days."
+    },
+    {
+      "source_id": "delivery_855",
+      "detail": "ad_75 ran in Greater London on 2026-04-09 and spent $643.86."
+    },
+    {
+      "source_id": "outcome-report_1723",
+      "detail": "Greater London qualifying outcome report for ad_76 (reported 2026-04-17)"
+    },
+    {
+      "source_id": "secondary-report_925",
+      "detail": "dealer_no_show_rate was 72 of 452 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_76",
+      "detail": "Current approved ceiling for this delivery line."
+    },
+    {
+      "source_id": "delivery_856",
+      "detail": "ad_76 ran in Greater London on 2026-04-09 and spent $764.64."
+    },
+    {
+      "source_id": "outcome-report_1727",
+      "detail": "West Midlands qualifying outcome report for ad_75 (reported 2026-04-08)"
+    },
+    {
+      "source_id": "secondary-report_926",
+      "detail": "dealer_no_show_rate was 20 of 125 over 3 days."
+    },
+    {
+      "source_id": "delivery_857",
+      "detail": "ad_75 ran in scope_357 on 2026-03-31 and spent $321.96."
+    },
+    {
+      "source_id": "ad_76",
+      "detail": "Creative copy/CTA and media for ad_76."
+    }
+  ],
+  "rationale": "Allocate $77 to ad_76 in scope_356 (unallocated: $78) based on confirmed evidence as of 2026-04-22, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%. Recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero, counting one attended Kangoo E-Tech test drive in the featured trim per eligible business."
+}

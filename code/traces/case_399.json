@@ -1,0 +1,178 @@
+{
+  "case_id": "case_399",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "budget_usd": 155.0,
+  "objective": "net_value",
+  "secondary_metric": "coastal_collection_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_233"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_233"
+      },
+      "spend_usd": 373.4,
+      "qualifying_outcomes": 65,
+      "primary": {
+        "name": "net_value",
+        "value": 2356.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_182",
+      "scope": {
+        "scope_id": "scope_233"
+      },
+      "spend_usd": 373.4,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "net_value",
+        "value": 4246.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_123",
+      "element": "copy and visual hook",
+      "reference": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coa",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a close-up of a young man wearing a navy blue jacket and a turquoise shirt, holding up the hood while sporting blue open-ear earbuds. Key visual details include the \"BOSE\" branding on the earbuds and the text overlay \"Flex a cool hue\" in the top frame, followed by a zoomed-in shot of the earbud labeled \"Sport Open Earbuds\" in the bottom frame.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_123"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_399",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Bose treatment in New York. The caption opens with “Check availability for the Coastal Collection open earbuds first.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose control ran on Instagram feed in New York on 2026-06-05."
+      ],
+      "finding": "arm_01 (ad_123, delivery_684): $373.4 spend, 65 outcomes (CPO $5.74), coastal_collection_return_rate 6.61% (16/242, PASS); arm_02 (ad_182, delivery_685): $373.4 spend, 110 outcomes (CPO $3.39), coastal_collection_return_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves net_value and keeps coastal_collection_return_rate <= 8.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_399",
+      "detail": "Objective net_value, budget $155.0, cutoff 2026-06-20, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_233",
+      "detail": "Eligible placement in New York (instagram_feed). Spend cap $155."
+    },
+    {
+      "source_id": "outcome-report_1424",
+      "detail": "New York qualifying outcome report for ad_123 (reported 2026-06-16)"
+    },
+    {
+      "source_id": "secondary-report_780",
+      "detail": "coastal_collection_return_rate was 16 of 242 over 7 days."
+    },
+    {
+      "source_id": "delivery_684",
+      "detail": "ad_123 ran in New York on 2026-06-05 and spent $373.4."
+    },
+    {
+      "source_id": "outcome-report_1426",
+      "detail": "New York qualifying outcome report for ad_182 (reported 2026-06-16)"
+    },
+    {
+      "source_id": "secondary-report_781",
+      "detail": "coastal_collection_return_rate is pending. Expected 2026-06-24."
+    },
+    {
+      "source_id": "delivery_685",
+      "detail": "ad_182 ran in New York on 2026-06-05 and spent $373.4."
+    },
+    {
+      "source_id": "outcome-report_1428",
+      "detail": "Massachusetts qualifying outcome report for ad_124 (reported 2026-06-16)"
+    },
+    {
+      "source_id": "secondary-report_783",
+      "detail": "coastal_collection_return_rate was 30 of 415 over 7 days."
+    },
+    {
+      "source_id": "delivery_686",
+      "detail": "ad_124 ran in scope_234 on 2026-06-05 and spent $317.45."
+    },
+    {
+      "source_id": "ab-test_399",
+      "detail": "Completed comparison ab-test_399 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_123",
+      "detail": "Creative copy/CTA and media for ad_123."
+    }
+  ],
+  "rationale": "Allocate $155 to ad_123 in scope_233 (unallocated: $0) based on confirmed evidence as of 2026-06-20, optimizing net_value while keeping coastal_collection_return_rate <= 8.0%."
+}

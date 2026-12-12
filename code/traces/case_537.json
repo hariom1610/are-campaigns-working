@@ -1,0 +1,201 @@
+{
+  "case_id": "case_537",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "qualified_demo_no_show_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 20.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_996"
+      },
+      "allocation_usd": 65
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_997"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 30,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_996"
+      },
+      "spend_usd": 480.15,
+      "qualifying_outcomes": 35,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.97,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_996"
+      },
+      "spend_usd": 480.15,
+      "qualifying_outcomes": 65,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.39,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 15.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_997"
+      },
+      "spend_usd": 510.15,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 25.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_55",
+      "element": "copy and visual hook",
+      "reference": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Tok",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Request a demo' and visual (Set against a soft, muted green gradient background with the white Ramp logo in the top left, the image displays the bold headline \"AI spend changed. Know why.\" above the subtext \"Trace changes by provider and model.\" Below the text, a white \"Insights: AI token spend\" dashboard mockup highlights Ramp's spend-tracking interface—complete with Overview, Briefing, API keys, and People tabs—showing \"$106K\" in total spend, \"$9.51\" price per million tokens, and floating cards for \"Cursor\" ($1,090) and \"2.46B Output tokens.\").",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_55"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps qualified_demo_no_show_rate <= 20.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_537",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-01-14, limit <= 20.0%."
+    },
+    {
+      "source_id": "scope_996",
+      "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $65."
+    },
+    {
+      "source_id": "scope_997",
+      "detail": "Eligible placement in West Coast (linkedin_feed). Spend cap $35."
+    },
+    {
+      "source_id": "outcome-report_3844",
+      "detail": "Northeast qualifying outcome report for ad_54 (reported 2026-01-07)"
+    },
+    {
+      "source_id": "secondary-report_1898",
+      "detail": "qualified_demo_no_show_rate was 46 of 256 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_414",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1829",
+      "detail": "ad_54 ran in Northeast on 2026-01-02 and spent $480.15."
+    },
+    {
+      "source_id": "outcome-report_3846",
+      "detail": "Northeast qualifying outcome report for ad_55 (reported 2026-01-07)"
+    },
+    {
+      "source_id": "secondary-report_1899",
+      "detail": "qualified_demo_no_show_rate was 21 of 135 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_415",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1830",
+      "detail": "ad_55 ran in Northeast on 2026-01-02 and spent $480.15."
+    },
+    {
+      "source_id": "outcome-report_3848",
+      "detail": "West Coast qualifying outcome report for ad_55 (reported 2026-01-07)"
+    },
+    {
+      "source_id": "secondary-report_1900",
+      "detail": "qualified_demo_no_show_rate was 51 of 288 over 3 days."
+    },
+    {
+      "source_id": "delivery_1831",
+      "detail": "ad_55 ran in West Coast on 2026-01-02 and spent $510.15."
+    },
+    {
+      "source_id": "ad_55",
+      "detail": "Creative copy/CTA and media for ad_55."
+    }
+  ],
+  "rationale": "Allocate $65 to ad_55 in scope_996, $35 to ad_55 in scope_997 (unallocated: $30) based on confirmed evidence as of 2026-01-14, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."
+}

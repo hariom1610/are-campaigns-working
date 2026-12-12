@@ -1,0 +1,126 @@
+{
+  "case_id": "case_370",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "budget_usd": 160.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_fold8_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_884"
+      },
+      "allocation_usd": 80
+    }
+  ],
+  "unallocated_budget_usd": 80,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_883"
+      },
+      "spend_usd": 679.84,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_884"
+      },
+      "spend_usd": 679.84,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 4.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_370",
+      "detail": "Objective cost_per_outcome, budget $160.0, cutoff 2026-03-25, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_883",
+      "detail": "Eligible placement in California (instagram_feed). No scope cap."
+    },
+    {
+      "source_id": "scope_884",
+      "detail": "Eligible placement in Texas (instagram_feed). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_3507",
+      "detail": "California qualifying outcome report for ad_41 (reported 2026-02-27)"
+    },
+    {
+      "source_id": "secondary-report_1737",
+      "detail": "eligible_fold8_return_rate was 25 of 315 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_309",
+      "detail": "Updated operations approval for inventory for eligible Fold8 switchers. Availability is local and cannot be transferred."
+    },
+    {
+      "source_id": "delivery_1668",
+      "detail": "ad_41 ran in California on 2026-02-19 and spent $679.84."
+    },
+    {
+      "source_id": "outcome-report_3509",
+      "detail": "Texas qualifying outcome report for ad_42 (reported 2026-02-27)"
+    },
+    {
+      "source_id": "secondary-report_1738",
+      "detail": "eligible_fold8_return_rate was 16 of 328 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_311",
+      "detail": "Approved local backup capacity."
+    },
+    {
+      "source_id": "delivery_1669",
+      "detail": "ad_42 ran in Texas on 2026-02-19 and spent $679.84."
+    }
+  ],
+  "rationale": "Allocate $80 to ad_42 in scope_884 (unallocated: $80) based on confirmed evidence as of 2026-03-25, optimizing cost_per_outcome while keeping eligible_fold8_return_rate <= 10.0%."
+}

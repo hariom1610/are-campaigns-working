@@ -1,0 +1,141 @@
+{
+  "case_id": "case_188",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_case_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1156"
+      },
+      "allocation_usd": 118
+    },
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1156"
+      },
+      "allocation_usd": 32
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1156"
+      },
+      "spend_usd": 539.52,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1156"
+      },
+      "spend_usd": 539.52,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_188",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-15, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1156",
+      "detail": "Eligible placement in Mumbai (instagram_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_4340",
+      "detail": "Mumbai qualifying outcome report for ad_33 (reported 2026-01-06)"
+    },
+    {
+      "source_id": "secondary-report_2119",
+      "detail": "eligible_case_return_rate was 32 of 400 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_665",
+      "detail": "Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render."
+    },
+    {
+      "source_id": "delivery_2065",
+      "detail": "ad_33 ran in Mumbai on 2025-12-30 and spent $539.52."
+    },
+    {
+      "source_id": "outcome-report_4342",
+      "detail": "Mumbai qualifying outcome report for ad_34 (reported 2026-01-06)"
+    },
+    {
+      "source_id": "secondary-report_2120",
+      "detail": "eligible_case_return_rate was 32 of 424 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_662",
+      "detail": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render."
+    },
+    {
+      "source_id": "delivery_2066",
+      "detail": "ad_34 ran in Mumbai on 2025-12-30 and spent $539.52."
+    },
+    {
+      "source_id": "outcome-report_4344",
+      "detail": "Delhi NCR qualifying outcome report for ad_153 (reported 2025-12-23)"
+    },
+    {
+      "source_id": "secondary-report_2121",
+      "detail": "eligible_case_return_rate was 80 of 1112 over 7 days."
+    },
+    {
+      "source_id": "delivery_2067",
+      "detail": "ad_153 ran in scope_1157 on 2025-12-16 and spent $657.2."
+    }
+  ],
+  "rationale": "Allocate $118 to ad_34 in scope_1156, $32 to ad_33 in scope_1156 (unallocated: $0) based on confirmed evidence as of 2026-05-15, optimizing cost_per_outcome while keeping eligible_case_return_rate <= 10.0%."
+}

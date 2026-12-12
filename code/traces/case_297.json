@@ -1,0 +1,212 @@
+{
+  "case_id": "case_297",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "budget_usd": 160.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "featured_bar_substitution_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 238,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.21,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_832"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_832"
+      },
+      "spend_usd": 1494.22,
+      "qualifying_outcomes": 294,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_297",
+      "detail": "Objective cost_per_outcome, budget $160.0, cutoff 2026-05-08, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_831",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $160."
+    },
+    {
+      "source_id": "scope_832",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $0."
+    },
+    {
+      "source_id": "outcome-report_3349",
+      "detail": "Northeast qualifying outcome report for ad_127 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_1661",
+      "detail": "featured_bar_substitution_rate was 154 of 1876 over 3 days."
+    },
+    {
+      "source_id": "delivery_1592",
+      "detail": "ad_127 ran in Northeast on 2026-04-20 and spent $1494.22."
+    },
+    {
+      "source_id": "outcome-report_3351",
+      "detail": "Northeast qualifying outcome report for ad_128 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_1662",
+      "detail": "featured_bar_substitution_rate was 84 of 1176 over 3 days."
+    },
+    {
+      "source_id": "delivery_1593",
+      "detail": "ad_128 ran in Northeast on 2026-04-20 and spent $1494.22."
+    },
+    {
+      "source_id": "outcome-report_3353",
+      "detail": "Northeast qualifying outcome report for ad_127 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_1663",
+      "detail": "featured_bar_substitution_rate was 70 of 1008 over 3 days."
+    },
+    {
+      "source_id": "delivery_1594",
+      "detail": "ad_127 ran in Northeast on 2026-04-20 and spent $1494.22."
+    },
+    {
+      "source_id": "outcome-report_3355",
+      "detail": "Northeast qualifying outcome report for ad_128 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_1664",
+      "detail": "featured_bar_substitution_rate was 98 of 1176 over 3 days."
+    },
+    {
+      "source_id": "delivery_1595",
+      "detail": "ad_128 ran in Northeast on 2026-04-20 and spent $1494.22."
+    },
+    {
+      "source_id": "outcome-report_3357",
+      "detail": "Midwest qualifying outcome report for ad_127 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_1665",
+      "detail": "featured_bar_substitution_rate was 98 of 1316 over 3 days."
+    },
+    {
+      "source_id": "delivery_1596",
+      "detail": "ad_127 ran in scope_833 on 2026-04-20 and spent $3984.82."
+    },
+    {
+      "source_id": "outcome-report_3359",
+      "detail": "Midwest qualifying outcome report for ad_128 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_1666",
+      "detail": "featured_bar_substitution_rate was 28 of 518 over 3 days."
+    },
+    {
+      "source_id": "delivery_1597",
+      "detail": "ad_128 ran in scope_833 on 2026-04-20 and spent $2822.68."
+    }
+  ],
+  "rationale": "Allocate $160 to ad_127 in scope_831 (unallocated: $0) based on confirmed evidence as of 2026-05-08, optimizing cost_per_outcome while keeping featured_bar_substitution_rate <= 10.0%."
+}

@@ -1,0 +1,118 @@
+{
+  "case_id": "case_74",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "budget_usd": 160.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "featured_bar_substitution_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_352"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_352"
+      },
+      "spend_usd": 77.56,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_352"
+      },
+      "spend_usd": 77.56,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_74",
+      "detail": "Objective cost_per_outcome, budget $160.0, cutoff 2026-05-05, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_352",
+      "detail": "Eligible placement in Northeast (instagram_feed). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_1708",
+      "detail": "Northeast qualifying outcome report for ad_127 (reported 2026-05-05)"
+    },
+    {
+      "source_id": "secondary-report_917",
+      "detail": "featured_bar_substitution_rate was 4 of 55 over 3 days."
+    },
+    {
+      "source_id": "delivery_848",
+      "detail": "ad_127 ran in Northeast on 2026-04-24 and spent $77.56."
+    },
+    {
+      "source_id": "outcome-report_1706",
+      "detail": "Northeast qualifying outcome report for ad_128 (reported 2026-04-29)"
+    },
+    {
+      "source_id": "secondary-report_918",
+      "detail": "featured_bar_substitution_rate was 6 of 74 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_74",
+      "detail": "Current approved ceiling for this delivery line."
+    },
+    {
+      "source_id": "delivery_849",
+      "detail": "ad_128 ran in Northeast on 2026-04-24 and spent $77.56."
+    }
+  ],
+  "rationale": "Allocate $160 to ad_127 in scope_352 (unallocated: $0) based on confirmed evidence as of 2026-05-05, optimizing cost_per_outcome while keeping featured_bar_substitution_rate <= 10.0%."
+}

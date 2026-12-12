@@ -1,0 +1,166 @@
+{
+  "case_id": "case_264",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "budget_usd": 140.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "failed_guide_delivery_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1400"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1401"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1400"
+      },
+      "spend_usd": 336.12,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1401"
+      },
+      "spend_usd": 336.12,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_24",
+      "element": "copy and visual hook",
+      "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad features an orange and white promotional graphic for a Postman guide titled \"API Platform Engineering: From API Sprawl to Governed by Default,\" accompanied by the headline \"A faster way to tame API sprawl\" and a call-to-action button to \"Read the guide.\" It addresses platform engineering tips for growing API footprints to help manage and govern API sprawl effectively.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_24"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_264",
+      "detail": "Objective cost_per_outcome, budget $140.0, cutoff 2026-02-18, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_1400",
+      "detail": "Eligible placement in United States (linkedin_feed). Spend cap $115."
+    },
+    {
+      "source_id": "scope_1401",
+      "detail": "Eligible placement in Canada (linkedin_feed). Spend cap $140."
+    },
+    {
+      "source_id": "outcome-report_5036",
+      "detail": "United States qualifying outcome report for ad_24 (reported 2025-09-09)"
+    },
+    {
+      "source_id": "secondary-report_2411",
+      "detail": "failed_guide_delivery_rate was 12 of 261 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_526",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2400",
+      "detail": "ad_24 ran in United States on 2025-09-06 and spent $336.12."
+    },
+    {
+      "source_id": "outcome-report_5038",
+      "detail": "Canada qualifying outcome report for ad_25 (reported 2025-09-09)"
+    },
+    {
+      "source_id": "secondary-report_2412",
+      "detail": "failed_guide_delivery_rate was 15 of 264 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_527",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2401",
+      "detail": "ad_25 ran in Canada on 2025-09-06 and spent $336.12."
+    },
+    {
+      "source_id": "ad_24",
+      "detail": "Creative copy/CTA and media for ad_24."
+    }
+  ],
+  "rationale": "Allocate $80 to ad_24 in scope_1400, $60 to ad_25 in scope_1401 (unallocated: $0) based on confirmed evidence as of 2026-02-18, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+}

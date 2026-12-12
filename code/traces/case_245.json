@@ -1,0 +1,126 @@
+{
+  "case_id": "case_245",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "budget_usd": 150.0,
+  "objective": "net_value",
+  "secondary_metric": "eligible_case_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": true,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 150,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_449"
+      },
+      "spend_usd": 661.25,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "net_value",
+        "value": -165.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_449"
+      },
+      "spend_usd": 661.25,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "net_value",
+        "value": -168.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_245",
+      "detail": "Objective net_value, budget $150.0, cutoff 2026-05-15, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_449",
+      "detail": "Eligible placement in Mumbai (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_2052",
+      "detail": "Mumbai qualifying outcome report for ad_33 (reported 2025-11-17)"
+    },
+    {
+      "source_id": "secondary-report_1066",
+      "detail": "eligible_case_return_rate was 36 of 472 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_743",
+      "detail": "Signed account finance terms for this full $150 booking. Contribution is $10.50 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+    },
+    {
+      "source_id": "delivery_997",
+      "detail": "ad_33 ran in Mumbai on 2025-11-07 and spent $661.25."
+    },
+    {
+      "source_id": "outcome-report_2051",
+      "detail": "Mumbai qualifying outcome report for ad_34 (reported 2025-11-14)"
+    },
+    {
+      "source_id": "secondary-report_1067",
+      "detail": "eligible_case_return_rate was 25 of 345 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_745",
+      "detail": "Signed account finance terms for this full $150 booking. Contribution is $7.40 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+    },
+    {
+      "source_id": "delivery_998",
+      "detail": "ad_34 ran in Mumbai on 2025-11-07 and spent $661.25."
+    },
+    {
+      "source_id": "outcome-report_2054",
+      "detail": "Dubai qualifying outcome report for ad_33 (reported 2025-11-14)"
+    },
+    {
+      "source_id": "secondary-report_1068",
+      "detail": "eligible_case_return_rate was 36 of 508 over 7 days."
+    },
+    {
+      "source_id": "delivery_999",
+      "detail": "ad_33 ran in scope_450 on 2025-11-07 and spent $661.25."
+    }
+  ],
+  "rationale": "Leave all $150.0 unallocated as of 2026-05-15: no eligible placement has confirmed positive performance within the eligible_case_return_rate <= 10.0% limit."
+}

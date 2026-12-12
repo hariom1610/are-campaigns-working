@@ -1,0 +1,163 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "rejected_eligible_area_claim_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "spend_usd": 1011.24,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.03,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "spend_usd": 1011.24,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_21",
+      "element": "copy and visual hook",
+      "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster n",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn More' and visual (The video opens with a purple shutter rolling up inside a \"Cadbury Secret Santa Postal Service\" booth window, revealing a smiling postal worker standing in front of a lit Christmas tree and shelves stacked with purple parcels. He presents a purple parcel bearing the text \"Send a free gift secretly\"—with small-print promotional terms visible at the bottom—before pulling the shutter back down to display the \"Cadbury Secret Santa\" logo.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_21"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps rejected_eligible_area_claim_rate <= 8.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_229",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-12-13, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_1177",
+      "detail": "Eligible placement in Greater London (facebook_feed). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_4397",
+      "detail": "Greater London qualifying outcome report for ad_21 (reported 2026-12-05)"
+    },
+    {
+      "source_id": "secondary-report_2143",
+      "detail": "rejected_eligible_area_claim_rate was 16 of 400 over 3 days."
+    },
+    {
+      "source_id": "delivery_2093",
+      "detail": "ad_21 ran in Greater London on 2026-12-02 and spent $1011.24."
+    },
+    {
+      "source_id": "outcome-report_4399",
+      "detail": "Greater London qualifying outcome report for ad_23 (reported 2026-12-05)"
+    },
+    {
+      "source_id": "secondary-report_2144",
+      "detail": "rejected_eligible_area_claim_rate was 27 of 468 over 3 days."
+    },
+    {
+      "source_id": "delivery_2094",
+      "detail": "ad_23 ran in Greater London on 2026-12-02 and spent $1011.24."
+    },
+    {
+      "source_id": "outcome-report_4401",
+      "detail": "West Midlands qualifying outcome report for ad_23 (reported 2026-11-07)"
+    },
+    {
+      "source_id": "secondary-report_2145",
+      "detail": "rejected_eligible_area_claim_rate was 54 of 1026 over 3 days."
+    },
+    {
+      "source_id": "delivery_2095",
+      "detail": "ad_23 ran in scope_1178 on 2026-11-04 and spent $1190.97."
+    },
+    {
+      "source_id": "delivery_2096",
+      "detail": "Referenced delivery delivery_2096 (ad_20) on 2026-12-02, spend $895.7, 59260 impressions, 1420 clicks."
+    },
+    {
+      "source_id": "ad_21",
+      "detail": "Creative copy/CTA and media for ad_21."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_21 in scope_1177 (unallocated: $0) based on confirmed evidence as of 2026-12-13, optimizing cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0%."
+}

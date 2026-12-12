@@ -1,0 +1,178 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "seven_day_uninstall_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_174",
+      "scope": {
+        "scope_id": "scope_211"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_174",
+      "scope": {
+        "scope_id": "scope_211"
+      },
+      "spend_usd": 486.92,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_211"
+      },
+      "spend_usd": 486.92,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 9.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_174",
+      "element": "copy and visual hook",
+      "reference": "Check the PUMA app for products you can order during the drop.\nLooking for early-access dr",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The ad opens with a retro-themed scene featuring two models wearing Puma apparel and sneakers in a room with vintage decor, a boombox, and art prints. The overlay text reads: 'Early Access and much more are waiting for you on the PUMA App PUMA APP' accompanied by an 'Install Now' call-to-action button.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_174"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_528",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placin"
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-09-04."
+      ],
+      "finding": "arm_01 (ad_97, delivery_651): $486.92 spend, 84 outcomes (CPO $5.8), seven_day_uninstall_rate 9.47% (63/665, PASS); arm_02 (ad_174, delivery_652): $486.92 spend, 147 outcomes (CPO $3.31), seven_day_uninstall_rate 8.85% (70/791, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_528",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-10-17, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_211",
+      "detail": "Eligible placement in Colorado (instagram_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_1360",
+      "detail": "Colorado qualifying outcome report for ad_174 (reported 2026-09-08)"
+    },
+    {
+      "source_id": "secondary-report_746",
+      "detail": "seven_day_uninstall_rate was 70 of 791 over 7 days."
+    },
+    {
+      "source_id": "delivery_652",
+      "detail": "ad_174 ran in Colorado on 2026-09-04 and spent $486.92."
+    },
+    {
+      "source_id": "outcome-report_1358",
+      "detail": "Colorado qualifying outcome report for ad_97 (reported 2026-09-08)"
+    },
+    {
+      "source_id": "secondary-report_745",
+      "detail": "seven_day_uninstall_rate was 63 of 665 over 7 days."
+    },
+    {
+      "source_id": "delivery_651",
+      "detail": "ad_97 ran in Colorado on 2026-09-04 and spent $486.92."
+    },
+    {
+      "source_id": "outcome-report_1362",
+      "detail": "Texas qualifying outcome report for ad_98 (reported 2026-09-08)"
+    },
+    {
+      "source_id": "secondary-report_747",
+      "detail": "seven_day_uninstall_rate was 70 of 791 over 7 days."
+    },
+    {
+      "source_id": "delivery_653",
+      "detail": "ad_98 ran in scope_212 on 2026-09-04 and spent $413.91."
+    },
+    {
+      "source_id": "ab-test_528",
+      "detail": "Completed comparison ab-test_528 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_174",
+      "detail": "Creative copy/CTA and media for ad_174."
+    }
+  ],
+  "rationale": "Allocate $130 to ad_174 in scope_211 (unallocated: $0) based on confirmed evidence as of 2026-10-17, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+}

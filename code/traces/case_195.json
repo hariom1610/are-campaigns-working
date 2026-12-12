@@ -1,0 +1,201 @@
+{
+  "case_id": "case_195",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "budget_usd": 160.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "featured_bar_substitution_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1390"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_1391"
+      },
+      "allocation_usd": 90
+    }
+  ],
+  "unallocated_budget_usd": 10,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1390"
+      },
+      "spend_usd": 1593.44,
+      "qualifying_outcomes": 320,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_129",
+      "scope": {
+        "scope_id": "scope_1390"
+      },
+      "spend_usd": 1593.44,
+      "qualifying_outcomes": 448,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.56,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 15.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_1391"
+      },
+      "spend_usd": 1593.44,
+      "qualifying_outcomes": 208,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_127",
+      "element": "copy and visual hook",
+      "reference": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (Sure! Here’s a brief description of the Hershey's ad:\n\nThe video starts with a young woman eating a Hershey's bar on a crowded train, followed by a fast-paced montage of other passengers also enjoying the chocolate. The video then showcases the two new Creme Bars: Salted Caramel and Affogato, available for purchase.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_127"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps featured_bar_substitution_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_195",
+      "detail": "Objective cost_per_outcome, budget $160.0, cutoff 2026-05-05, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1390",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $160."
+    },
+    {
+      "source_id": "scope_1391",
+      "detail": "Eligible placement in Midwest (facebook_feed). Spend cap $160."
+    },
+    {
+      "source_id": "outcome-report_5010",
+      "detail": "Northeast qualifying outcome report for ad_127 (reported 2026-04-29)"
+    },
+    {
+      "source_id": "secondary-report_2398",
+      "detail": "featured_bar_substitution_rate was 143 of 1793 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_506",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2387",
+      "detail": "ad_127 ran in Northeast on 2026-04-24 and spent $1593.44."
+    },
+    {
+      "source_id": "outcome-report_5014",
+      "detail": "Northeast qualifying outcome report for ad_129 (reported 2026-04-29)"
+    },
+    {
+      "source_id": "secondary-report_2400",
+      "detail": "featured_bar_substitution_rate was 194 of 1261 over 3 days."
+    },
+    {
+      "source_id": "delivery_2389",
+      "detail": "ad_129 ran in Northeast on 2026-04-24 and spent $1593.44."
+    },
+    {
+      "source_id": "outcome-report_5012",
+      "detail": "Midwest qualifying outcome report for ad_128 (reported 2026-04-29)"
+    },
+    {
+      "source_id": "secondary-report_2399",
+      "detail": "featured_bar_substitution_rate was 136 of 1785 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_507",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2388",
+      "detail": "ad_128 ran in Midwest on 2026-04-24 and spent $1593.44."
+    },
+    {
+      "source_id": "ad_127",
+      "detail": "Creative copy/CTA and media for ad_127."
+    }
+  ],
+  "rationale": "Allocate $60 to ad_127 in scope_1390, $90 to ad_128 in scope_1391 (unallocated: $10) based on confirmed evidence as of 2026-05-05, optimizing cost_per_outcome while keeping featured_bar_substitution_rate <= 10.0%."
+}

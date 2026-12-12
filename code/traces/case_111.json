@@ -1,0 +1,139 @@
+{
+  "case_id": "case_111",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "workflow_verification_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_370"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_370"
+      },
+      "spend_usd": 440.05,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 13.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_370"
+      },
+      "spend_usd": 440.05,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_140",
+      "element": "copy and visual hook",
+      "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (Certainly! Here’s a description of the GitHub ad: \n\nThe ad opens with a dynamic demonstration of GitHub Copilot’s cross-repository capabilities, showcasing how a single prompt can automate changes in multiple codebases. On-screen text emphasizes this streamlined workflow, reading: 'A single change, scaled across the stack.').",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_140"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_111",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-11-15, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_370",
+      "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_1774",
+      "detail": "Northeast qualifying outcome report for ad_139 (reported 2026-10-06)"
+    },
+    {
+      "source_id": "secondary-report_946",
+      "detail": "workflow_verification_failure_rate was 39 of 300 over 3 days."
+    },
+    {
+      "source_id": "delivery_877",
+      "detail": "ad_139 ran in Northeast on 2026-10-02 and spent $440.05."
+    },
+    {
+      "source_id": "outcome-report_1776",
+      "detail": "Northeast qualifying outcome report for ad_140 (reported 2026-10-06)"
+    },
+    {
+      "source_id": "secondary-report_947",
+      "detail": "workflow_verification_failure_rate was 42 of 420 over 3 days."
+    },
+    {
+      "source_id": "delivery_878",
+      "detail": "ad_140 ran in Northeast on 2026-10-02 and spent $440.05."
+    },
+    {
+      "source_id": "outcome-report_1778",
+      "detail": "West Coast qualifying outcome report for ad_139 (reported 2026-09-24)"
+    },
+    {
+      "source_id": "secondary-report_948",
+      "detail": "workflow_verification_failure_rate was 33 of 300 over 3 days."
+    },
+    {
+      "source_id": "delivery_879",
+      "detail": "ad_139 ran in scope_371 on 2026-09-20 and spent $550.05."
+    },
+    {
+      "source_id": "ad_140",
+      "detail": "Creative copy/CTA and media for ad_140."
+    }
+  ],
+  "rationale": "Based on confirmed evidence as of 2026-11-15, allocate $130 to ad_140 in scope_370, leaving $0 unallocated. This optimizes cost_per_outcome for the first assigned workflow after an attributed new install whose output matches the expected result, while keeping workflow_verification_failure_rate <= 12.0%."
+}

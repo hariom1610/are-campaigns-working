@@ -1,0 +1,141 @@
+{
+  "case_id": "case_520",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "budget_usd": 130.0,
+  "objective": "max_confirmed_outcomes",
+  "secondary_metric": "seven_day_uninstall_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_596"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_596"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_596"
+      },
+      "spend_usd": 811.3,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 119,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_596"
+      },
+      "spend_usd": 811.3,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 91,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_520",
+      "detail": "Objective max_confirmed_outcomes, budget $130.0, cutoff 2026-06-04, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_596",
+      "detail": "Eligible placement in Seattle (facebook_feed). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_2557",
+      "detail": "Seattle qualifying outcome report for ad_12 (reported 2026-04-06)"
+    },
+    {
+      "source_id": "secondary-report_1291",
+      "detail": "seven_day_uninstall_rate was 35 of 490 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_722",
+      "detail": "Signed indivisible booking for the next flight: $60 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+    },
+    {
+      "source_id": "delivery_1222",
+      "detail": "ad_12 ran in Seattle on 2026-04-02 and spent $811.3."
+    },
+    {
+      "source_id": "outcome-report_2558",
+      "detail": "Seattle qualifying outcome report for ad_13 (reported 2026-04-12)"
+    },
+    {
+      "source_id": "secondary-report_1290",
+      "detail": "seven_day_uninstall_rate was 63 of 798 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_724",
+      "detail": "Signed indivisible booking for the next flight: $123 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+    },
+    {
+      "source_id": "delivery_1221",
+      "detail": "ad_13 ran in Seattle on 2026-04-02 and spent $811.3."
+    },
+    {
+      "source_id": "outcome-report_2560",
+      "detail": "Vancouver qualifying outcome report for ad_13 (reported 2026-04-06)"
+    },
+    {
+      "source_id": "secondary-report_1292",
+      "detail": "seven_day_uninstall_rate was 42 of 616 over 7 days."
+    },
+    {
+      "source_id": "delivery_1223",
+      "detail": "ad_13 ran in scope_597 on 2026-04-02 and spent $811.3."
+    }
+  ],
+  "rationale": "Allocate $60 to ad_12 in scope_596, $70 to ad_13 in scope_596 (unallocated: $0) based on confirmed evidence as of 2026-06-04, optimizing max_confirmed_outcomes while keeping seven_day_uninstall_rate <= 10.0%."
+}

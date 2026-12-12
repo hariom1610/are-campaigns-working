@@ -1,0 +1,139 @@
+{
+  "case_id": "case_309",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "budget_usd": 155.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "invalid_estimate_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_484"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_484"
+      },
+      "spend_usd": 1450.96,
+      "qualifying_outcomes": 266,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_484"
+      },
+      "spend_usd": 1450.96,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_38",
+      "element": "copy and visual hook",
+      "reference": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on it",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene showcases a sleek, concept-style iPhone with a white finish, highlighting its redesigned back camera module and front display. The accompanying copy states, \"Save on a new iPhone 18 Pro by trading in your current iPhone,\" paired with a \"Shop Now\" call to action.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_38"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_309",
+      "detail": "Objective cost_per_outcome, budget $155.0, cutoff 2026-11-08, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_484",
+      "detail": "Eligible placement in California (facebook_feed). Spend cap $155."
+    },
+    {
+      "source_id": "outcome-report_2175",
+      "detail": "California qualifying outcome report for ad_37 (reported 2026-10-22)"
+    },
+    {
+      "source_id": "secondary-report_1120",
+      "detail": "invalid_estimate_rate was 126 of 1400 over 3 days."
+    },
+    {
+      "source_id": "delivery_1051",
+      "detail": "ad_37 ran in California on 2026-10-19 and spent $1450.96."
+    },
+    {
+      "source_id": "outcome-report_2177",
+      "detail": "California qualifying outcome report for ad_38 (reported 2026-10-22)"
+    },
+    {
+      "source_id": "secondary-report_1121",
+      "detail": "invalid_estimate_rate was 84 of 1400 over 3 days."
+    },
+    {
+      "source_id": "delivery_1052",
+      "detail": "ad_38 ran in California on 2026-10-19 and spent $1450.96."
+    },
+    {
+      "source_id": "outcome-report_2179",
+      "detail": "New York qualifying outcome report for ad_37 (reported 2026-10-10)"
+    },
+    {
+      "source_id": "secondary-report_1122",
+      "detail": "invalid_estimate_rate was 91 of 1300 over 3 days."
+    },
+    {
+      "source_id": "delivery_1053",
+      "detail": "ad_37 ran in scope_485 on 2026-10-07 and spent $1813.7."
+    },
+    {
+      "source_id": "ad_38",
+      "detail": "Creative copy/CTA and media for ad_38."
+    }
+  ],
+  "rationale": "Allocate $155 to ad_38 in scope_484 (unallocated: $0) based on confirmed evidence as of 2026-11-08, optimizing cost_per_outcome while keeping invalid_estimate_rate <= 8.0%."
+}

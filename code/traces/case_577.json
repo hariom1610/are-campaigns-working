@@ -1,0 +1,139 @@
+{
+  "case_id": "case_577",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "budget_usd": 125.0,
+  "objective": "net_value",
+  "secondary_metric": "late_gift_delivery_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_630"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_630"
+      },
+      "spend_usd": 1191.36,
+      "qualifying_outcomes": 228,
+      "primary": {
+        "name": "net_value",
+        "value": 4736.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_630"
+      },
+      "spend_usd": 1191.36,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "net_value",
+        "value": 3176.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_51",
+      "element": "copy and visual hook",
+      "reference": "Set the scene for a new story with the Calico Critters Country Home playset. See what come",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (Certainly! Here's a brief description of the video's beginning, key visuals, and on-screen text:\n\nThe video opens with a delightful shot of the Calico Critters Red Roof Country Home playset. Key visual highlights include the detailed dollhouse, cozy interior settings, and the various critter figures dressed in holiday attire, showcasing the playset's interactive and imaginative features. On-screen text features the Calico Critters logo and holiday-themed messaging.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_51"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_577",
+      "detail": "Objective net_value, budget $125.0, cutoff 2026-12-20, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_630",
+      "detail": "Eligible placement in Northeast (instagram_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_2679",
+      "detail": "Northeast qualifying outcome report for ad_50 (reported 2026-11-24)"
+    },
+    {
+      "source_id": "secondary-report_1344",
+      "detail": "late_gift_delivery_rate was 81 of 900 over 3 days."
+    },
+    {
+      "source_id": "delivery_1275",
+      "detail": "ad_50 ran in Northeast on 2026-11-17 and spent $1191.36."
+    },
+    {
+      "source_id": "outcome-report_2681",
+      "detail": "Northeast qualifying outcome report for ad_51 (reported 2026-11-24)"
+    },
+    {
+      "source_id": "secondary-report_1345",
+      "detail": "late_gift_delivery_rate was 72 of 1200 over 3 days."
+    },
+    {
+      "source_id": "delivery_1276",
+      "detail": "ad_51 ran in Northeast on 2026-11-17 and spent $1191.36."
+    },
+    {
+      "source_id": "outcome-report_2683",
+      "detail": "Midwest qualifying outcome report for ad_50 (reported 2026-11-12)"
+    },
+    {
+      "source_id": "secondary-report_1346",
+      "detail": "late_gift_delivery_rate was 63 of 900 over 3 days."
+    },
+    {
+      "source_id": "delivery_1277",
+      "detail": "ad_50 ran in scope_631 on 2026-11-05 and spent $1489.2."
+    },
+    {
+      "source_id": "ad_51",
+      "detail": "Creative copy/CTA and media for ad_51."
+    }
+  ],
+  "rationale": "Allocate $125 to ad_51 in scope_630 (unallocated: $0) based on confirmed evidence as of 2026-12-20, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."
+}

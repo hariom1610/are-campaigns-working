@@ -1,0 +1,178 @@
+{
+  "case_id": "case_184",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "budget_usd": 155.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "dealer_no_show_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 18.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_169",
+      "scope": {
+        "scope_id": "scope_196"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_169",
+      "scope": {
+        "scope_id": "scope_196"
+      },
+      "spend_usd": 734.34,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 17.36,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_196"
+      },
+      "spend_usd": 734.34,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_169",
+      "element": "copy and visual hook",
+      "reference": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See Details' and visual (Set against a clean, softly lit gray studio backdrop, the ad centers on a white Renault Kangoo Van with a black front bumper and grille, angled toward the viewer with no promotional offer details visible. Bold white on-screen text in the upper left reads \"RENAULT KANGOO VAN,\" matched by a \"KANGOO VAN\" front license plate and a large white Renault diamond logo in the lower right corner.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_169"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_184",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contai"
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-07-19."
+      ],
+      "finding": "arm_01 (ad_75, delivery_628): $734.34 spend, 72 outcomes (CPO $10.2), dealer_no_show_rate 16.67% (80/480, PASS); arm_02 (ad_169, delivery_629): $734.34 spend, 156 outcomes (CPO $4.71), dealer_no_show_rate 17.36% (105/605, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps dealer_no_show_rate <= 18.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_184",
+      "detail": "Objective cost_per_outcome, budget $155.0, cutoff 2026-04-25, limit <= 18.0%."
+    },
+    {
+      "source_id": "scope_196",
+      "detail": "Eligible placement in Greater London (instagram_feed). Spend cap $155."
+    },
+    {
+      "source_id": "outcome-report_1314",
+      "detail": "Greater London qualifying outcome report for ad_169 (reported 2025-07-25)"
+    },
+    {
+      "source_id": "secondary-report_722",
+      "detail": "dealer_no_show_rate was 105 of 605 over 3 days."
+    },
+    {
+      "source_id": "delivery_629",
+      "detail": "ad_169 ran in Greater London on 2025-07-19 and spent $734.34."
+    },
+    {
+      "source_id": "outcome-report_1312",
+      "detail": "Greater London qualifying outcome report for ad_75 (reported 2025-07-25)"
+    },
+    {
+      "source_id": "secondary-report_721",
+      "detail": "dealer_no_show_rate was 80 of 480 over 3 days."
+    },
+    {
+      "source_id": "delivery_628",
+      "detail": "ad_75 ran in Greater London on 2025-07-19 and spent $734.34."
+    },
+    {
+      "source_id": "outcome-report_1316",
+      "detail": "West Midlands qualifying outcome report for ad_76 (reported 2025-07-25)"
+    },
+    {
+      "source_id": "secondary-report_723",
+      "detail": "dealer_no_show_rate was 121 of 704 over 3 days."
+    },
+    {
+      "source_id": "delivery_630",
+      "detail": "ad_76 ran in scope_197 on 2025-07-19 and spent $624.24."
+    },
+    {
+      "source_id": "ab-test_184",
+      "detail": "Completed comparison ab-test_184 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_169",
+      "detail": "Creative copy/CTA and media for ad_169."
+    }
+  ],
+  "rationale": "Allocate $155 to ad_169 in scope_196 (unallocated: $0) based on confirmed evidence as of 2026-04-25, optimizing cost_per_outcome while keeping dealer_no_show_rate <= 18.0%."
+}

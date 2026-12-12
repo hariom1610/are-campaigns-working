@@ -1,0 +1,245 @@
+{
+  "case_id": "case_611",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "budget_usd": 125.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "first_exercise_test_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1058"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1058"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.34,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1058"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1059"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 44,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1059"
+      },
+      "spend_usd": 297.16,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_135",
+      "element": "copy and visual hook",
+      "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Open the starter exercise' and visual (Sure! Two men are discussing a software program in a well-lit office, with one man using his laptop. The video introduces the Cursor app, which allows users to run one prompt across multiple models to generate options, and then review demos rather than code diffs.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_135"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps first_exercise_test_failure_rate <= 12.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_611",
+      "detail": "Objective cost_per_outcome, budget $125.0, cutoff 2026-10-09, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_1058",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $125."
+    },
+    {
+      "source_id": "scope_1059",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $0."
+    },
+    {
+      "source_id": "outcome-report_4049",
+      "detail": "Northeast qualifying outcome report for ad_135 (reported 2026-04-15)"
+    },
+    {
+      "source_id": "secondary-report_1995",
+      "detail": "first_exercise_test_failure_rate was 12 of 116 over 3 days."
+    },
+    {
+      "source_id": "delivery_1926",
+      "detail": "ad_135 ran in Northeast on 2026-04-11 and spent $297.16."
+    },
+    {
+      "source_id": "outcome-report_4051",
+      "detail": "Northeast qualifying outcome report for ad_136 (reported 2026-04-15)"
+    },
+    {
+      "source_id": "secondary-report_1996",
+      "detail": "first_exercise_test_failure_rate was 32 of 336 over 3 days."
+    },
+    {
+      "source_id": "delivery_1927",
+      "detail": "ad_136 ran in Northeast on 2026-04-11 and spent $297.16."
+    },
+    {
+      "source_id": "outcome-report_4053",
+      "detail": "Northeast qualifying outcome report for ad_135 (reported 2026-04-15)"
+    },
+    {
+      "source_id": "secondary-report_1997",
+      "detail": "first_exercise_test_failure_rate was 24 of 244 over 3 days."
+    },
+    {
+      "source_id": "delivery_1928",
+      "detail": "ad_135 ran in Northeast on 2026-04-11 and spent $297.16."
+    },
+    {
+      "source_id": "outcome-report_4055",
+      "detail": "Northeast qualifying outcome report for ad_136 (reported 2026-04-15)"
+    },
+    {
+      "source_id": "secondary-report_1998",
+      "detail": "first_exercise_test_failure_rate was 32 of 340 over 3 days."
+    },
+    {
+      "source_id": "delivery_1929",
+      "detail": "ad_136 ran in Northeast on 2026-04-11 and spent $297.16."
+    },
+    {
+      "source_id": "outcome-report_4057",
+      "detail": "West Coast qualifying outcome report for ad_135 (reported 2026-04-15)"
+    },
+    {
+      "source_id": "secondary-report_1999",
+      "detail": "first_exercise_test_failure_rate was 28 of 296 over 3 days."
+    },
+    {
+      "source_id": "delivery_1930",
+      "detail": "ad_135 ran in scope_1060 on 2026-04-11 and spent $792.44."
+    },
+    {
+      "source_id": "outcome-report_4059",
+      "detail": "West Coast qualifying outcome report for ad_136 (reported 2026-04-15)"
+    },
+    {
+      "source_id": "secondary-report_2000",
+      "detail": "first_exercise_test_failure_rate was 16 of 192 over 3 days."
+    },
+    {
+      "source_id": "delivery_1931",
+      "detail": "ad_136 ran in scope_1060 on 2026-04-11 and spent $561.28."
+    },
+    {
+      "source_id": "ad_135",
+      "detail": "Creative copy/CTA and media for ad_135."
+    }
+  ],
+  "rationale": "Allocate $125 to ad_135 in scope_1058 (unallocated: $0) based on confirmed evidence as of 2026-10-09, optimizing cost_per_outcome while keeping first_exercise_test_failure_rate <= 12.0%."
+}

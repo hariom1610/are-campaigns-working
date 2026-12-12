@@ -1,0 +1,201 @@
+{
+  "case_id": "case_620",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "budget_usd": 140.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "install_eligibility_rejection_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 5.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1068"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1069"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 35,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1068"
+      },
+      "spend_usd": 700.8,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1068"
+      },
+      "spend_usd": 700.8,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1069"
+      },
+      "spend_usd": 744.56,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 1.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_64",
+      "element": "copy and visual hook",
+      "reference": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The opening scene displays a DraftKings advertisement set against a football field background, highlighting a user who won $50,000 with a single $3 lineup. Key visual details include the DraftKings and NFL logos, promotional text stating the winning amount, and a smartphone mockup displaying a winning fantasy lineup totaling 243.64 points.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_64"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps install_eligibility_rejection_rate <= 5.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_620",
+      "detail": "Objective cost_per_outcome, budget $140.0, cutoff 2026-09-16, limit <= 5.0%."
+    },
+    {
+      "source_id": "scope_1068",
+      "detail": "Eligible placement in designated area A (facebook_feed). Spend cap $70."
+    },
+    {
+      "source_id": "scope_1069",
+      "detail": "Eligible placement in designated area B (facebook_feed). Spend cap $35."
+    },
+    {
+      "source_id": "outcome-report_4082",
+      "detail": "designated area A qualifying outcome report for ad_63 (reported 2026-05-21)"
+    },
+    {
+      "source_id": "secondary-report_2011",
+      "detail": "install_eligibility_rejection_rate was 8 of 312 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_473",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1942",
+      "detail": "ad_63 ran in designated area A on 2026-05-18 and spent $700.8."
+    },
+    {
+      "source_id": "outcome-report_4084",
+      "detail": "designated area A qualifying outcome report for ad_64 (reported 2026-05-21)"
+    },
+    {
+      "source_id": "secondary-report_2012",
+      "detail": "install_eligibility_rejection_rate was 24 of 920 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_474",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1943",
+      "detail": "ad_64 ran in designated area A on 2026-05-18 and spent $700.8."
+    },
+    {
+      "source_id": "outcome-report_4086",
+      "detail": "designated area B qualifying outcome report for ad_64 (reported 2026-05-21)"
+    },
+    {
+      "source_id": "secondary-report_2013",
+      "detail": "install_eligibility_rejection_rate was 8 of 424 over 3 days."
+    },
+    {
+      "source_id": "delivery_1944",
+      "detail": "ad_64 ran in designated area B on 2026-05-18 and spent $744.56."
+    },
+    {
+      "source_id": "ad_64",
+      "detail": "Creative copy/CTA and media for ad_64."
+    }
+  ],
+  "rationale": "Allocate $70 to ad_64 in scope_1068, $35 to ad_64 in scope_1069 (unallocated: $35) based on confirmed evidence as of 2026-09-16, optimizing cost_per_outcome while keeping install_eligibility_rejection_rate <= 5.0%."
+}

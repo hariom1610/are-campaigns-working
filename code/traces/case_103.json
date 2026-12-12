@@ -1,0 +1,141 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "qualified_demo_no_show_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 20.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "allocation_usd": 108
+    },
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "allocation_usd": 22
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "spend_usd": 315.6,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "spend_usd": 315.6,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 16.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_103",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-01-15, limit <= 20.0%."
+    },
+    {
+      "source_id": "scope_1115",
+      "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_4219",
+      "detail": "Northeast qualifying outcome report for ad_54 (reported 2025-07-27)"
+    },
+    {
+      "source_id": "secondary-report_2071",
+      "detail": "qualified_demo_no_show_rate was 11 of 62 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_647",
+      "detail": "Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+    },
+    {
+      "source_id": "delivery_2008",
+      "detail": "ad_54 ran in Northeast on 2025-07-22 and spent $315.6."
+    },
+    {
+      "source_id": "outcome-report_4221",
+      "detail": "Northeast qualifying outcome report for ad_55 (reported 2025-07-27)"
+    },
+    {
+      "source_id": "secondary-report_2072",
+      "detail": "qualified_demo_no_show_rate was 18 of 106 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_644",
+      "detail": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+    },
+    {
+      "source_id": "delivery_2009",
+      "detail": "ad_55 ran in Northeast on 2025-07-22 and spent $315.6."
+    },
+    {
+      "source_id": "outcome-report_4223",
+      "detail": "West Coast qualifying outcome report for ad_161 (reported 2025-07-13)"
+    },
+    {
+      "source_id": "secondary-report_2073",
+      "detail": "qualified_demo_no_show_rate was 17 of 98 over 3 days."
+    },
+    {
+      "source_id": "delivery_2010",
+      "detail": "ad_161 ran in scope_1116 on 2025-07-08 and spent $340.74."
+    }
+  ],
+  "rationale": "Allocate $108 to ad_55 in scope_1115, $22 to ad_54 in scope_1115 (unallocated: $0) based on confirmed evidence as of 2026-01-15, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."
+}

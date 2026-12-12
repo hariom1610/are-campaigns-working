@@ -1,0 +1,118 @@
+{
+  "case_id": "case_597",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "budget_usd": 125.0,
+  "objective": "max_confirmed_outcomes",
+  "secondary_metric": "late_gift_fulfillment_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 6.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_642"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_642"
+      },
+      "spend_usd": 87.76,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": null,
+        "unit": "count",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 2.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_642"
+      },
+      "spend_usd": 87.76,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 12,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_597",
+      "detail": "Objective max_confirmed_outcomes, budget $125.0, cutoff 2026-12-16, limit <= 6.0%."
+    },
+    {
+      "source_id": "scope_642",
+      "detail": "Eligible placement in Twin Cities (instagram_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_2720",
+      "detail": "Twin Cities qualifying outcome report for ad_09 (reported 2026-12-13)"
+    },
+    {
+      "source_id": "secondary-report_1362",
+      "detail": "late_gift_fulfillment_rate was 4 of 135 over 3 days."
+    },
+    {
+      "source_id": "delivery_1293",
+      "detail": "ad_09 ran in Twin Cities on 2026-12-05 and spent $87.76."
+    },
+    {
+      "source_id": "outcome-report_2719",
+      "detail": "Twin Cities qualifying outcome report for ad_11 (reported 2026-12-10)"
+    },
+    {
+      "source_id": "secondary-report_1363",
+      "detail": "late_gift_fulfillment_rate was 4 of 113 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_125",
+      "detail": "Current approved ceiling for this delivery line."
+    },
+    {
+      "source_id": "delivery_1294",
+      "detail": "ad_11 ran in Twin Cities on 2026-12-05 and spent $87.76."
+    }
+  ],
+  "rationale": "Allocate $62 to ad_11 in scope_642 (unallocated: $63) based on confirmed evidence as of 2026-12-16, optimizing max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."
+}

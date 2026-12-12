@@ -1,0 +1,135 @@
+{
+  "case_id": "case_358",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "correct_practice_org_share_of_workflow_starts",
+  "secondary_operator": ">=",
+  "secondary_limit_pct": 82.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_509"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_509"
+      },
+      "spend_usd": 496.0,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 78.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_509"
+      },
+      "spend_usd": 496.0,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 84.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_140",
+      "element": "copy and visual hook",
+      "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (Certainly! Here’s a description of the GitHub ad: \n\nThe ad opens with a dynamic demonstration of GitHub Copilot’s cross-repository capabilities, showcasing how a single prompt can automate changes in multiple codebases. On-screen text emphasizes this streamlined workflow, reading: 'A single change, scaled across the stack.').",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_140"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_358",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-11-13, limit >= 82.0%."
+    },
+    {
+      "source_id": "scope_509",
+      "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_2263",
+      "detail": "Northeast qualifying outcome report for ad_139 (reported 2026-11-06)"
+    },
+    {
+      "source_id": "secondary-report_2520",
+      "detail": "correct_practice_org_share_of_workflow_starts was 68 of 87 over 7 days."
+    },
+    {
+      "source_id": "delivery_1089",
+      "detail": "ad_139 ran in Northeast on 2026-10-29 and spent $496.0."
+    },
+    {
+      "source_id": "outcome-report_2265",
+      "detail": "Northeast qualifying outcome report for ad_140 (reported 2026-11-06)"
+    },
+    {
+      "source_id": "secondary-report_2521",
+      "detail": "correct_practice_org_share_of_workflow_starts was 76 of 90 over 7 days."
+    },
+    {
+      "source_id": "delivery_1090",
+      "detail": "ad_140 ran in Northeast on 2026-10-29 and spent $496.0."
+    },
+    {
+      "source_id": "outcome-report_2268",
+      "detail": "Warsaw qualifying outcome report for ad_139 (reported 2026-11-06)"
+    },
+    {
+      "source_id": "delivery_1091",
+      "detail": "ad_139 ran in scope_510 on 2026-10-29 and spent $496.0."
+    },
+    {
+      "source_id": "ad_140",
+      "detail": "Creative copy/CTA and media for ad_140."
+    }
+  ],
+  "rationale": "Allocate $130 to ad_140 in scope_509 (unallocated: $0) based on confirmed evidence as of 2026-11-13, optimizing cost_per_outcome while keeping correct_practice_org_share_of_workflow_starts >= 82.0%."
+}

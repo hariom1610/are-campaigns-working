@@ -1,0 +1,139 @@
+{
+  "case_id": "case_580",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "budget_usd": 160.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "substitution_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_634"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_634"
+      },
+      "spend_usd": 1198.68,
+      "qualifying_outcomes": 204,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_634"
+      },
+      "spend_usd": 1198.68,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_82",
+      "element": "copy and visual hook",
+      "reference": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are ava",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a woman walking out of a house with Amazon Grocery bags delivered to her doorstep, followed by scenes of her using the Amazon app and talking about her husband's health kick. The key visual product is Amazon Grocery, offering low prices on essentials with on-screen text reading \"Low prices, every day\" and concluding with the tagline \"Spend less. Smile more.\").",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_82"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_580",
+      "detail": "Objective cost_per_outcome, budget $160.0, cutoff 2026-07-05, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_634",
+      "detail": "Eligible placement in Atlanta (instagram_reels). Spend cap $160."
+    },
+    {
+      "source_id": "outcome-report_2693",
+      "detail": "Atlanta qualifying outcome report for ad_81 (reported 2026-06-26)"
+    },
+    {
+      "source_id": "secondary-report_1350",
+      "detail": "substitution_rate was 121 of 1100 over 3 days."
+    },
+    {
+      "source_id": "delivery_1281",
+      "detail": "ad_81 ran in Atlanta on 2026-06-22 and spent $1198.68."
+    },
+    {
+      "source_id": "outcome-report_2695",
+      "detail": "Atlanta qualifying outcome report for ad_82 (reported 2026-06-26)"
+    },
+    {
+      "source_id": "secondary-report_1351",
+      "detail": "substitution_rate was 96 of 1200 over 3 days."
+    },
+    {
+      "source_id": "delivery_1282",
+      "detail": "ad_82 ran in Atlanta on 2026-06-22 and spent $1198.68."
+    },
+    {
+      "source_id": "outcome-report_2697",
+      "detail": "Chicago qualifying outcome report for ad_81 (reported 2026-06-14)"
+    },
+    {
+      "source_id": "secondary-report_1352",
+      "detail": "substitution_rate was 108 of 1200 over 3 days."
+    },
+    {
+      "source_id": "delivery_1283",
+      "detail": "ad_81 ran in scope_635 on 2026-06-10 and spent $1498.32."
+    },
+    {
+      "source_id": "ad_82",
+      "detail": "Creative copy/CTA and media for ad_82."
+    }
+  ],
+  "rationale": "Allocate $160 to ad_82 in scope_634 (unallocated: $0) based on confirmed evidence as of 2026-07-05, optimizing cost_per_outcome while keeping substitution_rate <= 10.0%."
+}

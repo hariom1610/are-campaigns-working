@@ -1,0 +1,171 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "workflow_verification_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_187",
+      "scope": {
+        "scope_id": "scope_248"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_248"
+      },
+      "spend_usd": 425.85,
+      "qualifying_outcomes": 65,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_187",
+      "scope": {
+        "scope_id": "scope_248"
+      },
+      "spend_usd": 425.85,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.48,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_187",
+      "element": "copy and visual hook",
+      "reference": "Verify the assigned workflow result before finishing the exercise.\nTry the release-notes w",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The video opens with a cursor clicking a 'New automation' button in the GitHub Copilot app, leading to a form for setting up a weekly release notes summary. The ad showcases the app's automation feature, letting users schedule tasks like summarizing merged PRs and generating release notes automatically, with the call-to-action to 'Download'.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_187"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_355",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "The incumbent retains the original first sentence."
+      ],
+      "held_fixed": [
+        "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+      ],
+      "finding": "arm_01 (ad_139, delivery_707): $425.85 spend, 65 outcomes (CPO $6.55), workflow_verification_failure_rate 10.87% (30/276, PASS); arm_02 (ad_187, delivery_708+delivery_709): $425.85 spend, 120 outcomes (CPO $3.55), workflow_verification_failure_rate 10.48% (55/525, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_355",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-11-14, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_248",
+      "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_1470",
+      "detail": "Northeast qualifying outcome report for ad_139 (reported 2026-10-28)"
+    },
+    {
+      "source_id": "secondary-report_805",
+      "detail": "workflow_verification_failure_rate was 30 of 276 over 3 days."
+    },
+    {
+      "source_id": "delivery_707",
+      "detail": "ad_139 ran in Northeast on 2026-10-24 and spent $425.85."
+    },
+    {
+      "source_id": "outcome-report_1472",
+      "detail": "Northeast qualifying outcome report for ad_187 (reported 2026-10-28)"
+    },
+    {
+      "source_id": "outcome-report_1474",
+      "detail": "Northeast qualifying outcome report for ad_187 (reported 2026-10-28)"
+    },
+    {
+      "source_id": "secondary-report_806",
+      "detail": "workflow_verification_failure_rate was 30 of 270 over 3 days."
+    },
+    {
+      "source_id": "secondary-report_807",
+      "detail": "workflow_verification_failure_rate was 25 of 255 over 3 days."
+    },
+    {
+      "source_id": "delivery_708",
+      "detail": "ad_187 ran in Northeast on 2026-10-24 and spent $255.5."
+    },
+    {
+      "source_id": "delivery_709",
+      "detail": "ad_187 ran in Northeast on 2026-10-24 and spent $170.35."
+    },
+    {
+      "source_id": "outcome-report_1476",
+      "detail": "West Coast qualifying outcome report for ad_140 (reported 2026-10-28)"
+    },
+    {
+      "source_id": "secondary-report_808",
+      "detail": "workflow_verification_failure_rate was 26 of 230 over 3 days."
+    },
+    {
+      "source_id": "delivery_710",
+      "detail": "ad_140 ran in scope_249 on 2026-10-24 and spent $243.96."
+    },
+    {
+      "source_id": "ab-test_355",
+      "detail": "Completed comparison ab-test_355 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_187",
+      "detail": "Creative copy/CTA and media for ad_187."
+    }
+  ],
+  "rationale": "Allocate $130 to ad_187 in scope_248 (unallocated: $0) based on confirmed evidence as of 2026-11-14, optimizing cost_per_outcome while keeping workflow_verification_failure_rate <= 12.0%."
+}

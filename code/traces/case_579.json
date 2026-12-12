@@ -1,0 +1,186 @@
+{
+  "case_id": "case_579",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "budget_usd": 140.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "failed_guide_delivery_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_210",
+      "scope": {
+        "scope_id": "scope_1342"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_210",
+      "scope": {
+        "scope_id": "scope_1342"
+      },
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 92,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_211",
+      "scope": {
+        "scope_id": "scope_1342"
+      },
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 68,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_210",
+      "element": "copy and visual hook",
+      "reference": "Download the assigned Postman guide to managing API sprawl.",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Download' and visual (The ad opens with an orange-gradient background featuring the Postman logo, bold headline text, and an illustration of a guide titled \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default.\" The accompanying text highlights platform engineering tips for managing a growing API footprint, supported by a prominent orange \"Read the guide\" call-to-action button.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_210"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_579",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment."
+      ],
+      "held_fixed": [
+        "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset."
+      ],
+      "finding": "arm_01 (ad_211, delivery_2322): $558.46 spend, 68 outcomes (CPO $8.21), failed_guide_delivery_rate 5.56% (20/360, PASS); arm_02 (ad_210, delivery_2323): $558.46 spend, 92 outcomes (CPO $6.07), failed_guide_delivery_rate 5.88% (17/289, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps failed_guide_delivery_rate <= 8.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_579",
+      "detail": "Objective cost_per_outcome, budget $140.0, cutoff 2026-02-20, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_1342",
+      "detail": "Eligible placement in United States (linkedin_feed). Spend cap $140."
+    },
+    {
+      "source_id": "outcome-report_5257",
+      "detail": "United States qualifying outcome report for ad_210 (reported 2026-02-20)"
+    },
+    {
+      "source_id": "secondary-report_2339",
+      "detail": "failed_guide_delivery_rate was 17 of 289 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_886",
+      "detail": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+    },
+    {
+      "source_id": "delivery_2323",
+      "detail": "ad_210 ran in United States on 2025-11-21 and spent $558.46."
+    },
+    {
+      "source_id": "outcome-report_5256",
+      "detail": "United States qualifying outcome report for ad_211 (reported 2026-02-20)"
+    },
+    {
+      "source_id": "secondary-report_2338",
+      "detail": "failed_guide_delivery_rate was 20 of 360 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_885",
+      "detail": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+    },
+    {
+      "source_id": "delivery_2322",
+      "detail": "ad_211 ran in United States on 2025-11-21 and spent $558.46."
+    },
+    {
+      "source_id": "outcome-report_4881",
+      "detail": "Canada qualifying outcome report for ad_26 (reported 2025-11-10)"
+    },
+    {
+      "source_id": "secondary-report_2340",
+      "detail": "failed_guide_delivery_rate was 40 of 665 over 3 days."
+    },
+    {
+      "source_id": "delivery_2324",
+      "detail": "ad_26 ran in scope_1343 on 2025-11-07 and spent $466.15."
+    },
+    {
+      "source_id": "ab-test_579",
+      "detail": "Completed comparison ab-test_579 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_210",
+      "detail": "Creative copy/CTA and media for ad_210."
+    }
+  ],
+  "rationale": "Allocate $140 to ad_210 in scope_1342 (unallocated: $0) based on confirmed evidence as of 2026-02-20, optimizing cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%."
+}

@@ -1,0 +1,212 @@
+{
+  "case_id": "case_460",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "budget_usd": 155.0,
+  "objective": "net_value",
+  "secondary_metric": "coastal_collection_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_935"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_935"
+      },
+      "spend_usd": 1253.98,
+      "qualifying_outcomes": 286,
+      "primary": {
+        "name": "net_value",
+        "value": 10758.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_935"
+      },
+      "spend_usd": 1253.98,
+      "qualifying_outcomes": 182,
+      "primary": {
+        "name": "net_value",
+        "value": 6390.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_936"
+      },
+      "spend_usd": 1253.98,
+      "qualifying_outcomes": 169,
+      "primary": {
+        "name": "net_value",
+        "value": 5844.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_936"
+      },
+      "spend_usd": 1253.98,
+      "qualifying_outcomes": 338,
+      "primary": {
+        "name": "net_value",
+        "value": 12942.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_460",
+      "detail": "Objective net_value, budget $155.0, cutoff 2026-06-20, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_935",
+      "detail": "Eligible placement in New York (facebook_feed). Spend cap $155."
+    },
+    {
+      "source_id": "scope_936",
+      "detail": "Eligible placement in New York (facebook_feed). Spend cap $0."
+    },
+    {
+      "source_id": "outcome-report_3668",
+      "detail": "New York qualifying outcome report for ad_123 (reported 2026-06-11)"
+    },
+    {
+      "source_id": "secondary-report_1814",
+      "detail": "coastal_collection_return_rate was 63 of 1092 over 7 days."
+    },
+    {
+      "source_id": "delivery_1745",
+      "detail": "ad_123 ran in New York on 2026-06-03 and spent $1253.98."
+    },
+    {
+      "source_id": "outcome-report_3670",
+      "detail": "New York qualifying outcome report for ad_124 (reported 2026-06-11)"
+    },
+    {
+      "source_id": "secondary-report_1815",
+      "detail": "coastal_collection_return_rate was 36 of 816 over 7 days."
+    },
+    {
+      "source_id": "delivery_1746",
+      "detail": "ad_124 ran in New York on 2026-06-03 and spent $1253.98."
+    },
+    {
+      "source_id": "outcome-report_3672",
+      "detail": "New York qualifying outcome report for ad_123 (reported 2026-06-11)"
+    },
+    {
+      "source_id": "secondary-report_1816",
+      "detail": "coastal_collection_return_rate was 48 of 834 over 7 days."
+    },
+    {
+      "source_id": "delivery_1747",
+      "detail": "ad_123 ran in New York on 2026-06-03 and spent $1253.98."
+    },
+    {
+      "source_id": "outcome-report_3674",
+      "detail": "New York qualifying outcome report for ad_124 (reported 2026-06-11)"
+    },
+    {
+      "source_id": "secondary-report_1817",
+      "detail": "coastal_collection_return_rate was 24 of 480 over 7 days."
+    },
+    {
+      "source_id": "delivery_1748",
+      "detail": "ad_124 ran in New York on 2026-06-03 and spent $1253.98."
+    },
+    {
+      "source_id": "outcome-report_3676",
+      "detail": "Massachusetts qualifying outcome report for ad_123 (reported 2026-06-11)"
+    },
+    {
+      "source_id": "secondary-report_1818",
+      "detail": "coastal_collection_return_rate was 63 of 1050 over 7 days."
+    },
+    {
+      "source_id": "delivery_1749",
+      "detail": "ad_123 ran in scope_937 on 2026-06-03 and spent $3344.25."
+    },
+    {
+      "source_id": "outcome-report_3678",
+      "detail": "Massachusetts qualifying outcome report for ad_124 (reported 2026-06-11)"
+    },
+    {
+      "source_id": "secondary-report_1819",
+      "detail": "coastal_collection_return_rate was 33 of 572 over 7 days."
+    },
+    {
+      "source_id": "delivery_1750",
+      "detail": "ad_124 ran in scope_937 on 2026-06-03 and spent $2368.73."
+    }
+  ],
+  "rationale": "Allocate $155 to ad_123 in scope_935 (unallocated: $0) based on confirmed evidence as of 2026-06-20, optimizing net_value while keeping coastal_collection_return_rate <= 8.0%."
+}

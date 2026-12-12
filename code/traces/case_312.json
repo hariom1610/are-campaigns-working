@@ -1,0 +1,126 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "budget_usd": 145.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "stock_related_cancellation_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_838"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_838"
+      },
+      "spend_usd": 941.05,
+      "qualifying_outcomes": 198,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_839"
+      },
+      "spend_usd": 941.05,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_312",
+      "detail": "Objective cost_per_outcome, budget $145.0, cutoff 2026-12-17, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_838",
+      "detail": "Eligible placement in Greater London (youtube_in_feed). No scope cap."
+    },
+    {
+      "source_id": "scope_839",
+      "detail": "Eligible placement in West Midlands (youtube_in_feed). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_3369",
+      "detail": "Greater London qualifying outcome report for ad_67 (reported 2026-11-19)"
+    },
+    {
+      "source_id": "secondary-report_1671",
+      "detail": "stock_related_cancellation_rate was 44 of 792 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_269",
+      "detail": "Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred."
+    },
+    {
+      "source_id": "delivery_1602",
+      "detail": "ad_67 ran in Greater London on 2026-11-14 and spent $941.05."
+    },
+    {
+      "source_id": "outcome-report_3371",
+      "detail": "West Midlands qualifying outcome report for ad_68 (reported 2026-11-19)"
+    },
+    {
+      "source_id": "secondary-report_1672",
+      "detail": "stock_related_cancellation_rate was 44 of 693 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_271",
+      "detail": "Approved local backup capacity."
+    },
+    {
+      "source_id": "delivery_1603",
+      "detail": "ad_68 ran in West Midlands on 2026-11-14 and spent $941.05."
+    }
+  ],
+  "rationale": "Allocate $145 to ad_67 in scope_838 (unallocated: $0) based on confirmed evidence as of 2026-12-17, optimizing cost_per_outcome while keeping stock_related_cancellation_rate <= 8.0%."
+}

@@ -1,0 +1,178 @@
+{
+  "case_id": "case_200",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "budget_usd": 160.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "substitution_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_200"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_170",
+      "scope": {
+        "scope_id": "scope_200"
+      },
+      "spend_usd": 790.32,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_200"
+      },
+      "spend_usd": 790.32,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_81",
+      "element": "copy and visual hook",
+      "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery f",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (Sure! Here's a brief description of the Amazon ad video:\n\nThe ad opens with a woman walking out of her house, smiling as she approaches several Amazon Grocery bags left by her door. It then transitions to scenes showcasing a variety of fresh groceries and kids enjoying meals, highlighting the message to \"Spend less. Smile more\" on groceries with Amazon.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_81"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_200",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Amazon control in Atlanta. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check del"
+      ],
+      "held_fixed": [
+        "The Amazon control ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+      ],
+      "finding": "arm_01 (ad_81, delivery_634): $790.32 spend, 78 outcomes (CPO $10.13), substitution_rate 8.85% (60/678, PASS); arm_02 (ad_170, delivery_635): $790.32 spend, 132 outcomes (CPO $5.99), substitution_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps substitution_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_200",
+      "detail": "Objective cost_per_outcome, budget $160.0, cutoff 2026-07-04, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_200",
+      "detail": "Eligible placement in Atlanta (instagram_feed). Spend cap $160."
+    },
+    {
+      "source_id": "outcome-report_1326",
+      "detail": "Atlanta qualifying outcome report for ad_170 (reported 2026-06-27)"
+    },
+    {
+      "source_id": "secondary-report_728",
+      "detail": "substitution_rate is pending. Expected 2026-07-09."
+    },
+    {
+      "source_id": "delivery_635",
+      "detail": "ad_170 ran in Atlanta on 2026-06-19 and spent $790.32."
+    },
+    {
+      "source_id": "outcome-report_1324",
+      "detail": "Atlanta qualifying outcome report for ad_81 (reported 2026-06-27)"
+    },
+    {
+      "source_id": "secondary-report_727",
+      "detail": "substitution_rate was 60 of 678 over 3 days."
+    },
+    {
+      "source_id": "delivery_634",
+      "detail": "ad_81 ran in Atlanta on 2026-06-19 and spent $790.32."
+    },
+    {
+      "source_id": "outcome-report_1328",
+      "detail": "Chicago qualifying outcome report for ad_82 (reported 2026-06-27)"
+    },
+    {
+      "source_id": "secondary-report_730",
+      "detail": "substitution_rate was 66 of 720 over 3 days."
+    },
+    {
+      "source_id": "delivery_636",
+      "detail": "ad_82 ran in scope_201 on 2026-06-19 and spent $671.82."
+    },
+    {
+      "source_id": "ab-test_200",
+      "detail": "Completed comparison ab-test_200 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_81",
+      "detail": "Creative copy/CTA and media for ad_81."
+    }
+  ],
+  "rationale": "Allocate $160 to ad_81 in scope_200 (unallocated: $0) based on confirmed evidence as of 2026-07-04, optimizing cost_per_outcome while keeping substitution_rate <= 10.0%."
+}

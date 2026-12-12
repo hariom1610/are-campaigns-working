@@ -1,0 +1,118 @@
+{
+  "case_id": "case_522",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "budget_usd": 125.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_air_monarch_iv_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_600"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_600"
+      },
+      "spend_usd": 81.98,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_600"
+      },
+      "spend_usd": 81.98,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_522",
+      "detail": "Objective cost_per_outcome, budget $125.0, cutoff 2026-09-23, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_600",
+      "detail": "Eligible placement in California (facebook_feed). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_2570",
+      "detail": "California qualifying outcome report for ad_92 (reported 2026-09-20)"
+    },
+    {
+      "source_id": "secondary-report_1296",
+      "detail": "eligible_air_monarch_iv_return_rate was 6 of 76 over 7 days."
+    },
+    {
+      "source_id": "delivery_1227",
+      "detail": "ad_92 ran in California on 2026-09-12 and spent $81.98."
+    },
+    {
+      "source_id": "outcome-report_2569",
+      "detail": "California qualifying outcome report for ad_93 (reported 2026-09-20)"
+    },
+    {
+      "source_id": "secondary-report_1297",
+      "detail": "eligible_air_monarch_iv_return_rate was 4 of 52 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_116",
+      "detail": "Current approved ceiling for this delivery line."
+    },
+    {
+      "source_id": "delivery_1228",
+      "detail": "ad_93 ran in California on 2026-09-12 and spent $81.98."
+    }
+  ],
+  "rationale": "Allocate $62 to ad_93 in scope_600 (unallocated: $63) based on confirmed evidence as of 2026-09-23, optimizing cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%."
+}

@@ -1,0 +1,212 @@
+{
+  "case_id": "case_234",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "budget_usd": 145.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "post_publish_verification_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_788"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_787"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 190,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_787"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_788"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_788"
+      },
+      "spend_usd": 1207.7,
+      "qualifying_outcomes": 230,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_234",
+      "detail": "Objective cost_per_outcome, budget $145.0, cutoff 2026-02-07, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_787",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $0."
+    },
+    {
+      "source_id": "scope_788",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $145."
+    },
+    {
+      "source_id": "outcome-report_3201",
+      "detail": "Northeast qualifying outcome report for ad_113 (reported 2025-11-30)"
+    },
+    {
+      "source_id": "secondary-report_1591",
+      "detail": "post_publish_verification_failure_rate was 40 of 620 over 3 days."
+    },
+    {
+      "source_id": "delivery_1522",
+      "detail": "ad_113 ran in Northeast on 2025-11-26 and spent $1207.7."
+    },
+    {
+      "source_id": "outcome-report_3203",
+      "detail": "Northeast qualifying outcome report for ad_114 (reported 2025-11-30)"
+    },
+    {
+      "source_id": "secondary-report_1592",
+      "detail": "post_publish_verification_failure_rate was 72 of 945 over 3 days."
+    },
+    {
+      "source_id": "delivery_1523",
+      "detail": "ad_114 ran in Northeast on 2025-11-26 and spent $1207.7."
+    },
+    {
+      "source_id": "outcome-report_3205",
+      "detail": "Northeast qualifying outcome report for ad_113 (reported 2025-11-30)"
+    },
+    {
+      "source_id": "secondary-report_1593",
+      "detail": "post_publish_verification_failure_rate was 70 of 890 over 3 days."
+    },
+    {
+      "source_id": "delivery_1524",
+      "detail": "ad_113 ran in Northeast on 2025-11-26 and spent $1207.7."
+    },
+    {
+      "source_id": "outcome-report_3207",
+      "detail": "Northeast qualifying outcome report for ad_114 (reported 2025-11-30)"
+    },
+    {
+      "source_id": "secondary-report_1594",
+      "detail": "post_publish_verification_failure_rate was 30 of 450 over 3 days."
+    },
+    {
+      "source_id": "delivery_1525",
+      "detail": "ad_114 ran in Northeast on 2025-11-26 and spent $1207.7."
+    },
+    {
+      "source_id": "outcome-report_3209",
+      "detail": "West Coast qualifying outcome report for ad_113 (reported 2025-11-30)"
+    },
+    {
+      "source_id": "secondary-report_1595",
+      "detail": "post_publish_verification_failure_rate was 120 of 1460 over 3 days."
+    },
+    {
+      "source_id": "delivery_1526",
+      "detail": "ad_113 ran in scope_789 on 2025-11-26 and spent $3220.4."
+    },
+    {
+      "source_id": "outcome-report_3211",
+      "detail": "West Coast qualifying outcome report for ad_114 (reported 2025-11-30)"
+    },
+    {
+      "source_id": "secondary-report_1596",
+      "detail": "post_publish_verification_failure_rate was 20 of 340 over 3 days."
+    },
+    {
+      "source_id": "delivery_1527",
+      "detail": "ad_114 ran in scope_789 on 2025-11-26 and spent $2281.1."
+    }
+  ],
+  "rationale": "Allocate $145 to ad_114 in scope_788 (unallocated: $0) based on confirmed evidence as of 2026-02-07, optimizing cost_per_outcome while keeping post_publish_verification_failure_rate <= 10.0%."
+}

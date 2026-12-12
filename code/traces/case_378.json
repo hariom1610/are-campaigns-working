@@ -1,0 +1,159 @@
+{
+  "case_id": "case_378",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "paid_pickup_cancellation_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_175",
+      "scope": {
+        "scope_id": "scope_215"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_215"
+      },
+      "spend_usd": 637.14,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_175",
+      "scope": {
+        "scope_id": "scope_215"
+      },
+      "spend_usd": 637.14,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.93,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_175",
+      "element": "copy and visual hook",
+      "reference": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu te",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (The opening scene presents a stylized advertisement for CHAGEE's Tiramisu milk tea, featuring two polaroid-style photos set against a light background with handwritten notes describing its ingredients. The key visual highlights a cup of Da Hong Pao tea with a silky cap, cocoa dusting, and a tiramisu base, complemented by text at the bottom that reads \"tearamisu Da Hong Pao Milk tea with Cap.\").",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_175"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_378",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The ad has no CTA label. Added an opening line to the existing ad copy."
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-"
+      ],
+      "finding": "arm_01 (ad_102, delivery_657): $637.14 spend, 78 outcomes (CPO $8.17), paid_pickup_cancellation_rate 6.6% (35/530, PASS); arm_02 (ad_175, delivery_658): $637.14 spend, 162 outcomes (CPO $3.93), paid_pickup_cancellation_rate 7.41% (40/540, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_378",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-07-25, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_215",
+      "detail": "Eligible placement in Los Angeles (instagram_feed). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_1370",
+      "detail": "Los Angeles qualifying outcome report for ad_102 (reported 2026-07-15)"
+    },
+    {
+      "source_id": "secondary-report_752",
+      "detail": "paid_pickup_cancellation_rate was 35 of 530 over 3 days."
+    },
+    {
+      "source_id": "delivery_657",
+      "detail": "ad_102 ran in Los Angeles on 2026-07-12 and spent $637.14."
+    },
+    {
+      "source_id": "outcome-report_1372",
+      "detail": "Los Angeles qualifying outcome report for ad_175 (reported 2026-07-15)"
+    },
+    {
+      "source_id": "secondary-report_753",
+      "detail": "paid_pickup_cancellation_rate was 40 of 540 over 3 days."
+    },
+    {
+      "source_id": "delivery_658",
+      "detail": "ad_175 ran in Los Angeles on 2026-07-12 and spent $637.14."
+    },
+    {
+      "source_id": "outcome-report_1374",
+      "detail": "Orange County qualifying outcome report for ad_101 (reported 2026-07-15)"
+    },
+    {
+      "source_id": "secondary-report_754",
+      "detail": "paid_pickup_cancellation_rate was 42 of 606 over 3 days."
+    },
+    {
+      "source_id": "delivery_659",
+      "detail": "ad_101 ran in scope_216 on 2026-07-12 and spent $541.56."
+    },
+    {
+      "source_id": "ab-test_378",
+      "detail": "Completed comparison ab-test_378 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_175",
+      "detail": "Creative copy/CTA and media for ad_175."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_175 in scope_215 (unallocated: $0) based on confirmed evidence as of 2026-07-25, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."
+}

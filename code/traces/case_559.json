@@ -1,0 +1,118 @@
+{
+  "case_id": "case_559",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "budget_usd": 125.0,
+  "objective": "net_value",
+  "secondary_metric": "late_gift_delivery_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_622"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_622"
+      },
+      "spend_usd": 115.06,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "net_value",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_622"
+      },
+      "spend_usd": 115.06,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "net_value",
+        "value": 222.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_559",
+      "detail": "Objective net_value, budget $125.0, cutoff 2026-12-16, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_622",
+      "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_2651",
+      "detail": "Northeast qualifying outcome report for ad_50 (reported 2026-12-13)"
+    },
+    {
+      "source_id": "secondary-report_1331",
+      "detail": "late_gift_delivery_rate was 6 of 99 over 3 days."
+    },
+    {
+      "source_id": "delivery_1262",
+      "detail": "ad_50 ran in Northeast on 2026-12-05 and spent $115.06."
+    },
+    {
+      "source_id": "outcome-report_2650",
+      "detail": "Northeast qualifying outcome report for ad_51 (reported 2026-12-12)"
+    },
+    {
+      "source_id": "secondary-report_1332",
+      "detail": "late_gift_delivery_rate was 5 of 88 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_121",
+      "detail": "Current approved ceiling for this delivery line."
+    },
+    {
+      "source_id": "delivery_1263",
+      "detail": "ad_51 ran in Northeast on 2026-12-05 and spent $115.06."
+    }
+  ],
+  "rationale": "Allocate $62 to ad_51 in scope_622 (unallocated: $63) based on confirmed evidence as of 2026-12-16, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."
+}

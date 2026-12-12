@@ -1,0 +1,143 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "invalid_campaign_code_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1296"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1296"
+      },
+      "spend_usd": 488.52,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1297"
+      },
+      "spend_usd": 488.52,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_71",
+      "element": "copy and visual hook",
+      "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The ad image features an Amul ice cream parlour storefront with a modern interior, featuring seating areas and promotional graphics on the walls. The overlay text reads, \"YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU\" along with the parlour's location details in Maharashtra.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_71"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_452",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-21, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1296",
+      "detail": "Eligible placement in Nashik (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "scope_1297",
+      "detail": "Eligible placement in Parbhani (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_4747",
+      "detail": "Nashik qualifying outcome report for ad_71 (reported 2026-03-01)"
+    },
+    {
+      "source_id": "secondary-report_2284",
+      "detail": "invalid_campaign_code_rate was 24 of 312 over 3 days."
+    },
+    {
+      "source_id": "delivery_2259",
+      "detail": "ad_71 ran in Nashik on 2026-02-26 and spent $488.52."
+    },
+    {
+      "source_id": "outcome-report_4749",
+      "detail": "Parbhani qualifying outcome report for ad_72 (reported 2026-03-01)"
+    },
+    {
+      "source_id": "secondary-report_2285",
+      "detail": "invalid_campaign_code_rate was 24 of 300 over 3 days."
+    },
+    {
+      "source_id": "delivery_2260",
+      "detail": "ad_72 ran in Parbhani on 2026-02-26 and spent $488.52."
+    },
+    {
+      "source_id": "outcome-report_4751",
+      "detail": "Nashik qualifying outcome report for ad_73 (reported 2026-02-15)"
+    },
+    {
+      "source_id": "secondary-report_2286",
+      "detail": "invalid_campaign_code_rate was 54 of 756 over 3 days."
+    },
+    {
+      "source_id": "delivery_2261",
+      "detail": "ad_73 ran in scope_1298 on 2026-02-12 and spent $565.98."
+    },
+    {
+      "source_id": "ad_71",
+      "detail": "Creative copy/CTA and media for ad_71."
+    }
+  ],
+  "rationale": "Allocate $150 to ad_71 in scope_1296 (unallocated: $0) based on confirmed evidence as of 2026-05-21, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."
+}

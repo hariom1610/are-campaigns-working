@@ -1,0 +1,139 @@
+{
+  "case_id": "case_151",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "budget_usd": 155.0,
+  "objective": "net_value",
+  "secondary_metric": "coastal_collection_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_394"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_394"
+      },
+      "spend_usd": 541.24,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 4162.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_394"
+      },
+      "spend_usd": 541.24,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "net_value",
+        "value": 2692.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_124",
+      "element": "copy and visual hook",
+      "reference": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coa",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Check availability' and visual (The opening scene features a stack of Bose QuietComfort headphones and various earbuds against a bright blue background. The video showcases the limited-edition Coastal Collection, featuring the QuietComfort Headphones (2nd Gen) in a light blue colorway, paired with a model wearing them in a matching denim outfit.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_124"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_151",
+      "detail": "Objective net_value, budget $155.0, cutoff 2026-06-21, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_394",
+      "detail": "Eligible placement in New York (instagram_feed). Spend cap $155."
+    },
+    {
+      "source_id": "outcome-report_1859",
+      "detail": "New York qualifying outcome report for ad_123 (reported 2026-06-15)"
+    },
+    {
+      "source_id": "secondary-report_983",
+      "detail": "coastal_collection_return_rate was 36 of 400 over 7 days."
+    },
+    {
+      "source_id": "delivery_914",
+      "detail": "ad_123 ran in New York on 2026-06-07 and spent $541.24."
+    },
+    {
+      "source_id": "outcome-report_1861",
+      "detail": "New York qualifying outcome report for ad_124 (reported 2026-06-15)"
+    },
+    {
+      "source_id": "secondary-report_984",
+      "detail": "coastal_collection_return_rate was 18 of 300 over 7 days."
+    },
+    {
+      "source_id": "delivery_915",
+      "detail": "ad_124 ran in New York on 2026-06-07 and spent $541.24."
+    },
+    {
+      "source_id": "outcome-report_1863",
+      "detail": "Massachusetts qualifying outcome report for ad_123 (reported 2026-06-03)"
+    },
+    {
+      "source_id": "secondary-report_985",
+      "detail": "coastal_collection_return_rate was 42 of 600 over 7 days."
+    },
+    {
+      "source_id": "delivery_916",
+      "detail": "ad_123 ran in scope_395 on 2026-05-26 and spent $676.55."
+    },
+    {
+      "source_id": "ad_124",
+      "detail": "Creative copy/CTA and media for ad_124."
+    }
+  ],
+  "rationale": "Allocate $155 to ad_124 in scope_394 (unallocated: $0) based on confirmed evidence as of 2026-06-21. This maximizes net_value while ensuring coastal_collection_return_rate remains at or below 8.0%."
+}

@@ -1,0 +1,201 @@
+{
+  "case_id": "case_556",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "budget_usd": 145.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "number_transfer_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1015"
+      },
+      "allocation_usd": 72
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1016"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 38,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1015"
+      },
+      "spend_usd": 369.32,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1015"
+      },
+      "spend_usd": 369.32,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1016"
+      },
+      "spend_usd": 392.44,
+      "qualifying_outcomes": 52,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_28",
+      "element": "copy and visual hook",
+      "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features several hands holding colorful smartphones against a bright blue background to advertise AT&T unlimited plans starting at $25 per month per line for four lines. The on-screen text highlights the pricing offer, promotional details, and fine print regarding network speeds and taxes.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_28"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps number_transfer_failure_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_556",
+      "detail": "Objective cost_per_outcome, budget $145.0, cutoff 2026-03-12, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1015",
+      "detail": "Eligible placement in Dallas–Fort Worth (instagram_feed). Spend cap $72."
+    },
+    {
+      "source_id": "scope_1016",
+      "detail": "Eligible placement in Houston (instagram_feed). Spend cap $35."
+    },
+    {
+      "source_id": "outcome-report_3912",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_28 (reported 2025-05-26)"
+    },
+    {
+      "source_id": "secondary-report_1930",
+      "detail": "number_transfer_failure_rate was 20 of 248 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_426",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1861",
+      "detail": "ad_28 ran in Dallas–Fort Worth on 2025-05-18 and spent $369.32."
+    },
+    {
+      "source_id": "outcome-report_3914",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_29 (reported 2025-05-26)"
+    },
+    {
+      "source_id": "secondary-report_1931",
+      "detail": "number_transfer_failure_rate was 12 of 141 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_427",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1862",
+      "detail": "ad_29 ran in Dallas–Fort Worth on 2025-05-18 and spent $369.32."
+    },
+    {
+      "source_id": "outcome-report_3916",
+      "detail": "Houston qualifying outcome report for ad_29 (reported 2025-05-26)"
+    },
+    {
+      "source_id": "secondary-report_1932",
+      "detail": "number_transfer_failure_rate was 9 of 153 over 3 days."
+    },
+    {
+      "source_id": "delivery_1863",
+      "detail": "ad_29 ran in Houston on 2025-05-18 and spent $392.44."
+    },
+    {
+      "source_id": "ad_28",
+      "detail": "Creative copy/CTA and media for ad_28."
+    }
+  ],
+  "rationale": "Allocate $72 to ad_28 in scope_1015, $35 to ad_29 in scope_1016 (unallocated: $38) based on confirmed evidence as of 2026-03-12, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."
+}

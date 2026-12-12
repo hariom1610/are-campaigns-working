@@ -1,0 +1,200 @@
+{
+  "case_id": "case_446",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "budget_usd": 176.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "paid_pickup_cancellation_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": 27.0,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_323"
+      },
+      "allocation_usd": 51
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_324"
+      },
+      "allocation_usd": 71
+    }
+  ],
+  "unallocated_budget_usd": 54,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_323"
+      },
+      "spend_usd": 106.0,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 10.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_323"
+      },
+      "spend_usd": 106.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_324"
+      },
+      "spend_usd": 106.0,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_102",
+      "element": "copy and visual hook",
+      "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (The opening scene presents a stylized advertisement for CHAGEE's Tiramisu milk tea, featuring two polaroid-style photos set against a light background with handwritten notes describing its ingredients. The key visual highlights a cup of Da Hong Pao tea with a silky cap, cocoa dusting, and a tiramisu base, complemented by text at the bottom that reads \"tearamisu Da Hong Pao Milk tea with Cap.\").",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_102"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps paid_pickup_cancellation_rate <= 8.0% after both arms settle.",
+      "estimated_cost_usd": 54,
+      "available_for_test_usd": 54,
+      "fits_budget": true
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_446",
+      "detail": "Objective cost_per_outcome, budget $176.0, cutoff 2026-07-22, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_323",
+      "detail": "Eligible placement in Los Angeles (facebook_feed). Spend cap $86."
+    },
+    {
+      "source_id": "scope_324",
+      "detail": "Eligible placement in Orange County (facebook_feed). Spend cap $71."
+    },
+    {
+      "source_id": "outcome-report_1611",
+      "detail": "Los Angeles qualifying outcome report for ad_101 (reported 2026-07-14)"
+    },
+    {
+      "source_id": "secondary-report_875",
+      "detail": "paid_pickup_cancellation_rate was 6 of 56 over 3 days."
+    },
+    {
+      "source_id": "delivery_806",
+      "detail": "ad_101 ran in Los Angeles on 2026-07-11 and spent $106.0."
+    },
+    {
+      "source_id": "outcome-report_1607",
+      "detail": "Los Angeles qualifying outcome report for ad_102 (reported 2026-07-14)"
+    },
+    {
+      "source_id": "secondary-report_873",
+      "detail": "paid_pickup_cancellation_rate was 2 of 48 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_64",
+      "detail": "Signed placement clearance for the current rollout."
+    },
+    {
+      "source_id": "delivery_804",
+      "detail": "ad_102 ran in Los Angeles on 2026-07-11 and spent $106.0."
+    },
+    {
+      "source_id": "outcome-report_1609",
+      "detail": "Orange County qualifying outcome report for ad_101 (reported 2026-07-14)"
+    },
+    {
+      "source_id": "secondary-report_874",
+      "detail": "paid_pickup_cancellation_rate was 3 of 45 over 3 days."
+    },
+    {
+      "source_id": "delivery_805",
+      "detail": "ad_101 ran in Orange County on 2026-07-11 and spent $106.0."
+    },
+    {
+      "source_id": "ad_102",
+      "detail": "Creative copy/CTA and media for ad_102."
+    }
+  ],
+  "rationale": "Allocate $51 to ad_102 in scope_323, $71 to ad_101 in scope_324 (unallocated: $54) based on confirmed evidence as of 2026-07-22, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%. Proposed test costs $54 vs $54 available (fits_budget=True)."
+}

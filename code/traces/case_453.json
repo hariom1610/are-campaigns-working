@@ -1,0 +1,139 @@
+{
+  "case_id": "case_453",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "seven_day_uninstall_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_558"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_558"
+      },
+      "spend_usd": 652.8,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.89,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_558"
+      },
+      "spend_usd": 652.8,
+      "qualifying_outcomes": 128,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_98",
+      "element": "copy and visual hook",
+      "reference": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Install Now' and visual (The scene features a woman in a black-and-white PUMA track jacket leaning on a white studio pedestal while holding a smartphone under bright purple lighting. There is no on-screen text aside from a white PUMA logo in the top-right corner, which pairs with the ad copy and \"Install Now\" CTA to promote exclusive drops and offers on the PUMA App.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_98"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_453",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-10-18, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_558",
+      "detail": "Eligible placement in Colorado (google_display). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_2431",
+      "detail": "Colorado qualifying outcome report for ad_97 (reported 2026-06-19)"
+    },
+    {
+      "source_id": "secondary-report_1232",
+      "detail": "seven_day_uninstall_rate was 66 of 600 over 7 days."
+    },
+    {
+      "source_id": "delivery_1163",
+      "detail": "ad_97 ran in Colorado on 2026-06-15 and spent $652.8."
+    },
+    {
+      "source_id": "outcome-report_2433",
+      "detail": "Colorado qualifying outcome report for ad_98 (reported 2026-06-19)"
+    },
+    {
+      "source_id": "secondary-report_1233",
+      "detail": "seven_day_uninstall_rate was 46 of 575 over 7 days."
+    },
+    {
+      "source_id": "delivery_1164",
+      "detail": "ad_98 ran in Colorado on 2026-06-15 and spent $652.8."
+    },
+    {
+      "source_id": "outcome-report_2435",
+      "detail": "Texas qualifying outcome report for ad_97 (reported 2026-06-07)"
+    },
+    {
+      "source_id": "secondary-report_1234",
+      "detail": "seven_day_uninstall_rate was 54 of 600 over 7 days."
+    },
+    {
+      "source_id": "delivery_1165",
+      "detail": "ad_97 ran in scope_559 on 2026-06-03 and spent $816.0."
+    },
+    {
+      "source_id": "ad_98",
+      "detail": "Creative copy/CTA and media for ad_98."
+    }
+  ],
+  "rationale": "Allocate $130 to ad_98 in scope_558 (unallocated: $0) based on confirmed evidence as of 2026-10-18, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+}

@@ -1,0 +1,126 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "budget_usd": 125.0,
+  "objective": "net_value",
+  "secondary_metric": "eligible_air_monarch_iv_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": true,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [],
+  "unallocated_budget_usd": 125,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "spend_usd": 1480.87,
+      "qualifying_outcomes": 221,
+      "primary": {
+        "name": "net_value",
+        "value": -161.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "spend_usd": 1480.87,
+      "qualifying_outcomes": 289,
+      "primary": {
+        "name": "net_value",
+        "value": -173.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_145",
+      "detail": "Objective net_value, budget $125.0, cutoff 2026-09-25, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_389",
+      "detail": "Eligible placement in California (google_display). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_1844",
+      "detail": "California qualifying outcome report for ad_92 (reported 2026-05-24)"
+    },
+    {
+      "source_id": "secondary-report_975",
+      "detail": "eligible_air_monarch_iv_return_rate was 102 of 1428 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_749",
+      "detail": "Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+    },
+    {
+      "source_id": "delivery_906",
+      "detail": "ad_92 ran in California on 2026-05-14 and spent $1480.87."
+    },
+    {
+      "source_id": "outcome-report_1843",
+      "detail": "California qualifying outcome report for ad_93 (reported 2026-05-22)"
+    },
+    {
+      "source_id": "secondary-report_976",
+      "detail": "eligible_air_monarch_iv_return_rate was 119 of 1700 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_751",
+      "detail": "Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+    },
+    {
+      "source_id": "delivery_907",
+      "detail": "ad_93 ran in California on 2026-05-14 and spent $1480.87."
+    },
+    {
+      "source_id": "outcome-report_1846",
+      "detail": "São Paulo qualifying outcome report for ad_92 (reported 2026-05-22)"
+    },
+    {
+      "source_id": "secondary-report_977",
+      "detail": "eligible_air_monarch_iv_return_rate was 170 of 2227 over 7 days."
+    },
+    {
+      "source_id": "delivery_908",
+      "detail": "ad_92 ran in scope_390 on 2026-05-14 and spent $1480.87."
+    }
+  ],
+  "rationale": "Leave all $125.0 unallocated as of 2026-09-25: no eligible placement has confirmed positive performance within the eligible_air_monarch_iv_return_rate <= 10.0% limit."
+}

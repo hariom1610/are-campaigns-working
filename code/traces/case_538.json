@@ -1,0 +1,212 @@
+{
+  "case_id": "case_538",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "rejected_eligible_area_claim_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_999"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_998"
+      },
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 136,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.93,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_998"
+      },
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_999"
+      },
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_999"
+      },
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 3.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_538",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-12-12, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_998",
+      "detail": "Eligible placement in Greater London (facebook_feed). Spend cap $0."
+    },
+    {
+      "source_id": "scope_999",
+      "detail": "Eligible placement in Greater London (facebook_feed). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_3851",
+      "detail": "Greater London qualifying outcome report for ad_21 (reported 2026-11-27)"
+    },
+    {
+      "source_id": "secondary-report_1901",
+      "detail": "rejected_eligible_area_claim_rate was 27 of 549 over 3 days."
+    },
+    {
+      "source_id": "delivery_1832",
+      "detail": "ad_21 ran in Greater London on 2026-11-24 and spent $533.84."
+    },
+    {
+      "source_id": "outcome-report_3853",
+      "detail": "Greater London qualifying outcome report for ad_23 (reported 2026-11-27)"
+    },
+    {
+      "source_id": "secondary-report_1902",
+      "detail": "rejected_eligible_area_claim_rate was 8 of 232 over 3 days."
+    },
+    {
+      "source_id": "delivery_1833",
+      "detail": "ad_23 ran in Greater London on 2026-11-24 and spent $533.84."
+    },
+    {
+      "source_id": "outcome-report_3855",
+      "detail": "Greater London qualifying outcome report for ad_21 (reported 2026-11-27)"
+    },
+    {
+      "source_id": "secondary-report_1903",
+      "detail": "rejected_eligible_area_claim_rate was 40 of 712 over 3 days."
+    },
+    {
+      "source_id": "delivery_1834",
+      "detail": "ad_21 ran in Greater London on 2026-11-24 and spent $533.84."
+    },
+    {
+      "source_id": "outcome-report_3857",
+      "detail": "Greater London qualifying outcome report for ad_23 (reported 2026-11-27)"
+    },
+    {
+      "source_id": "secondary-report_1904",
+      "detail": "rejected_eligible_area_claim_rate was 16 of 456 over 3 days."
+    },
+    {
+      "source_id": "delivery_1835",
+      "detail": "ad_23 ran in Greater London on 2026-11-24 and spent $533.84."
+    },
+    {
+      "source_id": "outcome-report_3859",
+      "detail": "West Midlands qualifying outcome report for ad_21 (reported 2026-11-27)"
+    },
+    {
+      "source_id": "secondary-report_1905",
+      "detail": "rejected_eligible_area_claim_rate was 24 of 512 over 3 days."
+    },
+    {
+      "source_id": "delivery_1836",
+      "detail": "ad_21 ran in scope_1000 on 2026-11-24 and spent $1423.6."
+    },
+    {
+      "source_id": "outcome-report_3861",
+      "detail": "West Midlands qualifying outcome report for ad_23 (reported 2026-11-27)"
+    },
+    {
+      "source_id": "secondary-report_1906",
+      "detail": "rejected_eligible_area_claim_rate was 32 of 640 over 3 days."
+    },
+    {
+      "source_id": "delivery_1837",
+      "detail": "ad_23 ran in scope_1000 on 2026-11-24 and spent $1008.32."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_23 in scope_999 (unallocated: $0) based on confirmed evidence as of 2026-12-12, optimizing cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0%."
+}

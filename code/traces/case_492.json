@@ -1,0 +1,126 @@
+{
+  "case_id": "case_492",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "budget_usd": 155.0,
+  "objective": "net_value",
+  "secondary_metric": "coastal_collection_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_967"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_966"
+      },
+      "spend_usd": 943.32,
+      "qualifying_outcomes": 276,
+      "primary": {
+        "name": "net_value",
+        "value": 10648.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_967"
+      },
+      "spend_usd": 943.32,
+      "qualifying_outcomes": 204,
+      "primary": {
+        "name": "net_value",
+        "value": 7624.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_492",
+      "detail": "Objective net_value, budget $155.0, cutoff 2026-06-18, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_966",
+      "detail": "Eligible placement in New York (instagram_stories). Spend cap $155."
+    },
+    {
+      "source_id": "scope_967",
+      "detail": "Eligible placement in Massachusetts (instagram_stories). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_3754",
+      "detail": "New York qualifying outcome report for ad_123 (reported 2026-06-14)"
+    },
+    {
+      "source_id": "secondary-report_1856",
+      "detail": "coastal_collection_return_rate was 24 of 504 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_387",
+      "detail": "Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred."
+    },
+    {
+      "source_id": "delivery_1787",
+      "detail": "ad_123 ran in New York on 2026-06-06 and spent $943.32."
+    },
+    {
+      "source_id": "outcome-report_3756",
+      "detail": "Massachusetts qualifying outcome report for ad_124 (reported 2026-06-14)"
+    },
+    {
+      "source_id": "secondary-report_1857",
+      "detail": "coastal_collection_return_rate was 12 of 276 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_389",
+      "detail": "Approved local backup capacity."
+    },
+    {
+      "source_id": "delivery_1788",
+      "detail": "ad_124 ran in Massachusetts on 2026-06-06 and spent $943.32."
+    }
+  ],
+  "rationale": "Allocate $77 to ad_124 in scope_967 (unallocated: $78) based on confirmed evidence as of 2026-06-18, optimizing net_value while keeping coastal_collection_return_rate <= 8.0%."
+}

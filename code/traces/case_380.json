@@ -1,0 +1,122 @@
+{
+  "case_id": "case_380",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "approved_poster_share_of_qr_entries",
+  "secondary_operator": ">=",
+  "secondary_limit_pct": 85.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "spend_usd": 538.79,
+      "qualifying_outcomes": 56,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 88.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 85.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "spend_usd": 538.79,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 81.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 85.0,
+        "meets_limit": false
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_380",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-12-11, limit >= 85.0%."
+    },
+    {
+      "source_id": "scope_521",
+      "detail": "Eligible placement in Greater London (youtube_in_feed). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_2306",
+      "detail": "Greater London qualifying outcome report for ad_21 (reported 2026-12-05)"
+    },
+    {
+      "source_id": "secondary-report_2513",
+      "detail": "approved_poster_share_of_qr_entries was 106 of 120 over 7 days."
+    },
+    {
+      "source_id": "delivery_1107",
+      "detail": "ad_21 ran in Greater London on 2026-11-25 and spent $538.79."
+    },
+    {
+      "source_id": "outcome-report_2305",
+      "detail": "Greater London qualifying outcome report for ad_23 (reported 2026-11-28)"
+    },
+    {
+      "source_id": "secondary-report_2514",
+      "detail": "approved_poster_share_of_qr_entries was 98 of 120 over 7 days."
+    },
+    {
+      "source_id": "delivery_1108",
+      "detail": "ad_23 ran in Greater London on 2026-11-25 and spent $538.79."
+    },
+    {
+      "source_id": "outcome-report_2308",
+      "detail": "Dublin qualifying outcome report for ad_21 (reported 2026-11-28)"
+    },
+    {
+      "source_id": "delivery_1109",
+      "detail": "ad_21 ran in scope_522 on 2026-11-25 and spent $538.79."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_21 in scope_521 (unallocated: $0) based on confirmed evidence as of 2026-12-11, optimizing cost_per_outcome while keeping approved_poster_share_of_qr_entries >= 85.0%."
+}

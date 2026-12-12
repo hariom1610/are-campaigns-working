@@ -1,0 +1,158 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "budget_usd": 120.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "first_sandbox_publish_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "spend_usd": 615.9,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_184",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "spend_usd": 615.9,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_58",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "The incumbent retains the original first sentence."
+      ],
+      "held_fixed": [
+        "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+      ],
+      "finding": "arm_01 (ad_131, delivery_697): $615.9 spend, 55 outcomes (CPO $11.2), first_sandbox_publish_failure_rate 8.89% (28/315, PASS); arm_02 (ad_184, delivery_698+delivery_699): $615.9 spend, None outcomes (CPO pending/N/A), first_sandbox_publish_failure_rate 8.77% (50/570, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_58",
+      "detail": "Objective cost_per_outcome, budget $120.0, cutoff 2026-08-28, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_241",
+      "detail": "Eligible placement in Texas (linkedin_feed). Spend cap $120."
+    },
+    {
+      "source_id": "outcome-report_1450",
+      "detail": "Texas qualifying outcome report for ad_131 (reported 2026-05-29)"
+    },
+    {
+      "source_id": "secondary-report_795",
+      "detail": "first_sandbox_publish_failure_rate was 28 of 315 over 3 days."
+    },
+    {
+      "source_id": "delivery_697",
+      "detail": "ad_131 ran in Texas on 2026-05-25 and spent $615.9."
+    },
+    {
+      "source_id": "outcome-report_5213",
+      "detail": "Texas qualifying outcome report for ad_184 (reported 2026-08-28)"
+    },
+    {
+      "source_id": "outcome-report_5215",
+      "detail": "Texas qualifying outcome report for ad_184 (reported 2026-08-28)"
+    },
+    {
+      "source_id": "secondary-report_796",
+      "detail": "first_sandbox_publish_failure_rate was 30 of 355 over 3 days."
+    },
+    {
+      "source_id": "secondary-report_797",
+      "detail": "first_sandbox_publish_failure_rate was 20 of 215 over 3 days."
+    },
+    {
+      "source_id": "delivery_698",
+      "detail": "ad_184 ran in Texas on 2026-05-25 and spent $369.55."
+    },
+    {
+      "source_id": "delivery_699",
+      "detail": "ad_184 ran in Texas on 2026-05-25 and spent $246.35."
+    },
+    {
+      "source_id": "outcome-report_1456",
+      "detail": "New York qualifying outcome report for ad_132 (reported 2026-05-29)"
+    },
+    {
+      "source_id": "secondary-report_798",
+      "detail": "first_sandbox_publish_failure_rate was 35 of 410 over 3 days."
+    },
+    {
+      "source_id": "delivery_700",
+      "detail": "ad_132 ran in scope_242 on 2026-05-25 and spent $523.5."
+    },
+    {
+      "source_id": "ab-test_58",
+      "detail": "Completed comparison ab-test_58 across arm_01,arm_02."
+    }
+  ],
+  "rationale": "Allocate $120 to ad_131 in scope_241 (unallocated: $0) based on confirmed evidence as of 2026-08-28, optimizing cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%."
+}

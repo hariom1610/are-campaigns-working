@@ -1,0 +1,126 @@
+{
+  "case_id": "case_335",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_case_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_853"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 75,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_852"
+      },
+      "spend_usd": 530.74,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 5.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_853"
+      },
+      "spend_usd": 530.74,
+      "qualifying_outcomes": 77,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.89,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_335",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-14, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_852",
+      "detail": "Eligible placement in Mumbai (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "scope_853",
+      "detail": "Eligible placement in Delhi NCR (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_3406",
+      "detail": "Mumbai qualifying outcome report for ad_33 (reported 2026-02-28)"
+    },
+    {
+      "source_id": "secondary-report_1688",
+      "detail": "eligible_case_return_rate was 14 of 245 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_283",
+      "detail": "Updated operations approval for compatible case models in serviceable pin codes. Availability is local and cannot be transferred."
+    },
+    {
+      "source_id": "delivery_1619",
+      "detail": "ad_33 ran in Mumbai on 2026-02-21 and spent $530.74."
+    },
+    {
+      "source_id": "outcome-report_3408",
+      "detail": "Delhi NCR qualifying outcome report for ad_34 (reported 2026-02-28)"
+    },
+    {
+      "source_id": "secondary-report_1689",
+      "detail": "eligible_case_return_rate was 35 of 490 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_285",
+      "detail": "Approved local backup capacity."
+    },
+    {
+      "source_id": "delivery_1620",
+      "detail": "ad_34 ran in Delhi NCR on 2026-02-21 and spent $530.74."
+    }
+  ],
+  "rationale": "Allocate $75 to ad_34 in scope_853 (unallocated: $75) based on confirmed evidence as of 2026-05-14, optimizing cost_per_outcome while keeping eligible_case_return_rate <= 10.0%."
+}

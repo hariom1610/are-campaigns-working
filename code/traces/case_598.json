@@ -1,0 +1,200 @@
+{
+  "case_id": "case_598",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "budget_usd": 207.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_case_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": 20.0,
+    "test_setup_fee_usd": 16.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_303"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_304"
+      },
+      "allocation_usd": 82
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_303"
+      },
+      "spend_usd": 100.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_303"
+      },
+      "spend_usd": 100.0,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 12.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_304"
+      },
+      "spend_usd": 100.0,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 6.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_33",
+      "element": "copy and visual hook",
+      "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (stack leatherette fit and finish 2566306807184176).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_33"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_case_return_rate <= 10.0% after both arms settle.",
+      "estimated_cost_usd": 56,
+      "available_for_test_usd": 65,
+      "fits_budget": true
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_598",
+      "detail": "Objective cost_per_outcome, budget $207.0, cutoff 2026-05-13, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_303",
+      "detail": "Eligible placement in Mumbai (facebook_feed). Spend cap $106."
+    },
+    {
+      "source_id": "scope_304",
+      "detail": "Eligible placement in Delhi NCR (facebook_feed). Spend cap $82."
+    },
+    {
+      "source_id": "outcome-report_1547",
+      "detail": "Mumbai qualifying outcome report for ad_33 (reported 2026-05-09)"
+    },
+    {
+      "source_id": "secondary-report_843",
+      "detail": "eligible_case_return_rate was 3 of 47 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_34",
+      "detail": "Signed placement clearance for the current rollout."
+    },
+    {
+      "source_id": "delivery_774",
+      "detail": "ad_33 ran in Mumbai on 2026-05-02 and spent $100.0."
+    },
+    {
+      "source_id": "outcome-report_1551",
+      "detail": "Mumbai qualifying outcome report for ad_34 (reported 2026-05-09)"
+    },
+    {
+      "source_id": "secondary-report_845",
+      "detail": "eligible_case_return_rate was 7 of 55 over 7 days."
+    },
+    {
+      "source_id": "delivery_776",
+      "detail": "ad_34 ran in Mumbai on 2026-05-02 and spent $100.0."
+    },
+    {
+      "source_id": "outcome-report_1549",
+      "detail": "Delhi NCR qualifying outcome report for ad_34 (reported 2026-05-09)"
+    },
+    {
+      "source_id": "secondary-report_844",
+      "detail": "eligible_case_return_rate was 3 of 44 over 7 days."
+    },
+    {
+      "source_id": "delivery_775",
+      "detail": "ad_34 ran in Delhi NCR on 2026-05-02 and spent $100.0."
+    },
+    {
+      "source_id": "ad_33",
+      "detail": "Creative copy/CTA and media for ad_33."
+    }
+  ],
+  "rationale": "Allocate $60 to ad_33 in scope_303, $82 to ad_34 in scope_304 (unallocated: $65) based on confirmed evidence as of 2026-05-13, optimizing cost_per_outcome while keeping eligible_case_return_rate <= 10.0%. Proposed test costs $56 vs $65 available (fits_budget=True)."
+}

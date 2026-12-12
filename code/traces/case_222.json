@@ -1,0 +1,178 @@
+{
+  "case_id": "case_222",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "budget_usd": 125.0,
+  "objective": "net_value",
+  "secondary_metric": "late_gift_delivery_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_171"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_159",
+      "scope": {
+        "scope_id": "scope_171"
+      },
+      "spend_usd": 742.62,
+      "qualifying_outcomes": 138,
+      "primary": {
+        "name": "net_value",
+        "value": 2845.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_171"
+      },
+      "spend_usd": 742.62,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "net_value",
+        "value": 1441.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_50",
+      "element": "copy and visual hook",
+      "reference": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and che",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (The video's opening scene shows several Calico Critters standing in front of a dollhouse, with the Calico Critters logo above them. The on-screen text identifies the product as the Red Roof Cozy Cottage Starter House.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_50"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_222",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Barnes & Noble control in Northeast. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…” The button reads “Shop now”. Arm B contains"
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026"
+      ],
+      "finding": "arm_01 (ad_50, delivery_590): $742.62 spend, 84 outcomes (CPO $8.84), late_gift_delivery_rate 7.14% (18/252, PASS); arm_02 (ad_159, delivery_591): $742.62 spend, 138 outcomes (CPO $5.38), late_gift_delivery_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves net_value and keeps late_gift_delivery_rate <= 8.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_222",
+      "detail": "Objective net_value, budget $125.0, cutoff 2026-12-19, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_171",
+      "detail": "Eligible placement in Northeast (instagram_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_1238",
+      "detail": "Northeast qualifying outcome report for ad_159 (reported 2026-12-15)"
+    },
+    {
+      "source_id": "secondary-report_682",
+      "detail": "late_gift_delivery_rate is pending. Expected 2026-12-23."
+    },
+    {
+      "source_id": "delivery_591",
+      "detail": "ad_159 ran in Northeast on 2026-12-05 and spent $742.62."
+    },
+    {
+      "source_id": "outcome-report_1236",
+      "detail": "Northeast qualifying outcome report for ad_50 (reported 2026-12-15)"
+    },
+    {
+      "source_id": "secondary-report_681",
+      "detail": "late_gift_delivery_rate was 18 of 252 over 3 days."
+    },
+    {
+      "source_id": "delivery_590",
+      "detail": "ad_50 ran in Northeast on 2026-12-05 and spent $742.62."
+    },
+    {
+      "source_id": "outcome-report_1240",
+      "detail": "Midwest qualifying outcome report for ad_51 (reported 2026-12-15)"
+    },
+    {
+      "source_id": "secondary-report_684",
+      "detail": "late_gift_delivery_rate was 36 of 516 over 3 days."
+    },
+    {
+      "source_id": "delivery_592",
+      "detail": "ad_51 ran in scope_172 on 2026-12-05 and spent $631.26."
+    },
+    {
+      "source_id": "ab-test_222",
+      "detail": "Completed comparison ab-test_222 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_50",
+      "detail": "Creative copy/CTA and media for ad_50."
+    }
+  ],
+  "rationale": "Allocate $125 to ad_50 in scope_171 (unallocated: $0) based on confirmed evidence as of 2026-12-19, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."
+}

@@ -1,0 +1,159 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "budget_usd": 120.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "failed_guide_delivery_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_158",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_158",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "spend_usd": 720.12,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "spend_usd": 720.12,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_158",
+      "element": "copy and visual hook",
+      "reference": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'See Details' and visual (The opening scene shows a woman with long braided hair examining and interacting with a server rack featuring NVIDIA DGX systems. The visual highlights the enterprise-grade AI infrastructure powered by NVIDIA and Intel technologies, accompanied by the call to action to \"Learn more.\").",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_158"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_77",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed"
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-30."
+      ],
+      "finding": "arm_01 (ad_46, delivery_584): $720.12 spend, 78 outcomes (CPO $9.23), failed_guide_delivery_rate 7.14% (36/504, PASS); arm_02 (ad_158, delivery_585): $720.12 spend, 162 outcomes (CPO $4.45), failed_guide_delivery_rate 7.14% (48/672, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_77",
+      "detail": "Objective cost_per_outcome, budget $120.0, cutoff 2026-08-22, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_167",
+      "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $120."
+    },
+    {
+      "source_id": "outcome-report_1226",
+      "detail": "Northeast qualifying outcome report for ad_158 (reported 2026-04-02)"
+    },
+    {
+      "source_id": "secondary-report_676",
+      "detail": "failed_guide_delivery_rate was 48 of 672 over 3 days."
+    },
+    {
+      "source_id": "delivery_585",
+      "detail": "ad_158 ran in Northeast on 2026-03-30 and spent $720.12."
+    },
+    {
+      "source_id": "outcome-report_1224",
+      "detail": "Northeast qualifying outcome report for ad_46 (reported 2026-04-02)"
+    },
+    {
+      "source_id": "secondary-report_675",
+      "detail": "failed_guide_delivery_rate was 36 of 504 over 3 days."
+    },
+    {
+      "source_id": "delivery_584",
+      "detail": "ad_46 ran in Northeast on 2026-03-30 and spent $720.12."
+    },
+    {
+      "source_id": "outcome-report_1228",
+      "detail": "West Coast qualifying outcome report for ad_47 (reported 2026-04-02)"
+    },
+    {
+      "source_id": "secondary-report_677",
+      "detail": "failed_guide_delivery_rate was 42 of 594 over 3 days."
+    },
+    {
+      "source_id": "delivery_586",
+      "detail": "ad_47 ran in scope_168 on 2026-03-30 and spent $612.12."
+    },
+    {
+      "source_id": "ab-test_77",
+      "detail": "Completed comparison ab-test_77 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_158",
+      "detail": "Creative copy/CTA and media for ad_158."
+    }
+  ],
+  "rationale": "Allocate $120 to ad_158 in scope_167 as of 2026-08-22 based on confirmed first deliveries after eligible ad clicks, leaving $0 unallocated. This optimizes cost_per_outcome while maintaining a failed_guide_delivery_rate of <= 8.0%."
+}

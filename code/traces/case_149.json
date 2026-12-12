@@ -1,0 +1,118 @@
+{
+  "case_id": "case_149",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "budget_usd": 120.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "first_sandbox_publish_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_393"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_393"
+      },
+      "spend_usd": 110.51,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.28,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_393"
+      },
+      "spend_usd": 110.51,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_149",
+      "detail": "Objective cost_per_outcome, budget $120.0, cutoff 2026-08-25, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_393",
+      "detail": "Eligible placement in Texas (linkedin_feed). Spend cap $120."
+    },
+    {
+      "source_id": "outcome-report_1857",
+      "detail": "Texas qualifying outcome report for ad_131 (reported 2026-08-24)"
+    },
+    {
+      "source_id": "secondary-report_981",
+      "detail": "first_sandbox_publish_failure_rate was 11 of 151 over 3 days."
+    },
+    {
+      "source_id": "delivery_912",
+      "detail": "ad_131 ran in Texas on 2026-08-14 and spent $110.51."
+    },
+    {
+      "source_id": "outcome-report_1855",
+      "detail": "Texas qualifying outcome report for ad_132 (reported 2026-08-18)"
+    },
+    {
+      "source_id": "secondary-report_982",
+      "detail": "first_sandbox_publish_failure_rate was 7 of 86 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_86",
+      "detail": "Current approved ceiling for this delivery line."
+    },
+    {
+      "source_id": "delivery_913",
+      "detail": "ad_132 ran in Texas on 2026-08-14 and spent $110.51."
+    }
+  ],
+  "rationale": "Allocate $120 to ad_131 in scope_393 (unallocated: $0) based on confirmed evidence as of 2026-08-25, optimizing cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%."
+}

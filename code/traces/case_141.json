@@ -1,0 +1,139 @@
+{
+  "case_id": "case_141",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "paid_pickup_cancellation_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_387"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_387"
+      },
+      "spend_usd": 898.7,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_387"
+      },
+      "spend_usd": 898.7,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_101",
+      "element": "copy and visual hook",
+      "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participat",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (This promotional ad from CHAGEE introduces two variations of its new tiramisu tea series, specifically featuring the \"tea'ramisu Matcha Latte\" both with and without a silky cap. The image provides a detailed breakdown of the drink's layers, pointing out the matcha tea base and tiramisu base, alongside descriptive text highlighting their earthy, creamy, and indulgent flavor profiles.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_101"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_141",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-07-26, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_387",
+      "detail": "Eligible placement in Los Angeles (facebook_feed). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_1837",
+      "detail": "Los Angeles qualifying outcome report for ad_101 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_973",
+      "detail": "paid_pickup_cancellation_rate was 45 of 750 over 3 days."
+    },
+    {
+      "source_id": "delivery_904",
+      "detail": "ad_101 ran in Los Angeles on 2026-07-08 and spent $898.7."
+    },
+    {
+      "source_id": "outcome-report_1835",
+      "detail": "Los Angeles qualifying outcome report for ad_102 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_972",
+      "detail": "paid_pickup_cancellation_rate was 45 of 500 over 3 days."
+    },
+    {
+      "source_id": "delivery_903",
+      "detail": "ad_102 ran in Los Angeles on 2026-07-08 and spent $898.7."
+    },
+    {
+      "source_id": "outcome-report_1839",
+      "detail": "Orange County qualifying outcome report for ad_102 (reported 2026-06-29)"
+    },
+    {
+      "source_id": "secondary-report_974",
+      "detail": "paid_pickup_cancellation_rate was 56 of 800 over 3 days."
+    },
+    {
+      "source_id": "delivery_905",
+      "detail": "ad_102 ran in scope_388 on 2026-06-26 and spent $1123.4."
+    },
+    {
+      "source_id": "ad_101",
+      "detail": "Creative copy/CTA and media for ad_101."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_101 in scope_387 (unallocated: $0) based on confirmed evidence as of 2026-07-26. This optimizes cost_per_outcome while keeping the paid_pickup_cancellation_rate at or below 8.0%."
+}

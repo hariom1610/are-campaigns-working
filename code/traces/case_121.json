@@ -1,0 +1,200 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "budget_usd": 184.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_air_monarch_iv_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": 27.0,
+    "test_setup_fee_usd": 6.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "allocation_usd": 52
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_320"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 62,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "spend_usd": 92.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "spend_usd": 92.0,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 13.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_320"
+      },
+      "spend_usd": 92.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 8.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_92",
+      "element": "copy and visual hook",
+      "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a clean, side-profile product shot of a white and navy blue Nike Air Monarch IV sneaker against a plain white background. The ad showcases the shoe's chunky design, signature swoosh, and \"AIR\" branding on the heel, accompanied by the copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" and a \"Shop Now\" call to action.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_92"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle.",
+      "estimated_cost_usd": 60,
+      "available_for_test_usd": 62,
+      "fits_budget": true
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_121",
+      "detail": "Objective cost_per_outcome, budget $184.0, cutoff 2026-09-23, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_319",
+      "detail": "Eligible placement in California (facebook_feed). Spend cap $91."
+    },
+    {
+      "source_id": "scope_320",
+      "detail": "Eligible placement in New York (facebook_feed). Spend cap $70."
+    },
+    {
+      "source_id": "outcome-report_1595",
+      "detail": "California qualifying outcome report for ad_92 (reported 2026-09-19)"
+    },
+    {
+      "source_id": "secondary-report_867",
+      "detail": "eligible_air_monarch_iv_return_rate was 4 of 53 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_58",
+      "detail": "Signed placement clearance for the current rollout."
+    },
+    {
+      "source_id": "delivery_798",
+      "detail": "ad_92 ran in California on 2026-09-11 and spent $92.0."
+    },
+    {
+      "source_id": "outcome-report_1599",
+      "detail": "California qualifying outcome report for ad_93 (reported 2026-09-19)"
+    },
+    {
+      "source_id": "secondary-report_869",
+      "detail": "eligible_air_monarch_iv_return_rate was 8 of 61 over 7 days."
+    },
+    {
+      "source_id": "delivery_800",
+      "detail": "ad_93 ran in California on 2026-09-11 and spent $92.0."
+    },
+    {
+      "source_id": "outcome-report_1597",
+      "detail": "New York qualifying outcome report for ad_93 (reported 2026-09-19)"
+    },
+    {
+      "source_id": "secondary-report_868",
+      "detail": "eligible_air_monarch_iv_return_rate was 4 of 49 over 7 days."
+    },
+    {
+      "source_id": "delivery_799",
+      "detail": "ad_93 ran in New York on 2026-09-11 and spent $92.0."
+    },
+    {
+      "source_id": "ad_92",
+      "detail": "Creative copy/CTA and media for ad_92."
+    }
+  ],
+  "rationale": "Allocate $52 to ad_92 in scope_319, $70 to ad_93 in scope_320 (unallocated: $62) based on confirmed evidence as of 2026-09-23, optimizing cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%. Proposed test costs $60 vs $62 available (fits_budget=True)."
+}

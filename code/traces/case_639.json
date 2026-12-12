@@ -1,0 +1,190 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "invalid_campaign_code_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_188",
+      "scope": {
+        "scope_id": "scope_1455"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_188",
+      "scope": {
+        "scope_id": "scope_1455"
+      },
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1455"
+      },
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_188",
+      "element": "copy and visual hook",
+      "reference": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेव",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The ad image features an Amul ice cream parlour storefront with a modern interior, featuring seating areas and promotional graphics on the walls. The overlay text reads, \"YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU\" along with the parlour's location details in Maharashtra.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_188"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_639",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "Primary ad copy language from English to Marathi. This is the Amul treatment in Nashik. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The butt"
+      ],
+      "held_fixed": [
+        "Across the arms, the test kept audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend fixed. The Amul treatment ran on Facebook feed in Nashik on 202"
+      ],
+      "finding": "arm_01 (ad_71, delivery_2472): $115.62 spend, 16 outcomes (CPO $7.23), invalid_campaign_code_rate 9.17% (10/109, PASS); arm_02 (ad_188, delivery_2473+delivery_2475): $115.62 spend, 27 outcomes (CPO $4.28), invalid_campaign_code_rate 8.41% (9/107, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps invalid_campaign_code_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_639",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-22, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1455",
+      "detail": "Eligible placement in Nashik (facebook_feed). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_5182",
+      "detail": "Nashik qualifying outcome report for ad_188 (reported 2026-05-14)"
+    },
+    {
+      "source_id": "outcome-report_5186",
+      "detail": "Nashik qualifying outcome report for ad_188 (reported 2026-05-14)"
+    },
+    {
+      "source_id": "secondary-report_2484",
+      "detail": "invalid_campaign_code_rate was 5 of 60 over 3 days."
+    },
+    {
+      "source_id": "secondary-report_2486",
+      "detail": "invalid_campaign_code_rate was 4 of 47 over 3 days."
+    },
+    {
+      "source_id": "delivery_2473",
+      "detail": "ad_188 ran in Nashik on 2026-05-11 and spent $69.37."
+    },
+    {
+      "source_id": "delivery_2475",
+      "detail": "ad_188 ran in Nashik on 2026-05-11 and spent $46.25."
+    },
+    {
+      "source_id": "outcome-report_5180",
+      "detail": "Nashik qualifying outcome report for ad_71 (reported 2026-05-14)"
+    },
+    {
+      "source_id": "secondary-report_2483",
+      "detail": "invalid_campaign_code_rate was 10 of 109 over 3 days."
+    },
+    {
+      "source_id": "delivery_2472",
+      "detail": "ad_71 ran in Nashik on 2026-05-11 and spent $115.62."
+    },
+    {
+      "source_id": "outcome-report_5184",
+      "detail": "Parbhani qualifying outcome report for ad_72 (reported 2026-05-14)"
+    },
+    {
+      "source_id": "secondary-report_2485",
+      "detail": "invalid_campaign_code_rate was 11 of 124 over 3 days."
+    },
+    {
+      "source_id": "delivery_2474",
+      "detail": "ad_72 ran in scope_1456 on 2026-05-11 and spent $98.27."
+    },
+    {
+      "source_id": "ab-test_639",
+      "detail": "Completed comparison ab-test_639 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_188",
+      "detail": "Creative copy/CTA and media for ad_188."
+    }
+  ],
+  "rationale": "Allocate $150 to ad_188 in scope_1455 (unallocated: $0) based on confirmed evidence as of 2026-05-22, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."
+}

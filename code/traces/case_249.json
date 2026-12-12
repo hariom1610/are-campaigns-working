@@ -1,0 +1,222 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "seven_day_uninstall_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_193",
+      "scope": {
+        "scope_id": "scope_792"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_192",
+      "scope": {
+        "scope_id": "scope_792"
+      },
+      "spend_usd": 593.44,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 21.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 5.13,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_193",
+      "scope": {
+        "scope_id": "scope_792"
+      },
+      "spend_usd": 593.44,
+      "qualifying_outcomes": 38,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_193",
+      "element": "video opening",
+      "reference": "00:03–00:07",
+      "proposed_change": "Lead with the high-engagement segment at 00:03–00:07 (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
+      "reason": "Segment video-segment_511 recorded 78 CTA clicks across 8298 starts.",
+      "source_id": "video-segment_511"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_249",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment."
+      ],
+      "held_fixed": [
+        "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+      ],
+      "finding": "arm_01 (ad_192, delivery_1531): $593.44 spend, 28 outcomes (CPO $21.19), seven_day_uninstall_rate 5.13% (16/312, PASS); arm_02 (ad_193, delivery_1532): $593.44 spend, 38 outcomes (CPO $15.62), seven_day_uninstall_rate 6.54% (35/535, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_249",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-06-05, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_792",
+      "detail": "Eligible placement in Seattle (facebook_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_5218",
+      "detail": "Seattle qualifying outcome report for ad_192 (reported 2026-06-05)"
+    },
+    {
+      "source_id": "secondary-report_1600",
+      "detail": "seven_day_uninstall_rate was 16 of 312 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_771",
+      "detail": "Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+    },
+    {
+      "source_id": "delivery_1531",
+      "detail": "ad_192 ran in Seattle on 2026-05-18 and spent $593.44."
+    },
+    {
+      "source_id": "outcome-report_5219",
+      "detail": "Seattle qualifying outcome report for ad_193 (reported 2026-06-05)"
+    },
+    {
+      "source_id": "secondary-report_1601",
+      "detail": "seven_day_uninstall_rate was 35 of 535 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_772",
+      "detail": "Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+    },
+    {
+      "source_id": "delivery_1532",
+      "detail": "ad_193 ran in Seattle on 2026-05-18 and spent $593.44."
+    },
+    {
+      "source_id": "outcome-report_3226",
+      "detail": "Seattle qualifying outcome report for ad_12 (reported 2026-05-22)"
+    },
+    {
+      "source_id": "secondary-report_1603",
+      "detail": "seven_day_uninstall_rate was 35 of 462 over 7 days."
+    },
+    {
+      "source_id": "delivery_1534",
+      "detail": "ad_12 ran in scope_793 on 2026-05-18 and spent $593.44."
+    },
+    {
+      "source_id": "outcome-report_3224",
+      "detail": "Seattle qualifying outcome report for ad_13 (reported 2026-05-22)"
+    },
+    {
+      "source_id": "secondary-report_1602",
+      "detail": "seven_day_uninstall_rate was 84 of 1043 over 7 days."
+    },
+    {
+      "source_id": "delivery_1533",
+      "detail": "ad_13 ran in scope_793 on 2026-05-18 and spent $593.44."
+    },
+    {
+      "source_id": "outcome-report_3230",
+      "detail": "Boston qualifying outcome report for ad_12 (reported 2026-05-22)"
+    },
+    {
+      "source_id": "secondary-report_1605",
+      "detail": "seven_day_uninstall_rate was 24 of 400 over 7 days."
+    },
+    {
+      "source_id": "delivery_1536",
+      "detail": "ad_12 ran in scope_794 on 2026-05-18 and spent $1121.04."
+    },
+    {
+      "source_id": "outcome-report_3228",
+      "detail": "Boston qualifying outcome report for ad_13 (reported 2026-05-22)"
+    },
+    {
+      "source_id": "secondary-report_1604",
+      "detail": "seven_day_uninstall_rate was 56 of 760 over 7 days."
+    },
+    {
+      "source_id": "delivery_1535",
+      "detail": "ad_13 ran in scope_794 on 2026-05-18 and spent $1582.56."
+    },
+    {
+      "source_id": "ab-test_249",
+      "detail": "Completed comparison ab-test_249 across arm_01,arm_02."
+    },
+    {
+      "source_id": "video-segment_511",
+      "detail": "Video segment 00:03–00:07 had 78 CTA clicks."
+    }
+  ],
+  "rationale": "Allocate $130 to ad_193 in scope_792 (unallocated: $0) based on confirmed evidence as of 2026-06-05, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+}

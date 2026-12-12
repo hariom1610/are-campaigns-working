@@ -1,0 +1,159 @@
+{
+  "case_id": "case_47",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "two_channel_publication_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_162",
+      "scope": {
+        "scope_id": "scope_177"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_162",
+      "scope": {
+        "scope_id": "scope_177"
+      },
+      "spend_usd": 453.12,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.75,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_177"
+      },
+      "spend_usd": 453.12,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 11.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_162",
+      "element": "copy and visual hook",
+      "reference": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Schedule a test post' and visual (creative asset).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_162"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_47",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy."
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025"
+      ],
+      "finding": "arm_01 (ad_58, delivery_599): $453.12 spend, 48 outcomes (CPO $9.44), two_channel_publication_failure_rate 11.24% (40/356, PASS); arm_02 (ad_162, delivery_600): $453.12 spend, 104 outcomes (CPO $4.36), two_channel_publication_failure_rate 10.75% (40/372, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_47",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-04-10, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_177",
+      "detail": "Eligible placement in US Eastern (workspace_home_prompt). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_1256",
+      "detail": "US Eastern qualifying outcome report for ad_162 (reported 2025-10-14)"
+    },
+    {
+      "source_id": "secondary-report_692",
+      "detail": "two_channel_publication_failure_rate was 40 of 372 over 3 days."
+    },
+    {
+      "source_id": "delivery_600",
+      "detail": "ad_162 ran in US Eastern on 2025-10-11 and spent $453.12."
+    },
+    {
+      "source_id": "outcome-report_1254",
+      "detail": "US Eastern qualifying outcome report for ad_58 (reported 2025-10-14)"
+    },
+    {
+      "source_id": "secondary-report_691",
+      "detail": "two_channel_publication_failure_rate was 40 of 356 over 3 days."
+    },
+    {
+      "source_id": "delivery_599",
+      "detail": "ad_58 ran in US Eastern on 2025-10-11 and spent $453.12."
+    },
+    {
+      "source_id": "outcome-report_1258",
+      "detail": "US Pacific qualifying outcome report for ad_61 (reported 2025-10-14)"
+    },
+    {
+      "source_id": "secondary-report_693",
+      "detail": "two_channel_publication_failure_rate was 44 of 396 over 3 days."
+    },
+    {
+      "source_id": "delivery_601",
+      "detail": "ad_61 ran in scope_178 on 2025-10-11 and spent $385.16."
+    },
+    {
+      "source_id": "ab-test_47",
+      "detail": "Completed comparison ab-test_47 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_162",
+      "detail": "Creative copy/CTA and media for ad_162."
+    }
+  ],
+  "rationale": "Based on confirmed evidence as of 2026-04-10, allocate $135 to ad_162 in scope_177 (unallocated: $0) to optimize cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%. We can repeat ad_162 within scope_177 and claim confirmed gains in first verified two-channel cross-posts—where a workspace counts once its first announcement is confirmed live on both assigned channels—without attributing the improvement solely to the single creative edit."
+}

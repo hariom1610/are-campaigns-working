@@ -1,0 +1,158 @@
+{
+  "case_id": "case_596",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "budget_usd": 160.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_fold8_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_162"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_156",
+      "scope": {
+        "scope_id": "scope_162"
+      },
+      "spend_usd": 349.44,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_162"
+      },
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_596",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "The incumbent retains the original first sentence."
+      ],
+      "held_fixed": [
+        "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates."
+      ],
+      "finding": "arm_01 (ad_41, delivery_577): $582.48 spend, 80 outcomes (CPO $7.28), eligible_fold8_return_rate 8.7% (48/552, PASS); arm_02 (ad_156, delivery_578+delivery_579): $582.48 spend, 168 outcomes (CPO $3.47), eligible_fold8_return_rate 8.55% (80/936, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_596",
+      "detail": "Objective cost_per_outcome, budget $160.0, cutoff 2026-03-27, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_162",
+      "detail": "Eligible placement in California (facebook_feed). Spend cap $160."
+    },
+    {
+      "source_id": "outcome-report_1212",
+      "detail": "California qualifying outcome report for ad_156 (reported 2026-03-14)"
+    },
+    {
+      "source_id": "secondary-report_669",
+      "detail": "eligible_fold8_return_rate was 48 of 600 over 7 days."
+    },
+    {
+      "source_id": "delivery_578",
+      "detail": "ad_156 ran in California on 2026-03-06 and spent $349.44."
+    },
+    {
+      "source_id": "outcome-report_1210",
+      "detail": "California qualifying outcome report for ad_41 (reported 2026-03-14)"
+    },
+    {
+      "source_id": "secondary-report_668",
+      "detail": "eligible_fold8_return_rate was 48 of 552 over 7 days."
+    },
+    {
+      "source_id": "delivery_577",
+      "detail": "ad_41 ran in California on 2026-03-06 and spent $582.48."
+    },
+    {
+      "source_id": "outcome-report_1216",
+      "detail": "Texas qualifying outcome report for ad_42 (reported 2026-03-14)"
+    },
+    {
+      "source_id": "secondary-report_671",
+      "detail": "eligible_fold8_return_rate was 64 of 744 over 7 days."
+    },
+    {
+      "source_id": "delivery_580",
+      "detail": "ad_42 ran in scope_163 on 2026-03-06 and spent $495.12."
+    },
+    {
+      "source_id": "outcome-report_1214",
+      "detail": "California qualifying outcome report for ad_156 (reported 2026-03-14)"
+    },
+    {
+      "source_id": "secondary-report_670",
+      "detail": "eligible_fold8_return_rate was 32 of 336 over 7 days."
+    },
+    {
+      "source_id": "delivery_579",
+      "detail": "ad_156 ran in scope_164 on 2026-03-06 and spent $233.04."
+    },
+    {
+      "source_id": "ab-test_596",
+      "detail": "Completed comparison ab-test_596 across arm_01,arm_02."
+    }
+  ],
+  "rationale": "Allocate $160 to ad_41 in scope_162 (unallocated: $0) based on confirmed evidence as of 2026-03-27, optimizing cost_per_outcome while keeping eligible_fold8_return_rate <= 10.0%."
+}

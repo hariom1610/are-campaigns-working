@@ -1,0 +1,166 @@
+{
+  "case_id": "case_386",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "budget_usd": 140.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "live_mode_misrouting_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 2.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1419"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_1420"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1419"
+      },
+      "spend_usd": 434.05,
+      "qualifying_outcomes": 125,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_1420"
+      },
+      "spend_usd": 434.05,
+      "qualifying_outcomes": 95,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_107",
+      "element": "copy and visual hook",
+      "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and co",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Sign Up' and visual (The opening scene of the Stripe ad video features a man wearing glasses and a cap, speaking about payment systems and introducing the Stripe payment link workflow. The video showcases the Stripe interface, demonstrating how easy it is to create payment links, embed them in various channels, and manage transactions in real-time, with on-screen text reinforcing key steps and features like \"Create a checkout page,\" \"Buy button,\" and \"Payment Links.\").",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_107"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps live_mode_misrouting_rate <= 2.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_386",
+      "detail": "Objective cost_per_outcome, budget $140.0, cutoff 2026-10-21, limit <= 2.0%."
+    },
+    {
+      "source_id": "scope_1419",
+      "detail": "Eligible placement in US Eastern (facebook_feed). No scope cap."
+    },
+    {
+      "source_id": "scope_1420",
+      "detail": "Eligible placement in US Pacific (facebook_feed). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_5084",
+      "detail": "US Eastern qualifying outcome report for ad_107 (reported 2026-07-23)"
+    },
+    {
+      "source_id": "secondary-report_2435",
+      "detail": "live_mode_misrouting_rate was 0 of 655 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_562",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2424",
+      "detail": "ad_107 ran in US Eastern on 2026-07-20 and spent $434.05."
+    },
+    {
+      "source_id": "outcome-report_5086",
+      "detail": "US Pacific qualifying outcome report for ad_108 (reported 2026-07-23)"
+    },
+    {
+      "source_id": "secondary-report_2436",
+      "detail": "live_mode_misrouting_rate was 0 of 545 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_563",
+      "detail": "Current signed spend clearance for this placement."
+    },
+    {
+      "source_id": "delivery_2425",
+      "detail": "ad_108 ran in US Pacific on 2026-07-20 and spent $434.05."
+    },
+    {
+      "source_id": "ad_107",
+      "detail": "Creative copy/CTA and media for ad_107."
+    }
+  ],
+  "rationale": "Allocate $80 to ad_107 in scope_1419, $60 to ad_108 in scope_1420 (unallocated: $0) based on confirmed evidence as of 2026-10-21, optimizing cost_per_outcome while keeping live_mode_misrouting_rate <= 2.0%."
+}

@@ -1,0 +1,178 @@
+{
+  "case_id": "case_458",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "budget_usd": 125.0,
+  "objective": "net_value",
+  "secondary_metric": "late_gift_delivery_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_159",
+      "scope": {
+        "scope_id": "scope_169"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_159",
+      "scope": {
+        "scope_id": "scope_169"
+      },
+      "spend_usd": 728.28,
+      "qualifying_outcomes": 161,
+      "primary": {
+        "name": "net_value",
+        "value": 3457.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 7.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_169"
+      },
+      "spend_usd": 728.28,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "net_value",
+        "value": 1819.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_159",
+      "element": "copy and visual hook",
+      "reference": "Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Crit",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop now' and visual (The video's opening scene shows several Calico Critters standing in front of a dollhouse, with the Calico Critters logo above them. The on-screen text identifies the product as the Red Roof Cozy Cottage Starter House.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_159"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_458",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Barnes & Noble treatment in Northeast. Added an opening line to the existing ad copy. The caption opens with “Check when the Cozy Cottage playset can arrive before ordering.” The button reads “Shop now”."
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble treatment ran on Instagram feed in Northeast on 20"
+      ],
+      "finding": "arm_01 (ad_50, delivery_587): $728.28 spend, 98 outcomes (CPO $7.43), late_gift_delivery_rate 7.14% (43/602, PASS); arm_02 (ad_159, delivery_588): $728.28 spend, 161 outcomes (CPO $4.52), late_gift_delivery_rate 7.08% (48/678, PASS). Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves net_value and keeps late_gift_delivery_rate <= 8.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_458",
+      "detail": "Objective net_value, budget $125.0, cutoff 2026-12-19, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_169",
+      "detail": "Eligible placement in Northeast (instagram_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_1232",
+      "detail": "Northeast qualifying outcome report for ad_159 (reported 2026-12-09)"
+    },
+    {
+      "source_id": "secondary-report_679",
+      "detail": "late_gift_delivery_rate was 48 of 678 over 3 days."
+    },
+    {
+      "source_id": "delivery_588",
+      "detail": "ad_159 ran in Northeast on 2026-12-02 and spent $728.28."
+    },
+    {
+      "source_id": "outcome-report_1230",
+      "detail": "Northeast qualifying outcome report for ad_50 (reported 2026-12-09)"
+    },
+    {
+      "source_id": "secondary-report_678",
+      "detail": "late_gift_delivery_rate was 43 of 602 over 3 days."
+    },
+    {
+      "source_id": "delivery_587",
+      "detail": "ad_50 ran in Northeast on 2026-12-02 and spent $728.28."
+    },
+    {
+      "source_id": "outcome-report_1234",
+      "detail": "Midwest qualifying outcome report for ad_51 (reported 2026-12-09)"
+    },
+    {
+      "source_id": "secondary-report_680",
+      "detail": "late_gift_delivery_rate was 42 of 602 over 3 days."
+    },
+    {
+      "source_id": "delivery_589",
+      "detail": "ad_51 ran in scope_170 on 2026-12-02 and spent $619.08."
+    },
+    {
+      "source_id": "ab-test_458",
+      "detail": "Completed comparison ab-test_458 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_159",
+      "detail": "Creative copy/CTA and media for ad_159."
+    }
+  ],
+  "rationale": "Allocate $125 to ad_159 in scope_169 (unallocated: $0) based on confirmed evidence as of 2026-12-19, optimizing net_value while keeping late_gift_delivery_rate <= 8.0%."
+}

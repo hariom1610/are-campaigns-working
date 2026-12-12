@@ -1,0 +1,134 @@
+{
+  "case_id": "case_75",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "qualified_demo_no_show_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 20.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1102"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1102"
+      },
+      "spend_usd": 503.2,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1102"
+      },
+      "spend_usd": 503.2,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 16.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_75",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-01-15, limit <= 20.0%."
+    },
+    {
+      "source_id": "scope_1102",
+      "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_4180",
+      "detail": "Northeast qualifying outcome report for ad_54 (reported 2025-07-22)"
+    },
+    {
+      "source_id": "secondary-report_2053",
+      "detail": "qualified_demo_no_show_rate was 22 of 124 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_638",
+      "detail": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+    },
+    {
+      "source_id": "delivery_1989",
+      "detail": "ad_54 ran in Northeast on 2025-07-17 and spent $503.2."
+    },
+    {
+      "source_id": "outcome-report_4182",
+      "detail": "Northeast qualifying outcome report for ad_55 (reported 2025-07-22)"
+    },
+    {
+      "source_id": "secondary-report_2054",
+      "detail": "qualified_demo_no_show_rate was 27 of 159 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_641",
+      "detail": "Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+    },
+    {
+      "source_id": "delivery_1990",
+      "detail": "ad_55 ran in Northeast on 2025-07-17 and spent $503.2."
+    },
+    {
+      "source_id": "outcome-report_4184",
+      "detail": "West Coast qualifying outcome report for ad_161 (reported 2025-07-08)"
+    },
+    {
+      "source_id": "secondary-report_2055",
+      "detail": "qualified_demo_no_show_rate was 34 of 196 over 3 days."
+    },
+    {
+      "source_id": "delivery_1991",
+      "detail": "ad_161 ran in scope_1103 on 2025-07-03 and spent $543.25."
+    }
+  ],
+  "rationale": "Allocate $130 to ad_55 in scope_1102 (unallocated: $0) based on confirmed evidence as of 2026-01-15, optimizing cost_per_outcome while keeping qualified_demo_no_show_rate <= 20.0%."
+}

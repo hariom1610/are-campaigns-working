@@ -1,0 +1,163 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "budget_usd": 125.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "eligible_air_monarch_iv_return_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1092"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1092"
+      },
+      "spend_usd": 885.82,
+      "qualifying_outcomes": 195,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_1092"
+      },
+      "spend_usd": 885.82,
+      "qualifying_outcomes": 143,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_92",
+      "element": "copy and visual hook",
+      "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (The opening scene features a clean, side-profile product shot of a white and navy blue Nike Air Monarch IV sneaker against a plain white background. The ad showcases the shoe's chunky design, signature swoosh, and \"AIR\" branding on the heel, accompanied by the copy \"Get the gear that goes hard on and off the field. Nike Air Monarch IV\" and a \"Shop Now\" call to action.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_92"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps eligible_air_monarch_iv_return_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_68",
+      "detail": "Objective cost_per_outcome, budget $125.0, cutoff 2026-09-27, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1092",
+      "detail": "Eligible placement in California (facebook_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_4148",
+      "detail": "California qualifying outcome report for ad_92 (reported 2026-09-24)"
+    },
+    {
+      "source_id": "secondary-report_2041",
+      "detail": "eligible_air_monarch_iv_return_rate was 26 of 416 over 7 days."
+    },
+    {
+      "source_id": "delivery_1974",
+      "detail": "ad_92 ran in California on 2026-09-16 and spent $885.82."
+    },
+    {
+      "source_id": "outcome-report_4150",
+      "detail": "California qualifying outcome report for ad_93 (reported 2026-09-24)"
+    },
+    {
+      "source_id": "secondary-report_2042",
+      "detail": "eligible_air_monarch_iv_return_rate was 60 of 816 over 7 days."
+    },
+    {
+      "source_id": "delivery_1975",
+      "detail": "ad_93 ran in California on 2026-09-16 and spent $885.82."
+    },
+    {
+      "source_id": "outcome-report_4152",
+      "detail": "New York qualifying outcome report for ad_93 (reported 2026-08-27)"
+    },
+    {
+      "source_id": "secondary-report_2043",
+      "detail": "eligible_air_monarch_iv_return_rate was 82 of 1025 over 7 days."
+    },
+    {
+      "source_id": "delivery_1976",
+      "detail": "ad_93 ran in scope_1093 on 2026-08-19 and spent $1043.38."
+    },
+    {
+      "source_id": "delivery_1977",
+      "detail": "Referenced delivery delivery_1977 (ad_95) on 2026-09-16, spend $603.54, 42723 impressions, 972 clicks."
+    },
+    {
+      "source_id": "ad_92",
+      "detail": "Creative copy/CTA and media for ad_92."
+    }
+  ],
+  "rationale": "Based on delivery_1977, allocate $125 to ad_92 in scope_1092 with $0 unallocated as of 2026-09-27. This optimizes cost_per_outcome while keeping eligible_air_monarch_iv_return_rate <= 10.0%."
+}

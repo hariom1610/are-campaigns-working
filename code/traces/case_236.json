@@ -1,0 +1,167 @@
+{
+  "case_id": "case_236",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "budget_usd": 130.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "seven_day_uninstall_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_1179"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_1179"
+      },
+      "spend_usd": 666.32,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_1179"
+      },
+      "spend_usd": 666.32,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_13",
+      "element": "video opening",
+      "reference": "00:04–00:07",
+      "proposed_change": "Lead with the high-engagement segment at 00:04–00:07 (The video opens with a woman smiling and holding a green iced beverage. The on-screen text highlights the ease of ordering ahead using the Starbucks app, where customers can schedule pickup times.).",
+      "reason": "Segment video-segment_451 recorded 244 CTA clicks across 6772 starts.",
+      "source_id": "video-segment_451"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps seven_day_uninstall_rate <= 10.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_236",
+      "detail": "Objective cost_per_outcome, budget $130.0, cutoff 2026-06-04, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1179",
+      "detail": "Eligible placement in Seattle (facebook_feed). Spend cap $130."
+    },
+    {
+      "source_id": "outcome-report_4408",
+      "detail": "Seattle qualifying outcome report for ad_12 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_2147",
+      "detail": "seven_day_uninstall_rate was 24 of 368 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_629",
+      "detail": "Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged."
+    },
+    {
+      "source_id": "delivery_2098",
+      "detail": "ad_12 ran in Seattle on 2026-04-21 and spent $666.32."
+    },
+    {
+      "source_id": "outcome-report_4406",
+      "detail": "Seattle qualifying outcome report for ad_13 (reported 2026-04-25)"
+    },
+    {
+      "source_id": "secondary-report_2146",
+      "detail": "seven_day_uninstall_rate was 32 of 408 over 7 days."
+    },
+    {
+      "source_id": "ad-limit_626",
+      "detail": "Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged."
+    },
+    {
+      "source_id": "delivery_2097",
+      "detail": "ad_13 ran in Seattle on 2026-04-21 and spent $666.32."
+    },
+    {
+      "source_id": "outcome-report_4410",
+      "detail": "Boston qualifying outcome report for ad_146 (reported 2026-04-11)"
+    },
+    {
+      "source_id": "secondary-report_2148",
+      "detail": "seven_day_uninstall_rate was 55 of 750 over 7 days."
+    },
+    {
+      "source_id": "delivery_2099",
+      "detail": "ad_146 ran in scope_1180 on 2026-04-07 and spent $753.52."
+    },
+    {
+      "source_id": "video-segment_451",
+      "detail": "Video segment 00:04–00:07 had 244 CTA clicks."
+    }
+  ],
+  "rationale": "Allocate $130 to ad_12 in scope_1179 (unallocated: $0) based on confirmed evidence as of 2026-06-04, optimizing cost_per_outcome while keeping seven_day_uninstall_rate <= 10.0%."
+}

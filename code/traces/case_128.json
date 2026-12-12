@@ -1,0 +1,178 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "budget_usd": 125.0,
+  "objective": "max_confirmed_outcomes",
+  "secondary_metric": "late_gift_fulfillment_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 6.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "spend_usd": 814.87,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 91,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 5.49,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_145",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "spend_usd": 814.87,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 154,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": null
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_09",
+      "element": "copy and visual hook",
+      "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See ",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Shop Now' and visual (This Target ad for the Apple Watch Series 12 highlights the smartwatch featuring the most accurate heart rate sensing in a wearable. The promotional visual showcases two angles of the watch with a bronze-colored Milanese loop band and a red heart rate interface on the screen, accompanied by Target Circle Card savings details and a \"Shop Now\" call-to-action.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_09"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "analyzed",
+      "comparison_id": "ab-test_128",
+      "arms": [
+        "arm_01",
+        "arm_02"
+      ],
+      "varied": [
+        "This is the Target treatment in Twin Cities. The caption opens with “Check holiday pickup availability for this Apple Watch before you order.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+      ],
+      "held_fixed": [
+        "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-05."
+      ],
+      "finding": "arm_01 (ad_09, delivery_532): $814.87 spend, 91 outcomes (CPO $8.95), late_gift_fulfillment_rate 5.49% (35/637, PASS); arm_02 (ad_145, delivery_533): $814.87 spend, 154 outcomes (CPO $5.29), late_gift_fulfillment_rate pending. Note: if multiple creative elements varied together, credit the full ad for rollout and isolate one variable in a follow-up test."
+    },
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves max_confirmed_outcomes and keeps late_gift_fulfillment_rate <= 6.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_128",
+      "detail": "Objective max_confirmed_outcomes, budget $125.0, cutoff 2026-12-19, limit <= 6.0%."
+    },
+    {
+      "source_id": "scope_133",
+      "detail": "Eligible placement in Twin Cities (facebook_feed). Spend cap $125."
+    },
+    {
+      "source_id": "outcome-report_1120",
+      "detail": "Twin Cities qualifying outcome report for ad_09 (reported 2026-12-13)"
+    },
+    {
+      "source_id": "secondary-report_621",
+      "detail": "late_gift_fulfillment_rate was 35 of 637 over 3 days."
+    },
+    {
+      "source_id": "delivery_532",
+      "detail": "ad_09 ran in Twin Cities on 2026-12-05 and spent $814.87."
+    },
+    {
+      "source_id": "outcome-report_1122",
+      "detail": "Twin Cities qualifying outcome report for ad_145 (reported 2026-12-13)"
+    },
+    {
+      "source_id": "secondary-report_622",
+      "detail": "late_gift_fulfillment_rate is pending. Expected 2026-12-23."
+    },
+    {
+      "source_id": "delivery_533",
+      "detail": "ad_145 ran in Twin Cities on 2026-12-05 and spent $814.87."
+    },
+    {
+      "source_id": "outcome-report_1124",
+      "detail": "Chicago qualifying outcome report for ad_11 (reported 2026-12-13)"
+    },
+    {
+      "source_id": "secondary-report_624",
+      "detail": "late_gift_fulfillment_rate was 42 of 868 over 3 days."
+    },
+    {
+      "source_id": "delivery_534",
+      "detail": "ad_11 ran in scope_134 on 2026-12-05 and spent $692.65."
+    },
+    {
+      "source_id": "ab-test_128",
+      "detail": "Completed comparison ab-test_128 across arm_01,arm_02."
+    },
+    {
+      "source_id": "ad_09",
+      "detail": "Creative copy/CTA and media for ad_09."
+    }
+  ],
+  "rationale": "Allocate $125 to ad_09 in scope_133 (unallocated: $0) as of 2026-12-19 based on confirmed evidence. This optimizes max_confirmed_outcomes while keeping late_gift_fulfillment_rate <= 6.0%."
+}

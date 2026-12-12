@@ -1,0 +1,122 @@
+{
+  "case_id": "case_225",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "budget_usd": 150.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "invalid_campaign_code_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_432"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 75,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_431"
+      },
+      "spend_usd": 67.94,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_432"
+      },
+      "spend_usd": 67.94,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_225",
+      "detail": "Objective cost_per_outcome, budget $150.0, cutoff 2026-05-19, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_431",
+      "detail": "Eligible placement in Parbhani (google_display). Spend cap $150."
+    },
+    {
+      "source_id": "scope_432",
+      "detail": "Eligible placement in Nashik (google_display). Spend cap $150."
+    },
+    {
+      "source_id": "outcome-report_1989",
+      "detail": "Parbhani qualifying outcome report for ad_72 (reported 2026-05-16)"
+    },
+    {
+      "source_id": "secondary-report_1039",
+      "detail": "invalid_campaign_code_rate was 9 of 119 over 3 days."
+    },
+    {
+      "source_id": "delivery_970",
+      "detail": "ad_72 ran in Parbhani on 2026-05-08 and spent $67.94."
+    },
+    {
+      "source_id": "outcome-report_1988",
+      "detail": "Nashik qualifying outcome report for ad_71 (reported 2026-05-11)"
+    },
+    {
+      "source_id": "secondary-report_1040",
+      "detail": "invalid_campaign_code_rate was 9 of 113 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_91",
+      "detail": "Current approved ceiling for this delivery line."
+    },
+    {
+      "source_id": "delivery_971",
+      "detail": "ad_71 ran in Nashik on 2026-05-08 and spent $67.94."
+    }
+  ],
+  "rationale": "Allocate $75 to ad_71 in scope_432 (unallocated: $75) based on confirmed evidence as of 2026-05-19, optimizing cost_per_outcome while keeping invalid_campaign_code_rate <= 10.0%."
+}

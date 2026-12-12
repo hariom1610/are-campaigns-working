@@ -1,0 +1,201 @@
+{
+  "case_id": "case_430",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "budget_usd": 145.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "stock_related_cancellation_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_913"
+      },
+      "allocation_usd": 72
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_914"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 38,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_913"
+      },
+      "spend_usd": 1076.18,
+      "qualifying_outcomes": 224,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 4.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_913"
+      },
+      "spend_usd": 1076.18,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_914"
+      },
+      "spend_usd": 1143.38,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_67",
+      "element": "copy and visual hook",
+      "reference": "Getting together over the holidays? Look for the featured Red Bull multipack at a particip",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'Learn more' and visual (The video opens with an animated holiday scene showing two winged people holding Red Bull cans and dancing beneath Christmas string lights alongside two festive reindeer. A winged reindeer sipping a Red Bull can then pulls a small pink sleigh showcasing cans of Red Bull Zero and Red Bull The Pink Edition Sugarfree (Forest Fruits), accompanied by the on-screen slogan \"Red Bull gives you wiiings.\").",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_67"
+    }
+  ],
+  "comparisons": [
+    {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+        "current control",
+        "isolated creative/copy variant"
+      ],
+      "varied": [
+        "single isolated creative/copy element"
+      ],
+      "held_fixed": [
+        "audience",
+        "placement",
+        "offer",
+        "CTA",
+        "spend per arm"
+      ],
+      "decision_rule": "Switch only if the variant improves cost_per_outcome and keeps stock_related_cancellation_rate <= 8.0% after both arms settle."
+    }
+  ],
+  "evidence_refs": [
+    {
+      "source_id": "case_430",
+      "detail": "Objective cost_per_outcome, budget $145.0, cutoff 2026-12-17, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_913",
+      "detail": "Eligible placement in Greater London (facebook_stories). Spend cap $72."
+    },
+    {
+      "source_id": "scope_914",
+      "detail": "Eligible placement in West Midlands (facebook_stories). Spend cap $35."
+    },
+    {
+      "source_id": "outcome-report_3600",
+      "detail": "Greater London qualifying outcome report for ad_67 (reported 2026-12-02)"
+    },
+    {
+      "source_id": "secondary-report_1782",
+      "detail": "stock_related_cancellation_rate was 28 of 602 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_338",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1713",
+      "detail": "ad_67 ran in Greater London on 2026-11-27 and spent $1076.18."
+    },
+    {
+      "source_id": "outcome-report_3602",
+      "detail": "Greater London qualifying outcome report for ad_68 (reported 2026-12-02)"
+    },
+    {
+      "source_id": "secondary-report_1783",
+      "detail": "stock_related_cancellation_rate was 30 of 550 over 3 days."
+    },
+    {
+      "source_id": "ad-limit_339",
+      "detail": "Placement approval for this variant and segment."
+    },
+    {
+      "source_id": "delivery_1714",
+      "detail": "ad_68 ran in Greater London on 2026-11-27 and spent $1076.18."
+    },
+    {
+      "source_id": "outcome-report_3604",
+      "detail": "West Midlands qualifying outcome report for ad_68 (reported 2026-12-02)"
+    },
+    {
+      "source_id": "secondary-report_1784",
+      "detail": "stock_related_cancellation_rate was 39 of 663 over 3 days."
+    },
+    {
+      "source_id": "delivery_1715",
+      "detail": "ad_68 ran in West Midlands on 2026-11-27 and spent $1143.38."
+    },
+    {
+      "source_id": "ad_67",
+      "detail": "Creative copy/CTA and media for ad_67."
+    }
+  ],
+  "rationale": "Allocate $72 to ad_67 in scope_913 and $35 to ad_68 in scope_914 (leaving $38 unallocated) based on confirmed evidence as of 2026-12-17. This distribution optimizes cost_per_outcome while maintaining a stock_related_cancellation_rate of 8.0% or lower."
+}

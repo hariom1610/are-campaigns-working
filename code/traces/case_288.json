@@ -1,0 +1,130 @@
+{
+  "case_id": "case_288",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "budget_usd": 145.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "number_transfer_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "spend_usd": 566.5,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "spend_usd": 566.5,
+      "qualifying_outcomes": 85,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_288",
+      "detail": "Objective cost_per_outcome, budget $145.0, cutoff 2026-03-15, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_1220",
+      "detail": "Eligible placement in Dallas–Fort Worth (facebook_feed). Spend cap $145."
+    },
+    {
+      "source_id": "delivery_2155",
+      "detail": "ad_28 ran in scope_1219 on 2026-02-11 and spent $535.0."
+    },
+    {
+      "source_id": "outcome-report_4520",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_28 (reported 2026-03-12)"
+    },
+    {
+      "source_id": "secondary-report_2194",
+      "detail": "number_transfer_failure_rate was 15 of 225 over 3 days."
+    },
+    {
+      "source_id": "delivery_2152",
+      "detail": "ad_28 ran in Dallas–Fort Worth on 2026-03-04 and spent $566.5."
+    },
+    {
+      "source_id": "outcome-report_4522",
+      "detail": "Dallas–Fort Worth qualifying outcome report for ad_29 (reported 2026-03-12)"
+    },
+    {
+      "source_id": "secondary-report_2195",
+      "detail": "number_transfer_failure_rate was 20 of 300 over 3 days."
+    },
+    {
+      "source_id": "delivery_2153",
+      "detail": "ad_29 ran in Dallas–Fort Worth on 2026-03-04 and spent $566.5."
+    },
+    {
+      "source_id": "outcome-report_4524",
+      "detail": "Houston qualifying outcome report for ad_29 (reported 2026-02-12)"
+    },
+    {
+      "source_id": "secondary-report_2196",
+      "detail": "number_transfer_failure_rate was 18 of 224 over 3 days."
+    },
+    {
+      "source_id": "delivery_2154",
+      "detail": "ad_29 ran in scope_1221 on 2026-02-04 and spent $667.2."
+    }
+  ],
+  "rationale": "Allocate $145 to ad_28 in scope_1220 (unallocated: $0) based on confirmed evidence as of 2026-03-15, optimizing cost_per_outcome while keeping number_transfer_failure_rate <= 10.0%."
+}

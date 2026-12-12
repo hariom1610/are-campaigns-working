@@ -1,0 +1,212 @@
+{
+  "case_id": "case_342",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "paid_pickup_cancellation_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 8.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_860"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_859"
+      },
+      "spend_usd": 1006.48,
+      "qualifying_outcomes": 56,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 17.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_859"
+      },
+      "spend_usd": 1006.48,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.39,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_860"
+      },
+      "spend_usd": 1006.48,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.58,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_860"
+      },
+      "spend_usd": 1006.48,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 20.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_342",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-07-25, limit <= 8.0%."
+    },
+    {
+      "source_id": "scope_859",
+      "detail": "Eligible placement in Los Angeles (facebook_feed). Spend cap $0."
+    },
+    {
+      "source_id": "scope_860",
+      "detail": "Eligible placement in Los Angeles (facebook_feed). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_3431",
+      "detail": "Los Angeles qualifying outcome report for ad_101 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_1700",
+      "detail": "paid_pickup_cancellation_rate was 66 of 1200 over 3 days."
+    },
+    {
+      "source_id": "delivery_1631",
+      "detail": "ad_101 ran in Los Angeles on 2026-07-08 and spent $1006.48."
+    },
+    {
+      "source_id": "outcome-report_3429",
+      "detail": "Los Angeles qualifying outcome report for ad_102 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_1699",
+      "detail": "paid_pickup_cancellation_rate was 24 of 472 over 3 days."
+    },
+    {
+      "source_id": "delivery_1630",
+      "detail": "ad_102 ran in Los Angeles on 2026-07-08 and spent $1006.48."
+    },
+    {
+      "source_id": "outcome-report_3435",
+      "detail": "Los Angeles qualifying outcome report for ad_101 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_1702",
+      "detail": "paid_pickup_cancellation_rate was 65 of 1165 over 3 days."
+    },
+    {
+      "source_id": "delivery_1633",
+      "detail": "ad_101 ran in Los Angeles on 2026-07-08 and spent $1006.48."
+    },
+    {
+      "source_id": "outcome-report_3433",
+      "detail": "Los Angeles qualifying outcome report for ad_102 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_1701",
+      "detail": "paid_pickup_cancellation_rate was 24 of 464 over 3 days."
+    },
+    {
+      "source_id": "delivery_1632",
+      "detail": "ad_102 ran in Los Angeles on 2026-07-08 and spent $1006.48."
+    },
+    {
+      "source_id": "outcome-report_3439",
+      "detail": "Orange County qualifying outcome report for ad_101 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_1704",
+      "detail": "paid_pickup_cancellation_rate was 16 of 408 over 3 days."
+    },
+    {
+      "source_id": "delivery_1635",
+      "detail": "ad_101 ran in scope_861 on 2026-07-08 and spent $1901.04."
+    },
+    {
+      "source_id": "outcome-report_3437",
+      "detail": "Orange County qualifying outcome report for ad_102 (reported 2026-07-11)"
+    },
+    {
+      "source_id": "secondary-report_1703",
+      "detail": "paid_pickup_cancellation_rate was 24 of 504 over 3 days."
+    },
+    {
+      "source_id": "delivery_1634",
+      "detail": "ad_102 ran in scope_861 on 2026-07-08 and spent $2683.84."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_101 in scope_860 (unallocated: $0) based on confirmed evidence as of 2026-07-25, optimizing cost_per_outcome while keeping paid_pickup_cancellation_rate <= 8.0%."
+}

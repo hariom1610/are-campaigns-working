@@ -1,0 +1,139 @@
+{
+  "case_id": "case_497",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "budget_usd": 145.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "post_publish_verification_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 10.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_581"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_581"
+      },
+      "spend_usd": 680.48,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_581"
+      },
+      "spend_usd": 680.48,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [
+    {
+      "ad_variant_id": "ad_113",
+      "element": "copy and visual hook",
+      "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then p",
+      "proposed_change": "Test a clearer upfront value/eligibility cue aligned with CTA 'None' and visual (Sure, here's a brief description of the ad:\n\nThe opening scene shows a group chat with team members discussing shift changes. The ad then introduces Lovable, an app for creating shared shift schedules with attendance and leave management, designed to streamline team communication and organization.).",
+      "reason": "Isolating a single creative change while holding audience and placement fixed verifies whether it improves primary outcomes within the secondary limit.",
+      "source_id": "ad_113"
+    }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_497",
+      "detail": "Objective cost_per_outcome, budget $145.0, cutoff 2026-02-08, limit <= 10.0%."
+    },
+    {
+      "source_id": "scope_581",
+      "detail": "Eligible placement in Northeast (linkedin_feed). No scope cap."
+    },
+    {
+      "source_id": "outcome-report_2506",
+      "detail": "Northeast qualifying outcome report for ad_113 (reported 2025-09-29)"
+    },
+    {
+      "source_id": "secondary-report_1267",
+      "detail": "post_publish_verification_failure_rate was 80 of 800 over 3 days."
+    },
+    {
+      "source_id": "delivery_1198",
+      "detail": "ad_113 ran in Northeast on 2025-09-25 and spent $680.48."
+    },
+    {
+      "source_id": "outcome-report_2508",
+      "detail": "Northeast qualifying outcome report for ad_114 (reported 2025-09-29)"
+    },
+    {
+      "source_id": "secondary-report_1268",
+      "detail": "post_publish_verification_failure_rate was 40 of 500 over 3 days."
+    },
+    {
+      "source_id": "delivery_1199",
+      "detail": "ad_114 ran in Northeast on 2025-09-25 and spent $680.48."
+    },
+    {
+      "source_id": "outcome-report_2510",
+      "detail": "West Coast qualifying outcome report for ad_113 (reported 2025-09-17)"
+    },
+    {
+      "source_id": "secondary-report_1269",
+      "detail": "post_publish_verification_failure_rate was 54 of 600 over 3 days."
+    },
+    {
+      "source_id": "delivery_1200",
+      "detail": "ad_113 ran in scope_582 on 2025-09-13 and spent $850.56."
+    },
+    {
+      "source_id": "ad_113",
+      "detail": "Creative copy/CTA and media for ad_113."
+    }
+  ],
+  "rationale": "Allocate $145 to ad_113 in scope_581 (unallocated: $0) based on confirmed evidence as of 2026-02-08, optimizing cost_per_outcome while keeping post_publish_verification_failure_rate <= 10.0%."
+}

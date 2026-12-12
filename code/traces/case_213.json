@@ -1,0 +1,162 @@
+{
+  "case_id": "case_213",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "budget_usd": 135.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "two_channel_publication_failure_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 12.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_774"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_774"
+      },
+      "spend_usd": 209.01,
+      "qualifying_outcomes": 57,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_774"
+      },
+      "spend_usd": 209.01,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_213",
+      "detail": "Objective cost_per_outcome, budget $135.0, cutoff 2026-04-10, limit <= 12.0%."
+    },
+    {
+      "source_id": "scope_774",
+      "detail": "Eligible placement in US Eastern (onboarding_after_channel_connection). Spend cap $135."
+    },
+    {
+      "source_id": "outcome-report_3154",
+      "detail": "US Eastern qualifying outcome report for ad_58 (reported 2026-03-30)"
+    },
+    {
+      "source_id": "secondary-report_1568",
+      "detail": "two_channel_publication_failure_rate was 30 of 309 over 3 days."
+    },
+    {
+      "source_id": "delivery_1499",
+      "detail": "ad_58 ran in US Eastern on 2026-03-27 and spent $209.01."
+    },
+    {
+      "source_id": "outcome-report_3156",
+      "detail": "US Eastern qualifying outcome report for ad_61 (reported 2026-03-30)"
+    },
+    {
+      "source_id": "secondary-report_1569",
+      "detail": "two_channel_publication_failure_rate was 18 of 171 over 3 days."
+    },
+    {
+      "source_id": "delivery_1500",
+      "detail": "ad_61 ran in US Eastern on 2026-03-27 and spent $209.01."
+    },
+    {
+      "source_id": "outcome-report_3158",
+      "detail": "US Eastern qualifying outcome report for ad_58 (reported 2026-03-30)"
+    },
+    {
+      "source_id": "secondary-report_1570",
+      "detail": "two_channel_publication_failure_rate was 18 of 192 over 3 days."
+    },
+    {
+      "source_id": "delivery_1501",
+      "detail": "ad_58 ran in scope_775 on 2026-03-27 and spent $209.01."
+    },
+    {
+      "source_id": "outcome-report_3160",
+      "detail": "US Eastern qualifying outcome report for ad_61 (reported 2026-03-30)"
+    },
+    {
+      "source_id": "secondary-report_1571",
+      "detail": "two_channel_publication_failure_rate was 24 of 243 over 3 days."
+    },
+    {
+      "source_id": "delivery_1502",
+      "detail": "ad_61 ran in scope_775 on 2026-03-27 and spent $209.01."
+    },
+    {
+      "source_id": "outcome-report_3162",
+      "detail": "US Pacific qualifying outcome report for ad_58 (reported 2026-03-30)"
+    },
+    {
+      "source_id": "secondary-report_1572",
+      "detail": "two_channel_publication_failure_rate was 30 of 336 over 3 days."
+    },
+    {
+      "source_id": "delivery_1503",
+      "detail": "ad_58 ran in scope_776 on 2026-03-27 and spent $557.37."
+    },
+    {
+      "source_id": "outcome-report_3164",
+      "detail": "US Pacific qualifying outcome report for ad_61 (reported 2026-03-30)"
+    },
+    {
+      "source_id": "secondary-report_1573",
+      "detail": "two_channel_publication_failure_rate was 45 of 474 over 3 days."
+    },
+    {
+      "source_id": "delivery_1504",
+      "detail": "ad_61 ran in scope_776 on 2026-03-27 and spent $394.8."
+    }
+  ],
+  "rationale": "Allocate $135 to ad_58 in scope_774 (unallocated: $0) based on confirmed evidence as of 2026-04-10, optimizing cost_per_outcome while keeping two_channel_publication_failure_rate <= 12.0%."
+}

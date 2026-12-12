@@ -1,0 +1,142 @@
+{
+  "case_id": "case_434",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "budget_usd": 140.0,
+  "objective": "cost_per_outcome",
+  "secondary_metric": "install_eligibility_rejection_rate",
+  "secondary_operator": "<=",
+  "secondary_limit_pct": 5.0,
+  "parsed_overrides": {
+    "per_ad_contribution_usd": {},
+    "allow_provisional_snapshot": false,
+    "fixed_cohort_total": null,
+    "require_worst_case": false,
+    "is_full_budget_reservation": false,
+    "test_arm_cost_usd": null,
+    "test_setup_fee_usd": 0.0
+  },
+  "allocations": [
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_918"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_916"
+      },
+      "spend_usd": 1107.47,
+      "qualifying_outcomes": 117,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_918"
+      },
+      "spend_usd": 1107.47,
+      "qualifying_outcomes": 195,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+    {
+      "source_id": "case_434",
+      "detail": "Objective cost_per_outcome, budget $140.0, cutoff 2026-09-18, limit <= 5.0%."
+    },
+    {
+      "source_id": "scope_916",
+      "detail": "Eligible placement in designated area A (facebook_feed). Spend cap $140."
+    },
+    {
+      "source_id": "scope_918",
+      "detail": "Eligible placement in designated area B (facebook_feed). Spend cap $140."
+    },
+    {
+      "source_id": "outcome-report_3607",
+      "detail": "designated area A qualifying outcome report for ad_63 (reported 2026-09-09)"
+    },
+    {
+      "source_id": "secondary-report_1785",
+      "detail": "install_eligibility_rejection_rate was 28 of 1050 over 3 days."
+    },
+    {
+      "source_id": "delivery_1716",
+      "detail": "ad_63 ran in scope_915 on 2026-09-06 and spent $1107.47."
+    },
+    {
+      "source_id": "outcome-report_3609",
+      "detail": "designated area A qualifying outcome report for ad_63 (reported 2026-09-09)"
+    },
+    {
+      "source_id": "secondary-report_1786",
+      "detail": "install_eligibility_rejection_rate was 13 of 546 over 3 days."
+    },
+    {
+      "source_id": "delivery_1717",
+      "detail": "ad_63 ran in designated area A on 2026-09-06 and spent $1107.47."
+    },
+    {
+      "source_id": "outcome-report_3611",
+      "detail": "designated area B qualifying outcome report for ad_64 (reported 2026-09-09)"
+    },
+    {
+      "source_id": "secondary-report_1787",
+      "detail": "install_eligibility_rejection_rate was 25 of 815 over 3 days."
+    },
+    {
+      "source_id": "delivery_1718",
+      "detail": "ad_64 ran in scope_917 on 2026-09-06 and spent $1107.47."
+    },
+    {
+      "source_id": "outcome-report_3613",
+      "detail": "designated area B qualifying outcome report for ad_64 (reported 2026-09-09)"
+    },
+    {
+      "source_id": "secondary-report_1788",
+      "detail": "install_eligibility_rejection_rate was 13 of 494 over 3 days."
+    },
+    {
+      "source_id": "delivery_1719",
+      "detail": "ad_64 ran in designated area B on 2026-09-06 and spent $1107.47."
+    }
+  ],
+  "rationale": "Allocate $140 to ad_64 in scope_918 (unallocated: $0) based on confirmed evidence as of 2026-09-18, optimizing cost_per_outcome while keeping install_eligibility_rejection_rate <= 5.0%."
+}
